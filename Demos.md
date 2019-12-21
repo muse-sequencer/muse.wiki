@@ -1,10 +1,10 @@
-# Here are some demonstration videos of MusE in action.
+## Here are some demonstration videos of MusE in action.
 
-## Videos demonstrating using MusE by Michael Oswald
+### Videos demonstrating using MusE by Michael Oswald
 
 Finally came around to linking these videos made by Michael Oswald. They show a lot of features in MusE and how to use them, most of it is perfectly valid with the current 3.0 version of of MusE
 
-### Test driving the Drumgizmo Crocell Kit (MusE parts start a few minutes in)
+**Test driving the Drumgizmo Crocell Kit (MusE parts start a few minutes in)**
 
 [![](http://img.youtube.com/vi/hXDCTmcBmLg/0.jpg)](http://www.youtube.com/watch?v=hXDCTmcBmLg "Test driving the Drumgizmo Crocell Kit Pt I")
 
