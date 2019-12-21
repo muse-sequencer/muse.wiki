@@ -1,3 +1,3 @@
 Welcome to the muse wiki!
 
-Please see the table of pages on the right for specific information.
+Please see the table on the right for the different available pages.
