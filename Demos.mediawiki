@@ -6,7 +6,7 @@ Finally came around to linking these videos made by Michael Oswald. They show a 
 
 * Test driving the Drumgizmo Crocell Kit (MusE parts start a few minutes in)
 
-{{#ev:youtube|hXDCTmcBmLg}}
+[![](http://img.youtube.com/vi/hXDCTmcBmLg/0.jpg)](http://www.youtube.com/watch?v=hXDCTmcBmLg "Test driving the Drumgizmo Crocell Kit Pt I")
 
 * Audio Production with Muse and Ardour
 
