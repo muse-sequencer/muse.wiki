@@ -4,14 +4,14 @@ MusE is foremost available for Linux, we hope it's just a matter of time before 
 == Linux Binaries ==
 MusE should be available for most distributions in the default repository, the actual procedure to install MusE from the respective source is outside the scope of this page. (There is some likely outdated info below in the '''Binaries''' chapter about installation for various distributions.)
 
-If your distribution only has an old version you may try to install it from source '''follow the instructions below.
+If your distribution only has an old version you can install it from source '''follow the instructions below.
 
 == Source ==
 
 === Stable releases ===
 Stable source releases are hosted at sourceforge:
  http://sourceforge.net/project/showfiles.php?group_id=93414
-For information about how to compile MusE from '''source''' see [[Installation]]!
+For information about how to compile MusE from '''source''' see the README file in the package!
 
 === Developer releases ===
 
