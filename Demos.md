@@ -12,44 +12,47 @@ Finally came around to linking these videos made by Michael Oswald. They show a 
 
 [![](http://img.youtube.com/vi/PFOUnyH3irU/0.jpg)](http://www.youtube.com/watch?v=PFOUnyH3irU "Audio Production with Muse and Ardour")
 
-###Demos of LV2 host support:
+### Demos of LV2 host support:
 
-**2015-01-20**
-Demonstration of MusE Qt5 port!
-Used plugins (lv2 versions):
-Calf Sidechain compressor
-Calf Compressor
-Calf Vintage delay line
-Calf Eq
-Eq10q
-Yoshimi
-Fabla
-MDA piano
+**2015-01-20**<br>
+Demonstration of MusE Qt5 port!<br>
+Used plugins (lv2 versions):<br>
+Calf Sidechain compressor<br>
+Calf Compressor<br>
+Calf Vintage delay line<br>
+Calf Eq<br>
+Eq10q<br>
+Yoshimi<br>
+Fabla<br>
+MDA piano<br>
+
 [![](http://img.youtube.com/vi/Wvx_-ND0iSM/0.jpg)](http://www.youtube.com/watch?v=Wvx_-ND0iSM "Demo of LV2 host support")
 
-**2014-12-23**
-New short demo song added to show ATOM_Event_Transfer plugin<->UI communication:
-Used plugins are (all LV2 versions):
-Fabla drum sampler
-Simple scope
-Calf plugins
-LinuxSampler
-Yoshimi plugin (lv2 version)
+**2014-12-23**<br>
+New short demo song added to show ATOM_Event_Transfer plugin<->UI communication:<br>
+Used plugins are (all LV2 versions):<br>
+Fabla drum sampler<br>
+Simple scope<br>
+Calf plugins<br>
+LinuxSampler<br>
+Yoshimi plugin (lv2 version)<br>
+
 [![](http://img.youtube.com/vi/AMklg13KI8Q/0.jpg)](http://www.youtube.com/watch?v=AMklg13KI8Q "Demo of LV2 ATOM Event")
 
-**2014-12-22**
-Doing compressor sidechaining to the max! (over 9000!!!!)
-Used plugins (all LV2):
-Calf Sidechain compressor
-MDA DX10<
-DrumSynth (produces a tiny kick sound that feeds the side chain)
-drumkv1
-Dexed
-Vex
-Tal Filter-I
+**2014-12-22**<br>
+Doing compressor sidechaining to the max! (over 9000!!!!)<br>
+Used plugins (all LV2):<br>
+Calf Sidechain compressor<br>
+MDA DX10<br>
+DrumSynth (produces a tiny kick sound that feeds the side chain)<br>
+drumkv1<br>
+Dexed<br>
+Vex<br>
+Tal Filter-I<br>
 
 [![](http://img.youtube.com/vi/1qpS0XGBSZA/0.jpg)](http://www.youtube.com/watch?v=1qpS0XGBSZA "Sidechain support")
 
-**2014-11-09**
-Meet LV2
+**2014-11-09**<br>
+Meet LV2<br>
+
 [![](http://img.youtube.com/vi/fXS9NPllu9M/0.jpg)](http://www.youtube.com/watch?v=fXS9NPllu9M "Meet LV2")
