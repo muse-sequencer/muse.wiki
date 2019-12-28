@@ -3,9 +3,8 @@ Want to help us out with MusE? Great! You don't have to be a C++ guru and you do
 == Donate ==
 
 If you like MusE and would like to show your appreciation for all time spent improving it by supporting the project. 
-Click on the button below for our donation page.
+Click [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YJCUXMC9MBG7Y here] for our donation page.
 
-[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YJCUXMC9MBG7Y https://www.muse-sequencer.org/pic/donate.jpeg]
 
 == Develop ==
 
