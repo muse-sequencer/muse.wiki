@@ -3,7 +3,7 @@ Want to help us out with MusE? Great! You don't have to be a C++ guru and you do
 ## Donate
 
 If you like MusE and would like to show your appreciation for all time spent improving it by supporting the project. 
-Click [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YJCUXMC9MBG7Y) for our donation page.
+[Click here for Tims donation page](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YJCUXMC9MBG7Y).
 
 
 ## Develop
