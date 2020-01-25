@@ -2,7 +2,7 @@ Go and get through our gallery. See MusE in action! Get the taste!
 
 == MusE 2.1 ==
 
-![](images/muse2)
+![](img/muse2)
 
 == MusE 2.0 ==
 
