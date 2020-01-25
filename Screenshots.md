@@ -3,6 +3,7 @@ Go and get through our gallery. See MusE in action! Get the taste!
 ## MusE 2.1
 
 ![](img/muse2_1_song-s.png)
+
 <a href="img/muse2_1_song.png"><img>img/muse2_1_song-s.png</img></a>
 
 ## MusE 2.0
