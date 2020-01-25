@@ -7,12 +7,16 @@ Go and get through our gallery. See MusE in action! Get the taste!
 ## MusE 2.0
 
 <a href="img/muse1.jpg"><img src="img/muse1-s.jpg"></a>
+
 <a href="img/main_window.png"><img src="img/main_window-s.png"></a>
 
 <a href="img/main_window_with_midi_editor.png"><img src="img/main_window_with_midi_editor-s.png"></a>
+
 <a href="img/main_window_with_tracks.png"><img src="img/main_window_with_tracks-s.png"></a>
+
 <a href="img/mixer.png"><img src="img/mixer-s.png"></a>
 <a href="img/output_routing.png"><img src="img/output_routing-s.png"></a>
+
 <a href="img/organ_synth.png"><img src="img/organ_synth-s.png"></a>
 
 ## MusE 2.0alpha
