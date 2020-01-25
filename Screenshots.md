@@ -27,7 +27,7 @@ This time it is for real, these are images from the current svn that will become
 
 This was a work in progress picture that unfortunately likely will never enter the real world!
 
-![](img/pic/mtest-s.png)
+![](img/mtest-s.png)
 
 ### Stable: 0.7.x
 
