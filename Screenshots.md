@@ -9,18 +9,18 @@ Go and get through our gallery. See MusE in action! Get the taste!
 <a href="img/muse1.jpg"><img src="img/muse1-s.jpg"></a>
 <a href="img/main_window.png"><img src="img/main_window-s.png"></a>
 
-![](img/main_window_with_midi_editor-s.png)
-![](img/main_window_with_tracks-s.png)
-![](img/mixer-s.png)
-![](img/output_routing-s.png)
-![](img/organ_synth-s.png)
+<a href="img/main_window_with_midi_editor.png"><img src="img/main_window_with_midi_editor-s.png"></a>
+<a href="img/main_window_with_tracks.png"><img src="img/main_window_with_tracks-s.png"></a>
+<a href="img/mixer.png"><img src="img/mixer-s.png"></a>
+<a href="img/output_routing.png"><img src="img/output_routing-s.png"></a>
+<a href="img/organ_synth.png"><img src="img/organ_synth-s.png"></a>
 
 ## MusE 2.0alpha
 This time it is for real, these are images from the current svn that will become stable 2.0 sometime 2011.
 
-![](img/muse_screenshot1-s.png)
+<a href="img/muse_screenshot1.png"><img src="img/muse_screenshot1-s.png"></a>
 
-![](img/muse_screenshot2-s.png)
+<a href="img/muse_screenshot2.png"><img src="img/muse_screenshot2-s.png"></a>
 
 ## Old stuff
 ### MusE (evolution branch) (svn)
