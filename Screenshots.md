@@ -31,65 +31,66 @@ This time it is for real, these are images from the current svn that will become
 
 This was a work in progress picture that unfortunately likely will never enter the real world!
 
-![](img/mtest-s.png)
+<a href="img/mtest.png"><img src="img/mtest-s.png"></a>
 
 ### Stable: 0.7.x
 
 MusE 0.7.2 CVS screenshot (new arranger design)<br>
-![](img/muse_color_shot-s.png)
+<a href="img/muse_color_shot.png"><img src="img/muse_color_shot-s.png"></a>
 
 MusE 0.7.0 screenshot (new arranger)<br>
-![](img/muse_screenshot2_s.jpg)
+<a href="img/muse_screenshot2.jpg"><img src="img/muse_screenshot2_s.jpg"></a>
 
 MusE 0.7preX Desktop with KDE and a song in progress<br>
-![](img/gimmeshelter-s.png)
+<a href="img/gimmeshelter.png"><img src="img/gimmeshelter-s.png"></a>
 
 MusE 0.7pre3 Desktop with a song in progress<br>
-![](img/muse_kg_shot-s.png)
+<a href="img/muse_kg_shot.png"><img src="img/muse_kg_shot-s.png"></a>
 
 MusE 0.7pre1, note the old buttons which have changed<br>
-![](img/muse_desktop-s.jpg)
+<a href="img/muse_desktop.png"><img src="img/muse_desktop-s.jpg"></a>
 
 ### MusE 0.6.3
+
 Main Window<br>
-![](img/main-s.jpg)
+<a href="img/main.png"><img src="img/main-s.jpg"></a>
 
 Main Window with audio tracks<br>
-![](img/main2_s.png)
+<a href="img/main2.png"><img src="img/main2_s.png"></a>
 
 Pianoroll Editor<br>
-![](img/pianoroll-s.jpg)
+<a href="img/pianoroll.png"><img src="img/pianoroll-s.jpg"></a>
 
 Midi Sync Configuration<br>
-![](img/midisyncS.png)
+<a href="img/midisync.png"><img src="img/midisyncS.png"></a>
 
 Score Editor<br>
-![](img/score2-s.png)
+<a href="img/score2.png"><img src="img/score2-s.png"></a>
 
 Mastertrack Editor<br>
-![](img/mastertrackS.png)
+<a href="img/mastertrack.png"><img src="img/mastertrackS.png"></a>
 
 Transport Window<br>
-![](img/transport-s.jpg)
+<a href="img/transport.png"><img src="img/transport-s.jpg"></a>
 
 Midi Transformator<br>
-![](img/miditransformS.png)
+<a href="img/miditransform.png"><img src="img/miditransformS.png"></a>
 
 Midi Mixer<br>
-![](img/mixer-s.jpg)
+<a href="img/mixer(1).png"><img src="img/mixer-s.jpg"></a>
 
 Audio Mixer<br>
-![](img/audio_mixer_s.png)
+<a href="img/audio_mixer.png"><img src="img/audio_mixer_s.png"></a>
 
 Freeverb Plugin<br>
-![](img/freeverb_s.png)
+<a href="img/freeverb.png"><img src="img/freeverb_s.png"></a>
 
 Select Plugin<br>
-![](img/select_plugin_s.png)
+<a href="img/select_plugin.png"><img src="img/select_plugin_s.png"></a>
 
 Midi Raw Device Configuration<br>
-![](img/midirawconfigS.png)
+<a href="img/midirawconfig.png"><img src="img/midirawconfigS.png"></a>
 <br>As you might have already guessed, this dialog was removed later because the alsa-project is now supporting this kind of devices so there was no need to have it twice.
 
 Midi Input Filter<br>
-![](img/midiinputfilterS.png)
+<a href="img/midiinputfilter.png"><img src="img/midiinputfilterS.png"></a>
