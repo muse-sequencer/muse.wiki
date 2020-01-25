@@ -2,7 +2,7 @@ Go and get through our gallery. See MusE in action! Get the taste!
 
 == MusE 2.1 ==
 
-[https://www.muse-sequencer.org/pic/mypics/muse2.1/muse2.1_song.png https://www.muse-sequencer.org/pic/mypics/muse2.1/muse2.1_song-s.png]
+[img/muse2_1_song.png img/muse2_1_song-s.png]
 
 == MusE 2.0 ==
 
