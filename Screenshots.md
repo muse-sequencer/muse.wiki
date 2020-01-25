@@ -10,9 +10,9 @@ Go and get through our gallery. See MusE in action! Get the taste!
 ![](img/main_window-s.png)
 
 ![](img/main_window_with_midi_editor-s.png)
-![](img/main_window_with_tracks-s.png])
+![](img/main_window_with_tracks-s.png)
 ![](img/mixer-s.png)
-![](img/muse2.0/output_routing-s.png)
+![](img/output_routing-s.png)
 ![](img/organ_synth-s.png)
 
 ## MusE 2.0alpha
@@ -34,52 +34,41 @@ This was a work in progress picture that unfortunately likely will never enter t
 MusE 0.7.2 CVS screenshot (new arranger design)<br>
 ![](img/muse_color_shot-s.png)
 
-MusE 0.7.0 screenshot (new arranger)
-
+MusE 0.7.0 screenshot (new arranger)<br>
 ![](img/muse_screenshot2_s.jpg)
 
-MusE 0.7preX Desktop with KDE and a song in progress
-
+MusE 0.7preX Desktop with KDE and a song in progress<br>
 ![](img/gimmeshelter-s.png)
 
-MusE 0.7pre3 Desktop with a song in progress
-
+MusE 0.7pre3 Desktop with a song in progress<br>
 ![](img/muse_kg_shot-s.png)
 
-MusE 0.7pre1, note the old buttons which have changed
-
+MusE 0.7pre1, note the old buttons which have changed<br>
 ![](img/muse_desktop-s.jpg)
 
 ### MusE 0.6.3
-Main Window
-
+Main Window<br>
 ![](img/main-s.jpg)
 
-Main Window with audio tracks
-
+Main Window with audio tracks<br>
 ![](img/main2_s.png)
 
-Pianoroll Editor
-
+Pianoroll Editor<br>
 ![](img/pianoroll-s.jpg)
 
-Midi Sync Configuration
-
+Midi Sync Configuration<br>
 ![](img/midisyncS.png)
 
-Score Editor
-
+Score Editor<br>
 ![](img/score2-s.png)
 
-Mastertrack Editor
-
+Mastertrack Editor<br>
 ![](img/mastertrackS.png)
 
-Transport Window
-
+Transport Window<br>
 ![](img/transport-s.jpg)
 
-Midi Transformator
+Midi Transformator<br>
 ![](img/miditransformS.png)
 
 Midi Mixer<br>
