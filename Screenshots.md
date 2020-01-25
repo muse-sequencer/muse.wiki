@@ -53,44 +53,44 @@ MusE 0.7pre1, note the old buttons which have changed<br>
 ### MusE 0.6.3
 
 Main Window<br>
-<a href="img/main.png"><img src="img/main-s.jpg"></a>
+<img src="img/main.png">
 
 Main Window with audio tracks<br>
-<a href="img/main2.png"><img src="img/main2_s.png"></a>
+<img src="img/main2.png">
 
 Pianoroll Editor<br>
-<a href="img/pianoroll.png"><img src="img/pianoroll-s.jpg"></a>
+<img src="img/pianoroll.png">
 
 Midi Sync Configuration<br>
-<a href="img/midisync.png"><img src="img/midisyncS.png"></a>
+<img src="img/midisync.png">
 
 Score Editor<br>
-<a href="img/score2.png"><img src="img/score2-s.png"></a>
+<img src="img/score2.png">
 
 Mastertrack Editor<br>
-<a href="img/mastertrack.png"><img src="img/mastertrackS.png"></a>
+<img src="img/mastertrack.png">
 
 Transport Window<br>
-<a href="img/transport.png"><img src="img/transport-s.jpg"></a>
+<img src="img/transport.jpg">
 
 Midi Transformator<br>
-<a href="img/miditransform.png"><img src="img/miditransformS.png"></a>
+<img src="img/miditransform.png">
 
 Midi Mixer<br>
-<a href="img/mixer(1).png"><img src="img/mixer-s.jpg"></a>
+<img src="img/mixer(1).png">
 
 Audio Mixer<br>
-<a href="img/audio_mixer.png"><img src="img/audio_mixer_s.png"></a>
+<img src="img/audio_mixer.png">
 
 Freeverb Plugin<br>
-<a href="img/freeverb.png"><img src="img/freeverb_s.png"></a>
+<img src="img/freeverb.png">
 
 Select Plugin<br>
-<a href="img/select_plugin.png"><img src="img/select_plugin_s.png"></a>
+<img src="img/select_plugin.png">
 
 Midi Raw Device Configuration<br>
-<a href="img/midirawconfig.png"><img src="img/midirawconfigS.png"></a>
+<img src="img/midirawconfig.png">
 <br>As you might have already guessed, this dialog was removed later because the alsa-project is now supporting this kind of devices so there was no need to have it twice.
 
 Midi Input Filter<br>
-<a href="img/midiinputfilter.png"><img src="img/midiinputfilterS.png"></a>
+<img src="img/midiinputfilter.png">
