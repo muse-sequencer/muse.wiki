@@ -6,8 +6,8 @@ Go and get through our gallery. See MusE in action! Get the taste!
 
 ## MusE 2.0
 
-<a href="img/muse1-s.jpg"><img src="img/muse1.jpg"></a>
-<a href="img/main_window-s.png"><img src="img/main_window.png"></a>
+<a href="img/muse1.jpg"><img src="img/muse1-s.jpg"></a>
+<a href="img/main_window.png"><img src="img/main_window-s.png"></a>
 
 ![](img/main_window_with_midi_editor-s.png)
 ![](img/main_window_with_tracks-s.png)
