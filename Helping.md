@@ -49,7 +49,7 @@ The process of building MusE with debug differs from the usual build instruction
 ## Translate
 We are always seaching for developers who can help us to translate the MusE interface. The handy thing is that it is very easy to do that, you just need the linguist tool, MusE working, time and some cups of really good coffee or whatever you like!
 
-Read the README.translate file in the distribution for more details.
+Look at [Internationalisation](internationalisation.md), or at the README.translate file in the distribution for more details.
 
 ## Fix Bugs
 Is there some bug that really bothers you? If you have the know how and wish to learn the muse codebase, feel free to fix it as well. For questions about the inner workings contact us on the forum.
