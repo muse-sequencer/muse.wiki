@@ -1,5 +1,3 @@
-## Internationalisation
-
 If you want to contribute a translation the following hints may be of help to you.
 
 ### Step 1:
