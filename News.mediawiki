@@ -2,7 +2,7 @@
 
 Once more we've decided enough is enough, time to crank out a proper release, enter MusE 3.1!
 
-As per usual, more years than we care to recount, has passed since the last one. And, as per usual a lot of things has been brewing during this time. 
+As per usual, more years than we care to recount has passed since the last one. And, as per usual a lot of things has been brewing during this time. 
 
 Among the bigger features since 3.0 is the inclusion of a Plugin cache. This has two benefits, scanning of plugins are no longer done on a standard startup, making the startup a lot faster. Also the scanning is done in a separate process so no more crashes during startup due to issues with plugins.
 
