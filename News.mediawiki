@@ -39,11 +39,8 @@ Here is a short list of other prominent changes since 3.0:
 
 Teasers for major improvements:
 We have also some major improvements that have crept into the release but still have some issues which make us not recommend using them quite yet.
-* Realtime time-stretch and samplerate-stretch conversion.
-  An embryo for this functionality exist in the Wave editor, check out the new button on the tool bar. Do consider it is not finished though.
-* Latency correction / compensation.
-  In the settings there is a new tab with settings for latency compensation. Finally MusE can compensate for delays in the audio chain to keep everything in sync.
-  This feature is not turned on by default as there are some nagging bugs that you need to be aware of, see bugs:
+* Realtime time-stretch and samplerate-stretch conversion. An embryo for this functionality exist in the Wave editor, check out the new button on the tool bar. Do consider it is not finished though.
+* Latency correction / compensation. In the settings there is a new tab with settings for latency compensation. Finally MusE can compensate for delays in the audio chain to keep everything in sync. This feature is not turned on by default as there are some nagging bugs that you need to be aware of, see bugs:
   * https://github.com/muse-sequencer/muse/issues/767 - looping audio does not work
   * https://github.com/muse-sequencer/muse/issues/682 - midi note on the start beat where you press play is not played
 
