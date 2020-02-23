@@ -9,8 +9,10 @@ If your distribution only has an old version you can install it from source '''f
 == Source ==
 
 === Stable releases ===
-Stable source releases can now be found here: https://github.com/muse-sequencer/muse/releases. 
+Stable source releases can now be found here: https://github.com/muse-sequencer/muse/releases.
+
 Releases prior to 3.1 are available here: https://sourceforge.net/projects/lmuse/files.
+
 For information about how to compile MusE from '''source''' see the README file in the package!
 
 === Developer releases ===
