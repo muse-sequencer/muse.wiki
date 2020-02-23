@@ -8,7 +8,7 @@ Among the bigger features since 3.0 is the inclusion of a Plugin cache. This has
 
 Here is a short list of other prominent changes since 3.0:
 * Metronome improved, a lot of new settings
-    * reawakened pre count!
+** reawakened pre count!
     * Auto-connect metronome to first audio output track.
 * General plugins improvements
     * Effect rack extended to 8 plugins instead of 4
