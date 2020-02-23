@@ -9,24 +9,24 @@ Among the bigger features since 3.0 is the inclusion of a Plugin cache. This has
 Here is a short list of other prominent changes since 3.0:
 * Metronome improved, a lot of new settings
 ** reawakened pre count!
-    * Auto-connect metronome to first audio output track.
+** Auto-connect metronome to first audio output track.
 * General plugins improvements
-    * Effect rack extended to 8 plugins instead of 4
-    * Generic plugin UI: Added 'Quirks' buttons to toolbar
+** Effect rack extended to 8 plugins instead of 4
+** Generic plugin UI: Added 'Quirks' buttons to toolbar
 * LV2 plugins
-    * Fix sequencing/syncing plugins (Helm, LV2 metronome, NoiseMak3r...)
-    * Rewrite of state/worker support and more, fixes several synths:
-    * Fix plugins using worker extension, such as *v1 suite (drumkv1 etc.)
-    * Removed ALL internal LV2 support. Too hard to maintain.
-    * Fixed LV2 X11 GUI size.
-    * MidNam support
+** Fix sequencing/syncing plugins (Helm, LV2 metronome, NoiseMak3r...)
+** Rewrite of state/worker support and more, fixes several synths:
+** Fix plugins using worker extension, such as *v1 suite (drumkv1 etc.)
+** Removed ALL internal LV2 support. Too hard to maintain.
+** Fixed LV2 X11 GUI size.
+** MidNam support
 * VST plugins
-    * Fix # 708: Surge-vst crashes.
+** Fix # 708: Surge-vst crashes.
 * DSSI/VST
-    * DSSI-VST was recently found to be working on recent kernels.
-      There's now a plugin tab for configuring the initialization of this support from inside MusE
+** DSSI-VST was recently found to be working on recent kernels.
+There's now a plugin tab for configuring the initialization of this support from inside MusE
 * LADSPA plugins
-    * Ladspa RDF (lrdf) support. 
+** Ladspa RDF (lrdf) support. 
 * A lot of UI changes for better consistency and usability, menus, toolbars.
 * Many many under the hood changes for more consistency and lower cpu usage in the editors
 * Better support for HiDPI screens
@@ -44,8 +44,8 @@ Teasers for major improvements:
 We have also some major improvements that have crept into the release but still have some issues which make us not recommend using them quite yet.
 * Realtime time-stretch and samplerate-stretch conversion. An embryo for this functionality exist in the Wave editor, check out the new button on the tool bar. Do consider it is not finished though.
 * Latency correction / compensation. In the settings there is a new tab with settings for latency compensation. Finally MusE can compensate for delays in the audio chain to keep everything in sync. This feature is not turned on by default as there are some nagging bugs that you need to be aware of, see bugs:
-  * https://github.com/muse-sequencer/muse/issues/767 - looping audio does not work
-  * https://github.com/muse-sequencer/muse/issues/682 - midi note on the start beat where you press play is not played
+** https://github.com/muse-sequencer/muse/issues/767 - looping audio does not work
+** https://github.com/muse-sequencer/muse/issues/682 - midi note on the start beat where you press play is not played
 
 For the complete list of changes see: 
 https://github.com/muse-sequencer/muse/blob/muse_3_1_0/muse3/ChangeLog
