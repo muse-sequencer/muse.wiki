@@ -24,7 +24,7 @@ Here is a short list of other prominent changes since 3.0:
 ** Fix # 708: Surge-vst crashes.
 * DSSI/VST
 ** DSSI-VST was recently found to be working on recent kernels.
-There's now a plugin tab for configuring the initialization of this support from inside MusE
+    There's now a plugin tab for configuring the initialization of this support from inside MusE
 * LADSPA plugins
 ** Ladspa RDF (lrdf) support. 
 * A lot of UI changes for better consistency and usability, menus, toolbars.
@@ -47,15 +47,13 @@ We have also some major improvements that have crept into the release but still 
 ** https://github.com/muse-sequencer/muse/issues/767 - looping audio does not work
 ** https://github.com/muse-sequencer/muse/issues/682 - midi note on the start beat where you press play is not played
 
-For the complete list of changes see: 
+For the complete list of changes see:<br>
 https://github.com/muse-sequencer/muse/blob/muse_3_1_0/muse3/ChangeLog
 
-The homepage has moved and undergone a much needed refresh, check it out: 
+The homepage has moved and undergone a much needed refresh, check it out:<br>
 https://muse-sequencer.github.io/
 
-News section: https://github.com/muse-sequencer/muse/wiki/News
-
-Download: https://github.com/muse-sequencer/muse/wiki/Download
+Download: https://github.com/muse-sequencer/muse/releases
 
 Demos page: https://github.com/muse-sequencer/muse/wiki/Demos
 
