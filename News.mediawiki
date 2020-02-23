@@ -48,7 +48,7 @@ For the complete list of changes see:
 https://github.com/muse-sequencer/muse/blob/muse_3_1_0/muse3/ChangeLog
 
 The homepage has moved and undergone a much needed refresh, check it out: 
- https://muse-sequencer.github.io/
+https://muse-sequencer.github.io/
 
 News section: https://github.com/muse-sequencer/muse/wiki/News
 
@@ -57,8 +57,6 @@ Download: https://github.com/muse-sequencer/muse/wiki/Download
 Demos page: https://github.com/muse-sequencer/muse/wiki/Demos
 
 Forum: https://linuxmusicians.com/viewforum.php?f=61
-
-
 
 
 == MusE 3.1pre4 release December 11, 2019 ==
