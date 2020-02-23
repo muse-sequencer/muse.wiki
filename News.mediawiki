@@ -23,8 +23,7 @@ Here is a short list of other prominent changes since 3.0:
 * VST plugins
 ** Fix # 708: Surge-vst crashes.
 * DSSI/VST
-** DSSI-VST was recently found to be working on recent kernels.
-    There's now a plugin tab for configuring the initialization of this support from inside MusE
+** DSSI-VST was recently found to be working on recent kernels. <br>There's now a plugin tab for configuring the initialization of this support from inside MusE
 * LADSPA plugins
 ** Ladspa RDF (lrdf) support. 
 * A lot of UI changes for better consistency and usability, menus, toolbars.
