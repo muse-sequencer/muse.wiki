@@ -52,7 +52,7 @@ https://github.com/muse-sequencer/muse/blob/muse_3_1_0/muse3/ChangeLog
 The homepage has moved and undergone a much needed refresh, check it out:<br>
 https://muse-sequencer.github.io/
 
-Download: https://github.com/muse-sequencer/muse/releases
+Download: https://github.com/muse-sequencer/muse/releases/download/muse_3_1_0/muse-3.1.tar.gz
 
 Demos page: https://github.com/muse-sequencer/muse/wiki/Demos
 
