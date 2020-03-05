@@ -1,9 +1,3 @@
-== <span id="SECTION00100000000000000000">Contents</span> ==
-= <span id="SECTION00200000000000000000">What is this?</span> =
-
-You are, if you have printed this document, holding in your hand the written documentation for the audio and midi sequencer MusE version 2.<br />
-<code>http://www.muse-sequencer.org</code> is MusE's home on the internet where everything MusE related should be possible to find, software, this documentation, forums, mailing lists, bug reporting, FAQs. If you have this document but not the software head on over there to find what it's all about.
-
 = <span id="SECTION00300000000000000000">User's manual</span> =
 
 = <span id="SECTION00310000000000000000">Introduction</span> =
