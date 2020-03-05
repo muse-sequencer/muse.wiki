@@ -1,12 +1,10 @@
-= <span id="SECTION00300000000000000000">User's manual</span> =
+= Introduction =
 
-= <span id="SECTION00310000000000000000">Introduction</span> =
-
-== <span id="SECTION00311000000000000000">A brief history of computer audio and MusE</span> ==
+== A brief history of computer audio and MusE ==
 
 To quickly summarize over a decades open source development: in 1999 Werner Schweer released the first version of MusE, muse-0.0.1.tar.gz, in it's first few releases (actually not few, Werner relentlessly churned out new releases) MusE was only a midi sequencer. The target was to create a fully fledged midi sequencer for the Linux operating system. Over the years audio was added among with other things implemented and sometimes abandoned. Today MusE is a stable and feature rich music creation environment which strives to encompass most of the music recording process, creation, editing, mastering.
 
-== <span id="SECTION00312000000000000000">Definitions</span> ==
+== Definitions ==
 
 <span class="textbf">CTRL</span> refers to the control key on the keyboard, e.g. <span class="textbf">CTRL+C</span> means to press and hold the control key while pressing the c key. Make sure you know where you have it so you won't accidentally lose control (bad jokes are the best jokes, so say we all!).<br />
 <span class="textbf">SHIFT</span> refers to the shift key on the keyboard, see above for usage<br />
@@ -346,7 +344,7 @@ These provide the path for your project's audio data to outside. Set up the phys
 
 Group tracks are like busses, where you can route other tracks to them, then route the groups to other tracks. Since group tracks have all the features of other audio tracks, like volume and pan, they provide a convenient common routing point where you have control of the sound before it is passed to other tracks.
 
-==== <span id="SECTION00331060000000000000"></span> <span id="aux_tracks"></span><br /> Audio aux tracks ====
+==== <span id="SECTION00331060000000000000"></span> <span id="aux_tracks"></span>Audio aux tracks ====
 
 These provide a more convenient way to mix several audio tracks together. With each audio aux track added, other audio tracks will gain a common send knob for adjusting the level sent to the aux track. This can be more convenient than using several group tracks.
 
