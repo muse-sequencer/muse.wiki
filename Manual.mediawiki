@@ -1,74 +1,4 @@
-<div align="CENTER">
-
-<span id="fig:MusE"></span>
-
-<div align="CENTER">
-
-
-
-</div>
-[[File:./muse2.png|1030x722px|Image muse2]]
-
-</div>
-<br />
-
-
 == <span id="SECTION00100000000000000000">Contents</span> ==
-
-<ul>
-<li>[[documentation.html#SECTION00200000000000000000|What is this?]]</li>
-<li>[[documentation.html#SECTION00300000000000000000|User's manual]]
-<ul>
-<li>[[documentation.html#SECTION00310000000000000000|Introduction]]
-<ul>
-<li>[[documentation.html#SECTION00311000000000000000|A brief history of computer audio and MusE]]</li>
-<li>[[documentation.html#SECTION00312000000000000000|Definitions]]</li>
-<li>[[documentation.html#SECTION00313000000000000000|Getting up and running for impatient people]]</li>
-<li>[[documentation.html#SECTION00314000000000000000|Getting up and running]]</li>
-<li>[[documentation.html#SECTION00315000000000000000|Beginners tutorial]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00320000000000000000|Basic overview]]
-<ul>
-<li>[[documentation.html#SECTION00321000000000000000|Main/Arranger]]</li>
-<li>[[documentation.html#SECTION00322000000000000000|Mixer]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00330000000000000000|Tracks and parts]]
-<ul>
-<li>[[documentation.html#SECTION00331000000000000000|Tracks]]</li>
-<li>[[documentation.html#SECTION00332000000000000000|Parts]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00340000000000000000|Routes]]
-<ul>
-<li>[[documentation.html#SECTION00341000000000000000|Anti circular routing]]</li>
-<li>[[documentation.html#SECTION00342000000000000000|Soloing chain routes]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00350000000000000000|Track soloing]]
-<ul>
-<li>[[documentation.html#SECTION00351000000000000000|Phantom soloing]]</li>
-<li>[[documentation.html#SECTION00352000000000000000|Soloing chains]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00360000000000000000|Plugins]]
-<ul>
-<li>[[documentation.html#SECTION00361000000000000000|The audio effects rack]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00370000000000000000|Automation]]
-<ul>
-<li>[[documentation.html#SECTION00371000000000000000|Audio automation]]</li>
-<li>[[documentation.html#SECTION00372000000000000000|Midi automation]]</li></ul>
-</li>
-<li>[[documentation.html#SECTION00380000000000000000|Configuration]]
-<ul>
-<li>[[documentation.html#SECTION00381000000000000000|MIDI ports]]</li>
-<li>[[documentation.html#SECTION00382000000000000000|Global settings]]</li></ul>
-</li></ul>
-
-<br />
-</li>
-<li>[[documentation.html#SECTION00400000000000000000|Appendix]]
-<ul>
-<li>[[documentation.html#SECTION00410000000000000000|Understanding the effects rack]]</li></ul>
-</li></ul>
-
 = <span id="SECTION00200000000000000000">What is this?</span> =
 
 You are, if you have printed this document, holding in your hand the written documentation for the audio and midi sequencer MusE version 2.<br />
@@ -793,10 +723,9 @@ Plugins can usually process an arbitrarily small (or large) amount of samples. I
 
 If you have no performance problems, or if you want to do the final downmix of your project, set this to a low value. If you're experiencing performance problems, increasing this value might help.
 
-= <span id="SECTION00400000000000000000"></span> <span id="apx_effects_rack"></span><br />
-Appendix =
+= <span id="SECTION00400000000000000000"></span> <span id="apx_effects_rack"></span> Appendix =
 
-= <span id="SECTION00410000000000000000">Understanding the effects rack</span> =
+== <span id="SECTION00410000000000000000">Understanding the effects rack</span> ==
 
 One must carefully consider how many audio inputs and outputs a plugin has, and how may channels the particular audio track has (1 mono or 2 stereo), and how MusE uses the plugins in the rack.
 
