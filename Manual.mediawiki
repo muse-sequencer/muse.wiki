@@ -346,8 +346,7 @@ These provide the path for your project's audio data to outside. Set up the phys
 
 Group tracks are like busses, where you can route other tracks to them, then route the groups to other tracks. Since group tracks have all the features of other audio tracks, like volume and pan, they provide a convenient common routing point where you have control of the sound before it is passed to other tracks.
 
-==== <span id="SECTION00331060000000000000"></span> <span id="aux_tracks"></span><br />
-Audio aux tracks ====
+==== <span id="SECTION00331060000000000000"></span> <span id="aux_tracks"></span><br /> Audio aux tracks ====
 
 These provide a more convenient way to mix several audio tracks together. With each audio aux track added, other audio tracks will gain a common send knob for adjusting the level sent to the aux track. This can be more convenient than using several group tracks.
 
