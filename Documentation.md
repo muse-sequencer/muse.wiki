@@ -165,7 +165,7 @@ can make sound.
 ### Soft synth test
 
 With MusE up and running right click in the Track-pane (see Fig.
-[2.8](#fig:Main_Window "wikilink")) and select **Add
+[2.8](#basic-overview)) and select **Add
 Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
 should appear as well as a separate GUI for the synthesizer.
 
@@ -581,8 +581,7 @@ Tracks have several attributes:
     The solo button ("S" column
     header) singles out a track for listening. It mutes some other
     tracks but may phantom solo others. For more info see the section on
-    soloing: [2.5](#track_soloing "wikilink") and phantom soloing:
-    [2.5.1](#phantom_soloing "wikilink")
+    [soloing](#track-soloing) and [phantom soloing](#phantom-soloing)
   - **Record:**  
     The R column "arms" your track for recording. When you rec-arm your
     song and have no tracks rec-armed, you won't be able to record
@@ -600,8 +599,8 @@ Tracks have several attributes:
     stereo).
   - **Automation:**  
     For audio tracks, this lets
-    you set up the automation display in the arranger. (See automation
-    [2.7.1](#audio_automation "wikilink")). Clicking this will provide
+    you set up the automation display in the arranger. (See 
+    [automation](#audio-automation)). Clicking this will provide
     you with a popup menu with lots of submenus. Clicking on a submenu
     will select or unselect it showing or hiding the automation
     parameter as a graph overlaid on top of the track.  
@@ -646,7 +645,7 @@ with normal MIDI tracks.
     This box selects the midi channel to be used on the output port.
   - **Input and output routing:**  
     Selects midi ports and channels to receive midi from, and soloing
-    paths. (See Routes [2.4](#routes "wikilink")).
+    paths. (See [Routes](#routes)).
   - **Midi through:**  
     This button selects whether midi input is passed through to the
     selected output port.  
@@ -680,8 +679,8 @@ track as output device.
     port. This is equivalent of dialing the patch in the bank and
     program boxes, except it displays a more friendly patch
     *name* as defined by the selected output
-    port's midi instrument. See instruments, or port configuration
-    [2.8.1](#midi_port_config "wikilink")
+    port's midi instrument. See instruments, or
+    [port configuration](#midi-ports)
   - **H-Bank:**  
     Selects the high bank number of the current patch.
   - **L-Bank:**  
@@ -694,8 +693,8 @@ track as output device.
     Adjusts the midi pan controller.
 
 The buttons beside the Prog, Volume, and Pan boxes store the value, at
-the current transport position, for midi automation. (See automation
-[2.7.1](#midi_automation "wikilink")).
+the current transport position, for midi automation. (See
+[automation](#midi-automation)).
 
 Note that the 'Prog' button stores H-Bank and L-Bank along with 'Prog'
 value, so there are no H-Bank and L-Bank buttons.
@@ -713,13 +712,13 @@ set the Song Type to 'NO' meaning no song type.
 
 Unlike the midi trackinfo sidebar, the audio trackinfo side bar is
 nothing more than an embedded audio mixer strip, the exact same strip as
-found in the mixers. (See mixer [2.2.2](#mixer "wikilink")).
+found in the mixers. (See [mixer](#mixer)).
 
 #### Effects rack:
 
 On the top of the audio trackinfo sidebar, there is an effects rack
 which allows you to apply various plugins on the audio. For more
-information on this, refer to [2.6.1](#effects_rack "wikilink").
+information on this, refer to [effects rack](#effects-rack").
 
 ## Parts
 
@@ -746,7 +745,7 @@ while holding down the **CTRL** key.
 
 Routes are how tracks are connected together and to the outside world.
 (They are also how Jack midi ports connect to the outside world. See
-midi port configuration [2.8.1](#midi_port_config "wikilink")). Each
+midi [port configuration](#midi-ports)). Each
 track strip has two buttons whose icons look like plugs. One button is
 for input routing and the other is for output routing. Clicking on these
 buttons will pop up a menu of available input or output routes that you
@@ -778,30 +777,28 @@ grayed out. Find out why the condition would exist by examining routing
 paths involved and correct the situation if required.
 
 Also, you cannot use a track's aux sends if the track has an input route
-path from ANY Aux Track. (See aux tracks
-[2.3.1](#aux_tracks "wikilink")). Aux send knobs and labels are disabled
+path from ANY Aux Track. (See
+[aux tracks](#aux-tracks)). Aux send knobs and labels are disabled
 in that case.
 
 ## Soloing chain routes
 
-Soloing chains (see solo chains [2.5.2](#soloing_chains "wikilink")) are
+Soloing chains (see [solo chains](#soloing-chains)) are
 really just routes like any other. The available solo chaining paths are
 displayed in the routing popup menus.
 
 # Track soloing
 
 Soloing allows you to single out a track for listening while muting
-others, without you having to mute the other tracks. (See soloing track
-attribute [2.3.1](#track_attr_solo "wikilink")).
+others, without you having to mute the other tracks. (See soloing [track
+attribute](#tracks)).
 
 ## Phantom soloing
 
 In order to solo a track and mute others so that it is heard, MusE
 employs 'phantom' soloing: When a track is soloed, MusE automatically
-solos all tracks routed to and from this track. (See routes
-[2.4](#routes "wikilink")). A phantom soloed track is indicated by a
-black square in the track pane solo column. (See track attributes
-[2.3.1](#track_attr_solo "wikilink")).
+solos all tracks routed to and from this track. (See [routes](#routes)). A phantom soloed track is indicated by a
+black square in the track pane solo column. (See [track attributes](#tracks)).
 
 <div align="CENTER">
 
@@ -833,8 +830,7 @@ Solo chains also work with MIDI tracks chained to audio inputs: When a
 MIDI track drives some MIDI device whose audio is fed into MusE, solo
 chains allow the entire chain to be soloed.
 
-Solo chains are accessed via routing menus. (See solo chain routes
-[2.4.2](#soloing_chain_routes "wikilink")).
+Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-chain-routes)).
 
 # Plugins
 
@@ -845,7 +841,7 @@ MIDI plugins operate on midi and drum tracks, and are found in the
 
 Audio plugins can be applied to any track handling audio (that is,
 inputs, outputs, wave tracks, synth tracks). The effects rack section
-describes this. (See effects rack [2.6.1](#effects_rack "wikilink")).
+describes this. (See [effects rack](#the-audio-effects-rack")).
 
 ## The audio effects rack
 
@@ -861,8 +857,7 @@ in the track info pane (which is shown at the left side of the arranger
 when the according track is selected). Right-clicking the rack items
 offers a self-explanatory popup menu.
 
-All plugin controls can be automated. (See audio automation
-[2.7.1](#audio_automation "wikilink")).
+All plugin controls can be automated. (See [audio automation](#audio-automation)).
 
 One must carefully consider how many audio inputs and outputs a plugin
 has, and how may channels the particular audio track has (1 mono or 2
@@ -905,8 +900,7 @@ there is no automation data at all, or automation has been disabled.
 
 For plugin and synth controls, it is usually more desirable to
 manipulate automation with the generic plugin GUIs, because MusE has
-full control over their behaviour. (See plugin GUIs
-[2.6.1](#plugin_guis "wikilink")).
+full control over their behaviour. (See [plugin GUIs](#the-audio-effects-rack)).
 
 There are a few ways to enter audio automation data:
 
@@ -918,7 +912,7 @@ There are a few ways to enter audio automation data:
     the automation popup menu. This includes storing, erasing, and
     clearing automation events, and seeking the next or previous event.
   - By drawing the data on the audio track's automation graphs. (See
-    track automation [2.3.1](#track_attr_automation "wikilink")).
+    [track automation](#tracks)).
 
 #### Audio automation modes
 
@@ -940,8 +934,7 @@ There are four automation modes:
     reading from automation data.
 
 Here is a screenshot of automation WRITE mode, and some automation data,
-with the track pane automation popup menu showing (see track automation
-[2.3.1](#track_attr_automation "wikilink")):
+with the track pane automation popup menu showing (see [track automation](#tracks)):
 
 <div align="CENTER">
 
@@ -985,8 +978,7 @@ There are a few ways to enter MIDI automation data:
     automation events.
   - By adjusting volume, pan, bank or program boxes in the midi
     trackinfo panel and clicking the corresponding volume, pan, or
-    program buttons. (See midi trackinfo
-    [2.3.1](#midi_trackinfo_sidebar "wikilink")).
+    program buttons. (See midi [trackinfo](#tracks)).
   - By drawing the data on a midi part's automation graphs.
 
 Here is a screen shot of a midi track, containing a midi part which has
@@ -1051,7 +1043,6 @@ using the synth lets you launch the synth's GUI.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p></td>
 <p><img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p></td>
 </tr>
 </tbody>
