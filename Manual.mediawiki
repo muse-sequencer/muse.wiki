@@ -67,7 +67,7 @@ If an error like the screenshot below pops up the Jack audio server is either no
 {|
 |+ '''Figure 2.1:''' Jack server missing
 |width="100%"|
-[[File:./no_audio.png|506x178px|Image no_audio]]
+[[File:no_audio.png|506x178px|Image no_audio]]
 |}
 </div>
 
