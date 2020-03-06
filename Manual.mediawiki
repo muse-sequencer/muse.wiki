@@ -314,39 +314,39 @@ MusE arranges your music in <span class="textit">tracks</span> and <span class="
 
 There are two general classes of tracks: MIDI tracks and audio tracks. MIDI tracks (and drum tracks which are internally MIDI tracks) can hold note data. The Wave track is a type of audio track which holds wave data. There are also several other kinds of audio tracks.
 
-==== MIDI tracks ====
+=== MIDI tracks ===
 
 MIDI and drum tracks hold MIDI event data. They don't differ much, except that drum tracks offer a special editor which is more suitable for drum editing.
 
-==== Wave tracks ====
+=== Wave tracks ===
 
 They hold audio data which can be just played back or be piped through effect plugin chains. They offer automation for these plugins.
 
-==== Audio input tracks ====
+=== Audio input tracks ===
 
 These provide the path for your audio data from outside into your project. Set up the physical audio inputs you want to connect your audio input track with, and then route the input tracks to various other tracks such as wave tracks.
 
-==== Audio output tracks ====
+=== Audio output tracks ===
 
 These provide the path for your project's audio data to outside. Set up the physical audio outputs you want to connect your audio out track with, and then route various other tracks, such as wave tracks, to the output tracks.
 
-==== Audio group tracks ====
+=== Audio group tracks ===
 
 Group tracks are like busses, where you can route other tracks to them, then route the groups to other tracks. Since group tracks have all the features of other audio tracks, like volume and pan, they provide a convenient common routing point where you have control of the sound before it is passed to other tracks.
 
-==== </span> <span id="aux_tracks"></span>Audio aux tracks ====
+=== Audio aux tracks ===
 
 These provide a more convenient way to mix several audio tracks together. With each audio aux track added, other audio tracks will gain a common send knob for adjusting the level sent to the aux track. This can be more convenient than using several group tracks.
 
-==== Synthesizer tracks ====
+=== Synthesizer tracks ===
 
 This type of track is a software synthesizer which MIDI and drum tracks can be assigned to.
 
-==== Creation ====
+=== Creation ===
 
 You can create a track by either right-clicking in the arranger's track list and then adding the desired track, or via the edit menu.
 
-==== Attributes ====
+=== Attributes ===
 
 Tracks have several attributes:
 
@@ -372,23 +372,15 @@ The submenus let you select the color you want to associate with the automation 
 
 In the arranger and the part editors, you'll have a trackinfo sidebar on the left side. You can set up track-type specific things there.
 
-==== MIDI trackinfo sidebar ====
+=== MIDI trackinfo sidebar ===
 
 The MIDI trackinfo sidebar lets you change program, volume, pan and more. This sidebar can also be viewed at the left of the pianoroll editor.
 
-===== Old style drum tracks: =====
-
-These are MIDI tracks as well, but with a few differences. They allow you to map certain drum sounds with different input notes, and you can change the output settings of a certain &quot;drum instrument&quot; without having to alter each single event.
-
-However, they have certain limitations: They only can handle 128 sounds (even if you have more synthes), they aren't really compatible with MIDI tracks (you can interchange parts between them, but if you touched the drum list, you'll get unexpected results), you can't set a program for the used channel and more.
-
-=== New style drum tracks ===
-
-Because of these limitations, we introduced the new-style drum tracks. They're not fully compatible with the old drum tracks, so the old are still retained. Under &quot;Global Settings&quot;, &quot;GUI settings&quot;, you can set up whether you prefer the old or new.
+=== Drum tracks ===
 
 They are handled exactly like plain MIDI tracks (staying compatible with them), and offer all of the functionality, though in a different way. They allow you to re-order the drum map efficiently, you can open parts from multiple drum tracks in <span class="textit">one</span> drum editor (MusE will separate the sounds from different tracks according to your settings, see the &quot;Window Config&quot; menu), and you can set programs as with normal MIDI tracks.
 
-===== MIDI trackinfo controls: =====
+==== MIDI trackinfo controls: ====
 
 ; '''Output port:'''
 : This drop-down list selects the midi port to send midi output from this track.
@@ -432,11 +424,11 @@ The 'All' button simply stores all three Program (and banks), Volume, and Pan va
 
 <span class="textit">Tip:</span> If the Song Type is GM, GS, or XG, you may need to store desired values at transport position zero, otherwise your adjustments may be overridden by the instrument when the transport is moved back to position zero. If this behaviour is undesired, you can set the Song Type to 'NO' meaning no song type.
 
-==== Audio trackinfo sidebar ====
+=== Audio trackinfo sidebar ===
 
 Unlike the midi trackinfo sidebar, the audio trackinfo side bar is nothing more than an embedded audio mixer strip, the exact same strip as found in the mixers. (See mixer [[#mixer|2.2.2]]).
 
-===== Effects rack: =====
+==== Effects rack: ====
 
 On the top of the audio trackinfo sidebar, there is an effects rack which allows you to apply various plugins on the audio. For more information on this, refer to [[#effects_rack|2.6.1]].
 
