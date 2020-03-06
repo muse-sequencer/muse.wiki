@@ -1,0 +1,1 @@
+[Test](https://github.com/muse-sequencer/muse/wiki/Docu#getting-up-and-running)
