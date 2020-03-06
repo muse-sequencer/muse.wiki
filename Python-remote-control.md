@@ -8,7 +8,9 @@ It requires Pyro 4 (Python Remote Objects).
 
 Once Python and Pyro have been installed, support them by
  setting this MusE cmake option to 'ON':
-    ENABLE_PYTHON   (Default is 'OFF')
+
+`ENABLE_PYTHON`   
+(Default is 'OFF')
 
 Then build and install MusE.
 
@@ -23,9 +25,9 @@ Pyro won't broadcast if the host name resolves to 127.0.0.1,
 
 If desired, the Pyro nameserver can be started manually
  before starting MusE, for example like this:
-python -m Pyro4.naming [-n <hostname>] [-p <port>]
+`python -m Pyro4.naming [-n <hostname>] [-p <port>]`
  or
-python3 -m Pyro4.naming [-n <hostname>] [-p <port>]
+`python3 -m Pyro4.naming [-n <hostname>] [-p <port>]`
 
 If a Pyro nameserver is NOT already running when MusE
  is started, MusE will automatically start it for you,
@@ -33,15 +35,16 @@ If a Pyro nameserver is NOT already running when MusE
 
 The Pyro nameserver host name and port can be set with
  these MusE command line options:
---pyro-ns-host<host>  --pyro-ns-port<port>
+`--pyro-ns-host<host>  --pyro-ns-port<port>`
 
 The Pyro daemon host name and port can be set with
  these MusE command line options:
---pyro-daemon-host=<host> --pyro-daemon-port<port>
+`--pyro-daemon-host=<host> --pyro-daemon-port<port>`
 
 The Pyro communication timeout can be set with
  this MusE command line option:
- --pyro-comm-timeout<time (s)>
+ `--pyro-comm-timeout<time (s)>`
+
 It is set to about five seconds by default.
 When closing MusE, there may be noticable delay of
  up to the given amount of time.
