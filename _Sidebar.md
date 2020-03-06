@@ -20,7 +20,7 @@
 * [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
 * [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
-* [Usage](https://github.com/muse-sequencer/muse/wiki/Documentation#usage)
+* [Usage](https://github.com/muse-sequencer/muse/wiki/usage)
 
 **Special topics**
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
