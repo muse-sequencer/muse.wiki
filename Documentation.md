@@ -62,9 +62,8 @@ packager.
 Building MusE from source is not hard, there are a number of
 prerequistes that must be met but the actual building should be painless
 (ha, famous last words).  
-Please follow the README in the source package and/or read the
-instructions on the homepage:
-<http://muse-sequencer.org/index.php/Installation>
+Please follow the instructions in the README file:
+<https://github.com/muse-sequencer/muse/README.md>
 
 ### Hardware
 
@@ -182,7 +181,7 @@ vam-0.
 Now select the drawing tool icon from the toolbar, alternatively press
 the shortcut key **D**. Move the mouse over to
 the arranger canvas as referenced in Fig.
-[2.8](#fig:Main_Window "wikilink") and point at the midi track, the
+[2.8](#basic-overview) and point at the midi track, the
 mouse should have changed to a small pencil. Draw a Part along the midi
 track using the mouse. For this exercise it is not important where or
 how large the drawn Part is. When you are done double click on the drawn
