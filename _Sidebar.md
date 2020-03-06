@@ -4,6 +4,8 @@
 
 [Helping](https://github.com/muse-sequencer/muse/wiki/Helping)
 
+[Internationalisation](https://github.com/muse-sequencer/muse/wiki/Internationalisation) 
+
 **Media**
 * [Screenshots](https://github.com/muse-sequencer/muse/wiki/Screenshots)
 * [Tutorials](https://github.com/muse-sequencer/muse/wiki/Tutorials)
@@ -18,7 +20,6 @@
 * [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
 * [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
-* [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
 
 **Special topics**
-* [Internationalisation](https://github.com/muse-sequencer/muse/wiki/Internationalisation) 
+* [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
