@@ -64,21 +64,13 @@ A splash screen should pop up followed by the main application window and you ar
 If an error like the screenshot below pops up the Jack audio server is either not running or started as a different user than what you are trying to start MusE as.
 
 <div align="CENTER">
-
-<span id="fig:no_audio"></span><span id="101"></span>
 {|
 |+ '''Figure 2.1:''' Jack server missing
 |width="100%"|
-<div align="CENTER">
-
-
-
-</div>
 [[File:./no_audio.png|506x178px|Image no_audio]]
 |}
-
-
 </div>
+
 === <span id="SECTION00314700000000000000">Midi only</span> ===
 
 MusE can be started in Midi-only mode where MusE does not have any external dependencies apart from ALSA midi. In this case start MusE from a terminal: <code>$&gt; muse2 -a</code>
