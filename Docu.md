@@ -118,9 +118,10 @@ If an error like the screenshot below pops up the Jack audio server is
 either not running or started as a different user than what you are
 trying to start MusE as.
 
-<div align="CENTER">
 ![Image no_audio](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
 
+<div align="CENTER">
+![Image](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
 |                                                                                                      |
 | ---------------------------------------------------------------------------------------------------- |
 | [506x178px|Image no\_audio](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png "wikilink") |
