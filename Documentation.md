@@ -18,7 +18,7 @@ recording process, creation, editing, mastering.
 keyboard, e.g. **CTRL+C** means to press and
 hold the control key while pressing the c key. Make sure you know where
 you have it so you won't accidentally lose control (bad jokes are the
-best jokes, so say we all\!).  
+best jokes, so say we all!).  
 **SHIFT** refers to the shift key on the
 keyboard, see above for usage  
 **ALT** refers to the alt key on the keyboard,
@@ -167,7 +167,7 @@ can make sound.
 
 With MusE up and running right click in the Track-pane (see Fig.
 [2.8](#fig:Main_Window "wikilink")) and select **Add
-Synth \> MESS \> vam soft synth**. A Soft Synth track called vam-0
+Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
 should appear as well as a separate GUI for the synthesizer.
 
 Now right click once more in the Track-pane and select
@@ -332,15 +332,15 @@ should see the following configuration.
 Note the buttons on each mixer strip. hover over them to see their
 functionality. For more information on all the buttons see coming
 chapters about the mixer. For now lets just do what we must.  
-1\. click on the stereo symbol over the slider to change the input to a
+1. click on the stereo symbol over the slider to change the input to a
 mono track.  
-2\. do the same for the wave track (optional)  
-3\. click on the Mute (gray speaker) icon on the input track to unmute
+2. do the same for the wave track (optional)  
+3. click on the Mute (gray speaker) icon on the input track to unmute
 it.  
-4\. click on the input routing button (see the tooltip, it looks like a
+4. click on the input routing button (see the tooltip, it looks like a
 tele plug) on the input track and select an appropriate connection from
 your system.  
-5\. click on the output routing button on the input track and select
+5. click on the output routing button on the input track and select
 **Track 1**  
   
 Already after the meter on the input track should be able to display
@@ -406,7 +406,7 @@ that.
 Note the check box for creating a project folder, when working with
 audio this is very much recommended or you may soon loose track of what
 audio files belong to which song.  
-Finally we are ready to start recording\! The process is completed by
+Finally we are ready to start recording! The process is completed by
 clicking on the **Play** button in the Arranger.
 If all went well MusE then starts to record a wave file from the Input
 Track placed in your song directory.  
@@ -474,7 +474,7 @@ of a drum track.
 
 ## Mixer
 
-Choosing **View \> Mixer A** or
+Choosing **View > Mixer A** or
 **B** from the menu in the main window will
 bring up the mixer as viewed below. The mixer will open with all options
 enabled, showing channel strips for all tracks in the current setup,
