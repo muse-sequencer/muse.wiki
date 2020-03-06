@@ -119,7 +119,7 @@ either not running or started as a different user than what you are
 trying to start MusE as.
 
 <div align="CENTER">
-![](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
+![Image no_audio](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
 
 |                                                                                                      |
 | ---------------------------------------------------------------------------------------------------- |
