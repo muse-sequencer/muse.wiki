@@ -64,10 +64,11 @@ A splash screen should pop up followed by the main application window and you ar
 If an error like the screenshot below pops up the Jack audio server is either not running or started as a different user than what you are trying to start MusE as.
 
 <div align="CENTER">
-
-'''Figure 2.1:''' Jack server missing
-[[File:https://github.com/muse-sequencer/muse/wiki/no_audio.png]]
-
+{|
+|+ '''Figure 2.1:''' Jack server missing
+|width="100%"|
+[[File:https://github.com/muse-sequencer/muse/wiki/no_audio.png|506x178px|Image no_audio]]
+|}
 </div>
 
 === <span id="SECTION00314700000000000000">Midi only</span> ===
