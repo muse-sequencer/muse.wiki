@@ -1,1 +1,30 @@
-[Test](https://github.com/muse-sequencer/muse/wiki/Docu#getting-up-and-running)
+[News](https://github.com/muse-sequencer/muse/wiki/News)
+
+[Download](https://github.com/muse-sequencer/muse/wiki/Download)
+
+[Helping](https://github.com/muse-sequencer/muse/wiki/Helping)
+
+[Internationalisation](https://github.com/muse-sequencer/muse/wiki/Internationalisation) 
+
+**Media**
+* [Screenshots](https://github.com/muse-sequencer/muse/wiki/Screenshots)
+* [Tutorials](https://github.com/muse-sequencer/muse/wiki/Tutorials)
+* [Demos](https://github.com/muse-sequencer/muse/wiki/Demos)
+
+**Documentation**
+* [Introduction](https://github.com/muse-sequencer/muse/wiki/Documentation#introduction)
+* [Basic overview](https://github.com/muse-sequencer/muse/wiki/Documentation#basic-overview)
+* [Tracks and parts](https://github.com/muse-sequencer/muse/wiki/Documentation#tracks-and-parts)
+* [Routes](https://github.com/muse-sequencer/muse/wiki/Documentation#routes)
+* [Track soloing](https://github.com/muse-sequencer/muse/wiki/Documentation#track-soloing)
+* [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
+* [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
+* [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
+* [Usage](https://github.com/muse-sequencer/muse/wiki/usage)
+* [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
+
+**Special topics**
+* [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
+* [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
+* [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
+* [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
