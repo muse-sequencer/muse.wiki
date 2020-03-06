@@ -32,14 +32,14 @@ There are several ways to install MusE depending on your situation. The most con
 === Installation from source ===
 
 Building MusE from source is not hard, there are a number of prerequistes that must be met but the actual building should be painless (ha, famous last words).<br />
-Please follow the README in the source package and/or read the instructions on the homepage: <code>http://muse-sequencer.org/index.php/Installation</code>
+Please follow the README in the source package and/or read the instructions on the homepage: http://muse-sequencer.org/index.php/Installation
 
 === Hardware ===
 
 MusE on the Linux platform supports midi through ALSA and Jack-midi and audio through Jack. For information on what hardware is supported there are some convenient places to check:
 
-* Alsa soundcard matrix at <code>http://www.alsa-project.org/main/index.php/Matrix:Main</code>
-* <code>http://FFADO.org</code> for firewire devices.
+* Alsa soundcard matrix at http://www.alsa-project.org/main/index.php/Matrix:Main
+* http://FFADO.org for firewire devices.
 
 Also, as is often a very good approach for Linux and open source, the various forums available on the internet often contain good information. Chances are someone has already tried your configuration and/or had your specific problem and the solution is already written down.
 
@@ -49,7 +49,7 @@ After installation the binary muse2 is installed on the computer. If MusE was in
 
 === Audio preconditions ===
 
-In the standard case MusE expects to find and connect to the Jack audio server <code>http://jackaudio.org</code>. Make sure jack is installed (if MusE was installed with a distribution-package Jack will very likely already be installed) For Jack to run with best performance your system should be sufficiently tuned to allow it to run with realtime capabilities. The realtime configuration is configuration of the operating system and roughly consists of two parts.
+In the standard case MusE expects to find and connect to the Jack audio server http://jackaudio.org. Make sure jack is installed (if MusE was installed with a distribution-package Jack will very likely already be installed) For Jack to run with best performance your system should be sufficiently tuned to allow it to run with realtime capabilities. The realtime configuration is configuration of the operating system and roughly consists of two parts.
 
 # By default on most distros only the superuser lets applications setup realtime capabilities. Please see the APPENDIX for setting up realtime
 # Maximizing performance. A standard linux installation may not able to reach the performance required by a power user. This requires exchanging the linux kernel for a so called lowlatency kernel, this is also covered by the realtime APPENDIX.
@@ -287,8 +287,7 @@ Above is the main window of MusE, the Arranger, this is what greets you when lau
 
 
 </div>
-== </span> <span id="mixer"></span><br />
-Mixer ==
+== Mixer ==
 
 Choosing <span class="textbf">View &gt; Mixer A</span> or <span class="textbf">B</span> from the menu in the main window will bring up the mixer as viewed below. The mixer will open with all options enabled, showing channel strips for all tracks in the current setup, depending on how far you have gotten this view may become very large, at which point it may be a good idea to limit what is viewed in the Mixer. From the view menu all the different kinds of tracks can be toggled on/off from the mixer. Some may find it a good idea to use the two mixers A and B setup with different setup and store this in your song template(s), more about this in the Song Template section. It can be argued that everything in MusE is a track analogous to the Unix idiom that everything is a file. The types of tracks visible in the mixer (and track-pane) are:
 
@@ -687,7 +686,7 @@ Try left-clicking on the &quot;Ports&quot; column of some MIDI track. If you use
 
 ==== Minimum control period ====
 
-Plugins can usually process an arbitrarily small (or large) amount of samples. If some plugin control value changes continuously, to provide ideal listening experience, MusE would need to call the plugin 44100 times a second, asking for one single value at a time. With the minimum control period setting, the user can force MusE to ask the plugin for at least N values. Setting this value to 64 would in this situation make MusE call the plugin <span class="MATH">[[File:img1.png|91x35px|$689=\frac{44100}{64})$]]</span> times a second, asking for 64 values at a time. While doing this will reduce accuracy of control changes, it may also reduce CPU usage, because calling the plugin more often, requesting smaller chunks, is more expensive than calling it seldomly, requesting larger chunks.
+Plugins can usually process an arbitrarily small (or large) amount of samples. If some plugin control value changes continuously, to provide ideal listening experience, MusE would need to call the plugin 44100 times a second, asking for one single value at a time. With the minimum control period setting, the user can force MusE to ask the plugin for at least N values. Setting this value to 64 would in this situation make MusE call the plugin 689 = 44100/64 times a second, asking for 64 values at a time. While doing this will reduce accuracy of control changes, it may also reduce CPU usage, because calling the plugin more often, requesting smaller chunks, is more expensive than calling it seldomly, requesting larger chunks.
 
 ===== Recommendation =====
 
