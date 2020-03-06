@@ -21,10 +21,10 @@
 * [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
 * [Usage](https://github.com/muse-sequencer/muse/wiki/usage)
+* [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
 
 **Special topics**
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
-* [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
 * [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
 * [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
 * [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
