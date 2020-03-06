@@ -66,7 +66,7 @@ If an error like the screenshot below pops up the Jack audio server is either no
 {|
 |+ '''Figure 2.1:''' Jack server missing
 |width="100%"|
-[[https://github.com/muse-sequencer/muse/wiki/no_audio.png|506x178px|Image no_audio]]
+[[https://github.com/muse-sequencer/muse/wiki/man/no_audio.png|506x178px|Image no_audio]]
 |}
 </div>
 
@@ -94,7 +94,7 @@ Now right click once more in the Track-pane and select <span class="textbf">Add 
 
 <div align="CENTER">
 
-r0.05 [[https://github.com/muse-sequencer/muse/wiki/arrow_tool.png|23x23px|Image arrow_tool]]
+r0.05 [[https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png|23x23px|Image arrow_tool]]
 
 </div>
 Now select the drawing tool icon from the toolbar, alternatively press the shortcut key <span class="textbf">D</span>. Move the mouse over to the arranger canvas as referenced in Fig. [[#fig:Main_Window|2.8]] and point at the midi track, the mouse should have changed to a small pencil. Draw a Part along the midi track using the mouse. For this exercise it is not important where or how large the drawn Part is. When you are done double click on the drawn part. This will open up the Piano Roll editor. To the left of the Piano Roll there are piano keys in a vertical line, try clicking on the keys in this virtual keyboard each click should be rewarded with a synth sound (maybe of questionable quality, a sound nevertheless)
@@ -110,7 +110,7 @@ Now select the drawing tool icon from the toolbar, alternatively press the short
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/vam_synth.png|750x560px|Image vam_synth]]
+[[https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png|750x560px|Image vam_synth]]
 |}
 
 
@@ -130,7 +130,7 @@ If you got sound from the previous exercise you can carry on to the next, or kee
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_with_midi_editor_vam.png|914x679px|Image main_window_with_midi_editor_vam]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png|914x679px|Image main_window_with_midi_editor_vam]]
 |}
 
 
@@ -141,7 +141,7 @@ When pressing one of the keys on virtual Keyboard the Meter on the Mixer Strip s
 
 <div align="CENTER">
 
-r0.25 [[https://github.com/muse-sequencer/muse/wiki/output_routing.png|231x318px|Image output_routing]]
+r0.25 [[https://github.com/muse-sequencer/muse/wiki/man/output_routing.png|231x318px|Image output_routing]]
 
 </div>
 Click on the outputs to select them, if you did changes here go back and try clicking on the Piano Roll keyboard again, hopefully it helped. If there still are problems make sure your system actually can make sound through Jack, this is however getting outside the scope of this manual.<br />
@@ -170,7 +170,7 @@ When MusE is first started right click in an empty space on the track view
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_add_track.png|782x498px|Image main_window_add_track]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png|782x498px|Image main_window_add_track]]
 |}
 
 
@@ -188,7 +188,7 @@ and select <span class="textbf">Add Audio Input</span>. Right click again and al
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/mixer_with_one_input.png|216x418px|Image mixer_with_one_input]]
+[[https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png|216x418px|Image mixer_with_one_input]]
 |}
 
 
@@ -216,7 +216,7 @@ In the mixer click on the red <span class="textbf">record</span> dot on the Audi
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/mixer_with_one_input_buttons.png|217x166px|Image mixer_with_one_input_buttons]]
+[[https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png|217x166px|Image mixer_with_one_input_buttons]]
 |}
 
 
@@ -236,7 +236,7 @@ All fine and dandy. Now bring up the arranger window and find the round, red on 
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/project_my_first_song.png|575x405px|Image project_my_first_song]]
+[[https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png|575x405px|Image project_my_first_song]]
 |}
 
 
@@ -264,7 +264,7 @@ In this section we will make a step by step walk-through of all the different ed
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_annotated.png|846x571px|Image main_window_annotated]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png|846x571px|Image main_window_annotated]]
 |}
 
 
@@ -282,7 +282,7 @@ Above is the main window of MusE, the Arranger, this is what greets you when lau
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_with_arrangement.png|1051x635px|Image main_window_with_arrangement]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png|1051x635px|Image main_window_with_arrangement]]
 |}
 
 
@@ -294,7 +294,7 @@ Choosing <span class="textbf">View &gt; Mixer A</span> or <span class="textbf">B
 
 <div align="CENTER">
 
-r0.5 [[https://github.com/muse-sequencer/muse/wiki/mixer.png|672x424px|Image mixer]]
+r0.5 [[https://github.com/muse-sequencer/muse/wiki/man/mixer.png|672x424px|Image mixer]]
 
 </div>
 * Audio output
@@ -456,14 +456,14 @@ Routes are how tracks are connected together and to the outside world. (They are
 
 <div align="CENTER">
 
-r0.25 [[https://github.com/muse-sequencer/muse/wiki/output_routing.png|231x318px|Image output_routing]]
+r0.25 [[https://github.com/muse-sequencer/muse/wiki/man/output_routing.png|231x318px|Image output_routing]]
 
 </div>
 Meanwhile MIDI and drum tracks allow you to route available MIDI ports and channels to the track using a handy popup matrix.
 
 <div align="CENTER">
 
-r0.25 [[https://github.com/muse-sequencer/muse/wiki/midi_routing_matrix.png|522x158px|Image midi_routing_matrix]]
+r0.25 [[https://github.com/muse-sequencer/muse/wiki/man/midi_routing_matrix.png|522x158px|Image midi_routing_matrix]]
 
 </div>
 == Anti circular routing ==
@@ -495,7 +495,7 @@ In order to solo a track and mute others so that it is heard, MusE employs 'phan
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/soloing_window.png|529x476px|Image soloing_window]]
+[[https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png|529x476px|Image soloing_window]]
 |}
 
 
@@ -589,7 +589,7 @@ Here is a screenshot of automation WRITE mode, and some automation data, with th
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_with_automation.png|782x524px|Image main_window_with_automation]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png|782x524px|Image main_window_with_automation]]
 |}
 
 
@@ -624,7 +624,7 @@ The 'Ctrl' popup menu (bottom left) shows available midi controllers and the gre
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/main_window_with_midi_automation.png|628x620px|Image main_window_with_midi_automation]]
+[[https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png|628x620px|Image main_window_with_midi_automation]]
 |}
 
 
@@ -656,7 +656,7 @@ Try left-clicking on the &quot;Ports&quot; column of some MIDI track. If you use
 
 
 </div>
-[[https://github.com/muse-sequencer/muse/wiki/midi_config_window.png|865x597px|Image midi_config_window]]
+[[https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png|865x597px|Image midi_config_window]]
 |}
 
 
