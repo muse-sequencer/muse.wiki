@@ -14,21 +14,21 @@ recording process, creation, editing, mastering.
 
 ## Definitions
 
-<span class="textbf">CTRL</span> refers to the control key on the
-keyboard, e.g. <span class="textbf">CTRL+C</span> means to press and
+**CTRL** refers to the control key on the
+keyboard, e.g. **CTRL+C** means to press and
 hold the control key while pressing the c key. Make sure you know where
 you have it so you won't accidentally lose control (bad jokes are the
 best jokes, so say we all\!).  
-<span class="textbf">SHIFT</span> refers to the shift key on the
+**SHIFT** refers to the shift key on the
 keyboard, see above for usage  
-<span class="textbf">ALT</span> refers to the alt key on the keyboard,
+**ALT** refers to the alt key on the keyboard,
 see above for usage  
 `$>` is used as a generic definition for a terminal prompt. When the
 manual lists a command that shall be typed, the prompt is not part of
 the command.  
 Keys are always referred to in bold uppercase, e.g.
-<span class="textbf">A</span>. For instance
-<span class="textbf">SHIFT+A</span> for the key a pressed together with
+**A**. For instance
+**SHIFT+A** for the key a pressed together with
 the shift key.  
 Sometimes terminal examples are written tabbed in with a fixed font to
 visualize more closely what something looks like on the screen. E.g.  
@@ -111,16 +111,33 @@ roughly consists of two parts.
 
 Find MusE in the menu or open a terminal and enter muse2.
 
-`$> muse2`  
+`$> muse2` 
+ 
 A splash screen should pop up followed by the main application window
-and you are off\!  
+and you are off!  
 If an error like the screenshot below pops up the Jack audio server is
 either not running or started as a different user than what you are
 trying to start MusE as.
 
-![no_audio](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
 
-**Figure 2.1:** Jack server missing
+<div align="CENTER">
+
+<table style="width:10%;">
+<caption><strong>Figure 2.1:</strong>Jack server missing</caption>
+<colgroup>
+<col style="width: 10%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><div align="CENTER">
+</div>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/no_audio.png"></img></p></td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
 
 ### Midi only
 
@@ -149,21 +166,21 @@ can make sound.
 ### Soft synth test
 
 With MusE up and running right click in the Track-pane (see Fig.
-[2.8](#fig:Main_Window "wikilink")) and select <span class="textbf">Add
-Synth \> MESS \> vam soft synth</span>. A Soft Synth track called vam-0
+[2.8](#fig:Main_Window "wikilink")) and select **Add
+Synth \> MESS \> vam soft synth**. A Soft Synth track called vam-0
 should appear as well as a separate GUI for the synthesizer.
 
 Now right click once more in the Track-pane and select
-<span class="textbf">Add Midi Track</span>. Another track appears called
+**Add Midi Track**. Another track appears called
 Track 1, and its track list Port column should show it is bound to the
 synth that was just created vam-0. If it is not, click on the Track 1
 Port column to open a drop-down list of available devices and choose
 vam-0.
 
-![no_audio](https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png)
+![Arrow_tool](https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png)
 
 Now select the drawing tool icon from the toolbar, alternatively press
-the shortcut key <span class="textbf">D</span>. Move the mouse over to
+the shortcut key **D**. Move the mouse over to
 the arranger canvas as referenced in Fig.
 [2.8](#fig:Main_Window "wikilink") and point at the midi track, the
 mouse should have changed to a small pencil. Draw a Part along the midi
@@ -174,8 +191,6 @@ Roll there are piano keys in a vertical line, try clicking on the keys
 in this virtual keyboard each click should be rewarded with a synth
 sound (maybe of questionable quality, a sound nevertheless)
 
-<span id="fig:vam_synth"></span><span id="123"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.2:</strong> vam synthesizer</caption>
 <colgroup>
@@ -185,7 +200,7 @@ sound (maybe of questionable quality, a sound nevertheless)
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -200,7 +215,6 @@ in the track-pane.
 
 <div align="CENTER">
 
-<span id="fig:Midi_editor"></span><span id="129"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.3:</strong> Midi editor view</caption>
@@ -211,7 +225,7 @@ in the track-pane.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png" title="wikilink">914x679px|Image main_window_with_midi_editor_vam</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -237,8 +251,7 @@ on your system.
 
 <div align="CENTER">
 
-r0.25 [231x318px|Image
-output\_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png "wikilink")
+![output_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png)
 
 </div>
 
@@ -248,12 +261,12 @@ there still are problems make sure your system actually can make sound
 through Jack, this is however getting outside the scope of this
 manual.  
   
-<span class="textit">This might be the time to bring up the concept of
+*This might be the time to bring up the concept of
 community support. Open source software could never be what it is
 without the support given by individuals on forums and mailinglists, if
 the information given in this document is not enough, try googling your
 problem and/or get in touch with one of the online forums for MusE or
-Linux audio in general. See some pointers in the Support chapter.</span>
+Linux audio in general. See some pointers in the Support chapter.*
 
 ### Recording Midi
 
@@ -275,8 +288,6 @@ view
 
 <div align="CENTER">
 
-<span id="fig:Add_track"></span><span id="142"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.4:</strong> Add track</caption>
 <colgroup>
@@ -286,22 +297,20 @@ view
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png" title="wikilink">782x498px|Image main_window_add_track</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png"></img></p></td>
 </tr>
 </tbody>
 </table>
 
 </div>
 
-and select <span class="textbf">Add Audio Input</span>. Right click
-again and also select <span class="textbf">Add Wave Track</span>. Two
+and select **Add Audio Input**. Right click
+again and also select **Add Wave Track**. Two
 additional tracks are now visible in the Arranger, "Input 1" and "Track
-1", bring up the mixer with <span class="textbf">F10</span> and you
+1", bring up the mixer with **F10** and you
 should see the following configuration.
 
 <div align="CENTER">
-
-<span id="fig:Mixer_with_one_input"></span><span id="150"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.5:</strong> Mixer with one input</caption>
@@ -312,7 +321,7 @@ should see the following configuration.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png" title="wikilink">216x418px|Image mixer_with_one_input</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -332,7 +341,7 @@ it.
 tele plug) on the input track and select an appropriate connection from
 your system.  
 5\. click on the output routing button on the input track and select
-<span class="textbf">Track 1</span>  
+**Track 1**  
   
 Already after the meter on the input track should be able to display
 that there is incoming sound from your sound source. If there actually
@@ -344,7 +353,7 @@ guidance as to where the audio files should be placed. Now as it happens
 MusE will prohibit us from starting a recording until the songfile has
 been stored. So lets take advantage of this behaviour and just go ahead
 and try to record. Let's get started.  
-In the mixer click on the red <span class="textbf">record</span> dot on
+In the mixer click on the red **record** dot on
 the Audio Track to arm it for recording (or enable if you will). Now
 when there is audio coming into the input it will also show up on the
 Audio Track. Also note that all the input and output routing buttons on
@@ -352,8 +361,6 @@ the tracks now have the same gray color, this means that all of the
 tracks have a proper connection.
 
 <div align="CENTER">
-
-<span id="fig:Mixer_buttons"></span><span id="157"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.6:</strong> Mixer buttons</caption>
@@ -364,7 +371,7 @@ tracks have a proper connection.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png" title="wikilink">217x166px|Image mixer_with_one_input_buttons</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -373,14 +380,12 @@ tracks have a proper connection.
 
   
 All fine and dandy. Now bring up the arranger window and find the round,
-red on white <span class="textbf">record</span> button and click on it.
+red on white **record** button and click on it.
 This is your queue to MusE to prepare for recording. However since we
 have not saved our song we are presented with a dialog to do just
 that.  
 
 <div align="CENTER">
-
-<span id="fig:Save_song"></span><span id="163"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.7:</strong> Save song</caption>
@@ -391,7 +396,7 @@ that.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png" title="wikilink">575x405px|Image project_my_first_song</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -402,13 +407,13 @@ Note the check box for creating a project folder, when working with
 audio this is very much recommended or you may soon loose track of what
 audio files belong to which song.  
 Finally we are ready to start recording\! The process is completed by
-clicking on the <span class="textbf">Play</span> button in the Arranger.
+clicking on the **Play** button in the Arranger.
 If all went well MusE then starts to record a wave file from the Input
 Track placed in your song directory.  
-When you wish to stop recording press <span class="textbf">Stop</span>
+When you wish to stop recording press **Stop**
 in the Arranger, now the resulting waveform should be visible in the
 Arranger. After rewinding the Play position and pressing
-<span class="textbf">Play</span> again the resulting sound should be
+**Play** again the resulting sound should be
 audible through the connected output.
 
 # Basic overview
@@ -418,11 +423,7 @@ different editors, their purpose and what functions they support.
 
 ## Main/Arranger
 
-<span id="Main_Arranger"></span>
-
 <div align="CENTER">
-
-<span id="fig:Main_Window"></span><span id="174"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.8:</strong> MusE main window</caption>
@@ -433,7 +434,7 @@ different editors, their purpose and what functions they support.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png" title="wikilink">846x571px|Image main_window_annotated</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -455,8 +456,6 @@ of a drum track.
 
 <div align="CENTER">
 
-<span id="fig:Main_Window_with_arrangement"></span><span id="179"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.9:</strong> MusE main window with arrangement</caption>
 <colgroup>
@@ -466,7 +465,7 @@ of a drum track.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png" title="wikilink">1051x635px|Image main_window_with_arrangement</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -475,8 +474,8 @@ of a drum track.
 
 ## Mixer
 
-Choosing <span class="textbf">View \> Mixer A</span> or
-<span class="textbf">B</span> from the menu in the main window will
+Choosing **View \> Mixer A** or
+**B** from the menu in the main window will
 bring up the mixer as viewed below. The mixer will open with all options
 enabled, showing channel strips for all tracks in the current setup,
 depending on how far you have gotten this view may become very large, at
@@ -491,8 +490,7 @@ track-pane) are:
 
 <div align="CENTER">
 
-[672x424px|Image
-mixer](https://github.com/muse-sequencer/muse/wiki/man/mixer.png "wikilink")
+![mixer](https://github.com/muse-sequencer/muse/wiki/man/mixer.png)
 
 </div>
 
@@ -510,8 +508,8 @@ midi tracks are different in the Mixer than in the Track-pane view.
 
 # Tracks and parts
 
-MusE arranges your music in <span class="textit">tracks</span> and
-<span class="textit">parts</span>. The following section shall provide
+MusE arranges your music in *tracks* and
+*parts*. The following section shall provide
 you an overview of how things are done with MusE. If you are or were a
 Cubase or Cakewalk user, you will feel familiar with this.
 
@@ -577,11 +575,11 @@ list and then adding the desired track, or via the edit menu.
 Tracks have several attributes:
 
   - **Mute:**  
-    If you click on the <span class="textit">Mute</span> field (denoted
+    If you click on the *Mute* field (denoted
     with a "M" column header), the track gets muted and stops producing
     sound.
   - **Solo:**  
-    <span id="track_attr_solo"></span> The solo button ("S" column
+    The solo button ("S" column
     header) singles out a track for listening. It mutes some other
     tracks but may phantom solo others. For more info see the section on
     soloing: [2.5](#track_soloing "wikilink") and phantom soloing:
@@ -602,7 +600,7 @@ Tracks have several attributes:
     any kind of audio tracks, this is the number of channels (mono,
     stereo).
   - **Automation:**  
-    <span id="track_attr_automation"></span> For audio tracks, this lets
+    For audio tracks, this lets
     you set up the automation display in the arranger. (See automation
     [2.7.1](#audio_automation "wikilink")). Clicking this will provide
     you with a popup menu with lots of submenus. Clicking on a submenu
@@ -612,7 +610,7 @@ Tracks have several attributes:
 The submenus let you select the color you want to associate with the
 automation parameter. There you can also assign midi controllers to the
 parameters, a dialog is shown where you can manually choose the midi
-controller, with a <span class="textit">learn</span> button to 'listen
+controller, with a *learn* button to 'listen
 for' and automatically recognize any midi controller operated by you.
 
   - **Clef:**  
@@ -635,7 +633,7 @@ editor.
 They are handled exactly like plain MIDI tracks (staying compatible with
 them), and offer all of the functionality, though in a different way.
 They allow you to re-order the drum map efficiently, you can open parts
-from multiple drum tracks in <span class="textit">one</span> drum editor
+from multiple drum tracks in *one* drum editor
 (MusE will separate the sounds from different tracks according to your
 settings, see the "Window Config" menu), and you can set programs as
 with normal MIDI tracks.
@@ -656,7 +654,7 @@ with normal MIDI tracks.
 
 Depending on your midi devices and settings, there are cases when this
 should be off such as using the same port and channel for input and
-output (otherwise a double-note <span class="textit">echo</span> will be
+output (otherwise a double-note *echo* will be
 heard), and cases when it must be on such as when using a synthesizer
 track as output device.
 
@@ -682,7 +680,7 @@ track as output device.
     Selects the midi instrument patch to be used by the selected output
     port. This is equivalent of dialing the patch in the bank and
     program boxes, except it displays a more friendly patch
-    <span class="textit">name</span> as defined by the selected output
+    *name* as defined by the selected output
     port's midi instrument. See instruments, or port configuration
     [2.8.1](#midi_port_config "wikilink")
   - **H-Bank:**  
@@ -706,7 +704,7 @@ value, so there are no H-Bank and L-Bank buttons.
 The 'All' button simply stores all three Program (and banks), Volume,
 and Pan values at once.
 
-<span class="textit">Tip:</span> If the Song Type is GM, GS, or XG, you
+*Tip:* If the Song Type is GM, GS, or XG, you
 may need to store desired values at transport position zero, otherwise
 your adjustments may be overridden by the instrument when the transport
 is moved back to position zero. If this behaviour is undesired, you can
@@ -727,23 +725,23 @@ information on this, refer to [2.6.1](#effects_rack "wikilink").
 ## Parts
 
 Within MIDI, drum and wave tracks, you can create
-<span class="textit">parts</span>. Parts are chunks of coherent notes or
+*parts*. Parts are chunks of coherent notes or
 wave data which can be moved around, copied, cloned and deleted
 independent from other parts.
 
 Parts are created by selecting the pencil tool and then drawing onto the
 right part area in the arranger. You can move them with the arrow tool,
-delete them using the <span class="textbf">DEL</span> key, and a
+delete them using the **DEL** key, and a
 right-click opens a popup menu. This menu allows you even more stuff,
 such as setting the part's color, saving the part to disk etc.. You can
-use <span class="textbf">CTRL+C</span> and
-<span class="textbf">CTRL+V</span> for copying and pasting parts.
-<span class="textbf">CTRL+B</span> pastes the part as a clone. Pressing
-<span class="textbf">SHIFT</span> additionally provides you a dialog
+use **CTRL+C** and
+**CTRL+V** for copying and pasting parts.
+**CTRL+B** pastes the part as a clone. Pressing
+**SHIFT** additionally provides you a dialog
 which allows you to paste the part multiple times and set more stuff.
 
 You can also copy parts with the mouse by moving the part with the mouse
-while holding down the <span class="textbf">CTRL</span> key.
+while holding down the **CTRL** key.
 
 # Routes
 
@@ -761,8 +759,7 @@ ports.
 
 <div align="CENTER">
 
-[231x318px|Image
-output\_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png "wikilink")
+![output_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png)
 
 </div>
 
@@ -771,8 +768,7 @@ and channels to the track using a handy popup matrix.
 
 <div align="CENTER">
 
-[522x158px|Image
-midi\_routing\_matrix](https://github.com/muse-sequencer/muse/wiki/man/midi_routing_matrix.png "wikilink")
+![midi_routing_matrix](https://github.com/muse-sequencer/muse/wiki/man/midi_routing_matrix.png)
 
 </div>
 
@@ -810,8 +806,6 @@ black square in the track pane solo column. (See track attributes
 
 <div align="CENTER">
 
-<span id="fig:Soloing"></span><span id="295"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.10:</strong> Soloing, with phantom soloing</caption>
 <colgroup>
@@ -821,7 +815,7 @@ black square in the track pane solo column. (See track attributes
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png" title="wikilink">529x476px|Image soloing_window</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -848,7 +842,7 @@ Solo chains are accessed via routing menus. (See solo chain routes
 Plugins are small add-ons which can process a track's data.
 
 MIDI plugins operate on midi and drum tracks, and are found in the
-<span class="textbf">Midi</span> menu.
+**Midi** menu.
 
 Audio plugins can be applied to any track handling audio (that is,
 inputs, outputs, wave tracks, synth tracks). The effects rack section
@@ -952,8 +946,6 @@ with the track pane automation popup menu showing (see track automation
 
 <div align="CENTER">
 
-<span id="fig:audio_automation"></span><span id="329"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.11:</strong> Audio automation graphs</caption>
 <colgroup>
@@ -963,14 +955,13 @@ with the track pane automation popup menu showing (see track automation
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png" title="wikilink">782x524px|Image main_window_with_automation</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png"></img></p></td>
 </tr>
 </tbody>
 </table>
 
 </div>
 
-<span id="midi_automation"></span>
 
 ## Midi automation
 
@@ -1007,7 +998,6 @@ the green dot indicates there is some data.
 
 <div align="CENTER">
 
-<span id="fig:midi_automation"></span><span id="339"></span>
 
 <table style="width:10%;">
 <caption><strong>Figure 2.12:</strong> MIDI automation graphs</caption>
@@ -1018,7 +1008,7 @@ the green dot indicates there is some data.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png" title="wikilink">628x620px|Image main_window_with_midi_automation</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png"></img></p></td>
 </tr>
 </tbody>
 </table>
@@ -1040,7 +1030,6 @@ for example you change MIDI hardware, then you need only modify the
 ports instead of all the tracks using those ports. This is similar to
 the audio input and output track abstraction to the outside world.
 
-<span id="midi_port_config"></span>
 
 #### MIDI port configuration
 
@@ -1054,8 +1043,6 @@ using the synth lets you launch the synth's GUI.
 
 <div align="CENTER">
 
-<span id="fig:midi_config_window"></span><span id="348"></span>
-
 <table style="width:10%;">
 <caption><strong>Figure 2.13:</strong> Midi configuration window</caption>
 <colgroup>
@@ -1065,7 +1052,8 @@ using the synth lets you launch the synth's GUI.
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png" title="wikilink">865x597px|Image midi_config_window</a></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p></td>
+<p><img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p></td>
 </tr>
 </tbody>
 </table>
