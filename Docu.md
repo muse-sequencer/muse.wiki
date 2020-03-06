@@ -1,3 +1,5 @@
+[Test](#getting-up-and-running)
+
 # Introduction
 
 ## A brief history of computer audio and MusE
@@ -119,6 +121,7 @@ either not running or started as a different user than what you are
 trying to start MusE as.
 
 ![Image no_audio](https://github.com/muse-sequencer/muse/wiki/man/no_audio.png)
+
 **Figure 2.1:** Jack server missing
 
 ### Midi only
@@ -159,12 +162,7 @@ synth that was just created vam-0. If it is not, click on the Track 1
 Port column to open a drop-down list of available devices and choose
 vam-0.
 
-<div align="CENTER">
-
-r0.05 [23x23px|Image
-arrow\_tool](https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png "wikilink")
-
-</div>
+[23x23px|Image arrow\_tool](https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png "wikilink")
 
 Now select the drawing tool icon from the toolbar, alternatively press
 the shortcut key <span class="textbf">D</span>. Move the mouse over to
@@ -178,8 +176,6 @@ Roll there are piano keys in a vertical line, try clicking on the keys
 in this virtual keyboard each click should be rewarded with a synth
 sound (maybe of questionable quality, a sound nevertheless)
 
-<div align="CENTER">
-
 <span id="fig:vam_synth"></span><span id="123"></span>
 
 <table style="width:10%;">
@@ -191,12 +187,10 @@ sound (maybe of questionable quality, a sound nevertheless)
 <tr class="odd">
 <td><div align="CENTER">
 </div>
-<p><a href="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png" title="wikilink">750x560px|Image vam_synth</a></p></td>
+<p><a href="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></a></p></td>
 </tr>
 </tbody>
 </table>
-
-</div>
 
 ### Missing sound
 
