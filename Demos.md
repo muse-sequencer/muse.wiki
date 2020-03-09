@@ -2,7 +2,7 @@
 
 ### Videos demonstrating using MusE by Michael Oswald
 
-Finally came around to linking these videos made by Michael Oswald. They show a lot of features in MusE and how to use them, most of it is perfectly valid with the current 3.0 version of of MusE
+Finally came around to linking these videos made by Michael Oswald. They show a lot of features in MusE and how to use them, most of it is perfectly valid with the current 3.x version of MusE.
 
 **Test driving the Drumgizmo Crocell Kit (MusE parts start a few minutes in)**
 
