@@ -28,7 +28,7 @@ TODO: Formal specs.
 
 ### Example of Instrument Definition File:
 
-```
+```xml
 <?xml version="1.0"?>
 <muse version="1.0">
   <MidiInstrument name="GM">
@@ -69,7 +69,7 @@ TODO: Formal specs.
 
 1. PatchGroups are not mandatory; its valid to write:
 
-```
+```xml
       <MidiInstrument name="GM">
         <Patch name="Grand Piano" prog="0"/>
         <Patch name="Bright Piano" prog="1"/>
@@ -115,7 +115,7 @@ TODO: Formal specs.
        the device is in.
 
 5. example for MusE event (Sysex "XG-On"):
-```
+```xml
       <!-- Notice that the enclosing F0 ... F7 are not required: -->
       <event tick="0" type="5" datalen="7">
         43 10 4c 00 00 7e 00
@@ -179,5 +179,5 @@ From version 2.1:
 
 Here is a per-pitch drum controller example from the XG instrument definition file:
 
-    `<Controller name="Drum Pan" type="NRPN" h="28" l="pitch" min="-64" max="63" showType="1" />`
+`<Controller name="Drum Pan" type="NRPN" h="28" l="pitch" min="-64" max="63" showType="1" />`
                 

@@ -63,7 +63,7 @@ Building MusE from source is not hard, there are a number of
 prerequistes that must be met but the actual building should be painless
 (ha, famous last words).  
 Please follow the instructions in the README file:
-<https://github.com/muse-sequencer/muse/README.md>
+<https://github.com/muse-sequencer/muse>
 
 ### Hardware
 
