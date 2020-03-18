@@ -20,7 +20,7 @@
 * [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
 * [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
-* [Usage](https://github.com/muse-sequencer/muse/wiki/usage)
+* [Usage of the editors](https://github.com/muse-sequencer/muse/wiki/usage)
 * [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
 
 **Special topics**
