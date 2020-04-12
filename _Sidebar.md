@@ -10,6 +10,7 @@
 * [Screenshots](https://github.com/muse-sequencer/muse/wiki/Screenshots)
 * [Tutorials](https://github.com/muse-sequencer/muse/wiki/Tutorials)
 * [Demos](https://github.com/muse-sequencer/muse/wiki/Demos)
+* [Demo songs](https://github.com/muse-sequencer/muse/wiki/Demo songs)
 
 **Documentation**
 * [Introduction](https://github.com/muse-sequencer/muse/wiki/Documentation#introduction)
