@@ -8,4 +8,4 @@ To work correctly the following requirements need to be fullfilled:
 - Surge VST synth
 - Various CALF LV2 plugins
 
-[Dreamplane - In Plain Sight](files/dreamplane_-_in_plain_sight.tar.gz "dreamplane_-_in_plain_sight.tar.gz")
+[Dreamplane - In Plain Sight](https://muse-sequencer.github.io/files/dreamplane_-_in_plain_sight.tar.gz "dreamplane_-_in_plain_sight.tar.gz")
