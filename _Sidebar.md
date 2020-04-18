@@ -28,5 +28,5 @@
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
 * [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
 * [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
-* [HiDPPI](https://github.com/muse-sequencer/muse/wiki/HiDPI)
+* [HiDPI](https://github.com/muse-sequencer/muse/wiki/HiDPI)
 * [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
