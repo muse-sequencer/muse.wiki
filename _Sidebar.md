@@ -25,6 +25,7 @@
 * [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
 
 **Special topics**
+* [Style sheets and colours](https://github.com/muse-sequencer/muse/wiki/style-sheets-and-colours)
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
 * [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
 * [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
