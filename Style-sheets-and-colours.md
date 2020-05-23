@@ -1,0 +1,19 @@
+The UI can be customized in two different ways: 
+
+1. By means of the internal colour dialog. This is a very simple and user-friendly way, the changes are immediately visible. Many of the colours of the MusE-speficic UI elements can be customized that way.
+2. By means of external style sheets. This is generic Qt framework functionality, based on the CSS standard. It's suitable for customizing of Qt widgets. See [Qt style sheets](https://doc.qt.io/qt-5/stylesheet-reference.html).
+
+## Internal colours
+
+The colours can be changed in Settings->Appearance...->Colours. The colours are saved in the user-specific MusE-seq.cfg file in the home folder.
+
+Additionally, there is a colour definition file for each theme delivered by MusE (e.g. .../themes/Ardour.cfg). Starting with MusE 3.1, a user-specific file (e.g. ~/.../themes/Ardour.cfc) is saved in the home folder when the theme ("MusE colour scheme") is switched (so the current theme-specific colours are not lost any more), and reloaded when switching back to this theme.
+
+There are also functions to save (.cfc) and load (.cfg/.cfc) the colour definition files manually.
+
+## Style sheets
+
+Similarly, there is a style sheet for each theme (except the default Light theme) delivered with MusE that is loaded when a theme is switched (e.g. .../themes/Ardour.qss). It can be overridden by the file of the same name in the home folder. There is also an option (Settings->Appearance...->Styles) to "cascade" both these files (if both exist), i.e. the files are merged and if identical rules are detected in both, the user-specific file overrides the global one.
+
+There is also the possibility to load any other existing style sheet manually instead.
+
