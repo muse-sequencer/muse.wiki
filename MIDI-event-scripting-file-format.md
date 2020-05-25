@@ -52,7 +52,23 @@ e.g
 
 #!/usr/bin/python
 
-## EXAMPLES
+## EXAMPLE DATA
+
+A short example of input data:
+
+> TIMESIG 4 4
+
+> PART 6144 6144
+
+> BEATLEN 384
+
+> QUANTLEN 96
+
+> NOTE 1536 65 96 70
+
+> NOTE 2400 69 96 70
+
+## EXAMPLE FILES
 
 There are a few existing scripts in this directory that can be used as 
 templates for creating more advanced scripts.
