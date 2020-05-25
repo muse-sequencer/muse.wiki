@@ -31,3 +31,4 @@
 * [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
 * [HiDPI](https://github.com/muse-sequencer/muse/wiki/HiDPI)
 * [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
+* [MIDI scripting](https://github.com/muse-sequencer/muse/wiki/MIDI-event-scripting-file-format)
