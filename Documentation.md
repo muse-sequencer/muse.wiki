@@ -2,7 +2,7 @@
 
 ## A brief history of computer audio and MusE
 
-To quickly summarize over a decades open source development: in 1999
+To quickly summarize over a decade (two decades!) of open source development: in 1999
 Werner Schweer released the first version of MusE, muse-0.0.1.tar.gz, in
 it's first few releases (actually not few, Werner relentlessly churned
 out new releases) MusE was only a midi sequencer. The target was to
@@ -10,7 +10,7 @@ create a fully fledged midi sequencer for the Linux operating system.
 Over the years audio was added among with other things implemented and
 sometimes abandoned. Today MusE is a stable and feature rich music
 creation environment which strives to encompass most of the music
-recording process, creation, editing, mastering.
+recording process, creation, editing, mixing, mastering.
 
 ## Definitions
 
@@ -43,9 +43,16 @@ command in a terminal:
 Or, if you prefer, use the launcher utility
 <http://qjackctl.sourceforge.net/QJackCtl> to get some help starting
 Jack. After this, start MusE from the menu or fire up another terminal
-and type `muse2`.  
+and type `muse3`.  
 If this didn't work out read on for the slightly more complete route for
 getting things started.
+
+## Getting up and running for really impatient people
+
+MusE now supports PulseAudio, in this scenario you don't even need jack.
+For realtime playing, the latency will likely be an issue though, i personally use 
+it all the time while mixing as it is very fast to setup.
+type `muse3 -t` to start MusE with pulse audio backend.
 
 ## Getting up and running
 
@@ -54,21 +61,21 @@ getting things started.
 There are several ways to install MusE depending on your situation. The
 most convenient way is to install a prepackaged version from your chosen
 distribution. The drawback of this is that it may not be the most recent
-version, though often there is a more recent package from a private
-packager.
+version. 
+This is something we want to improve, if you feel this is a hinderance do let us know, maybe the solution can be sped up.
 
 ### Installation from source
 
 Building MusE from source is not hard, there are a number of
 prerequistes that must be met but the actual building should be painless
 (ha, famous last words).  
-Please follow the instructions in the README file:
+Please follow the instructions in the README file in the package file, or at:
 <https://github.com/muse-sequencer/muse>
 
 ### Hardware
 
 MusE on the Linux platform supports midi through ALSA and Jack-midi and
-audio through Jack. For information on what hardware is supported there
+audio through Jack and PulseAudio. For information on what hardware is generally supported there
 are some convenient places to check:
 
   - Alsa soundcard matrix at
@@ -80,9 +87,11 @@ various forums available on the internet often contain good information.
 Chances are someone has already tried your configuration and/or had your
 specific problem and the solution is already written down.
 
+These days (2020) many USB soundcards work out of the box.
+
 ### Launching
 
-After installation the binary muse2 is installed on the computer. If
+After installation the binary `muse3` is installed on your computer. If
 MusE was installed from a distribution repository the binary may have a
 different name depending on the distribution policies. Most
 distributions do however install a menu entry so MusE should be
@@ -103,14 +112,14 @@ roughly consists of two parts.
     realtime
 2.  Maximizing performance. A standard linux installation may not able
     to reach the performance required by a power user. This requires
-    exchanging the linux kernel for a so called lowlatency kernel, this
+    exchanging the linux kernel for a so called lowlatency or realtime kernel, this
     is also covered by the realtime APPENDIX.
 
 ### Running MusE
 
-Find MusE in the menu or open a terminal and enter muse2.
+Find MusE in the menu or open a terminal and enter muse3.
 
-`$> muse2` 
+`$> muse3` 
  
 A splash screen should pop up followed by the main application window
 and you are off!  
@@ -137,12 +146,18 @@ trying to start MusE as.
 
 </div>
 
+###  PulseAudio
+
+MusE can now conveniently be started without Jack, either by changing audio device configuration
+in MusEs settings or by starting MusE with the argument -t:
+`$> muse3 -t`
 
 ### Midi only
 
 MusE can be started in Midi-only mode where MusE does not have any
 external dependencies apart from ALSA midi. In this case start MusE from
-a terminal: `$> muse2 -a`
+a terminal: `$> muse3 -a`
+
 
 ### ALSA midi with Jack
 
@@ -150,10 +165,16 @@ If Jack is running, by default MusE will not use ALSA devices,
 preferring Jack midi instead. To force ALSA devices to be used as well
 as Jack midi, start MusE with the -A option: `$> muse2 -A`
 
+### Command line parameters
+
+Run `$> muse3 -h` to see all command line parameters of MusE, especially when trying to isolate some issue it may be good to play with the various parameters for limiting plugin loading or more verbose debug trace.
+
 ## Beginners tutorial
 
 To get a quick grip of what MusE can achieve please follow this
-beginners tutorial.
+beginners tutorial. 
+There are also several videos on this subject here:
+https://github.com/muse-sequencer/muse/wiki/Tutorials
 
 ### Midi Setup
 
@@ -167,7 +188,7 @@ can make sound.
 With MusE up and running right click in the Track-pane (see Fig.
 [2.8](#basic-overview)) and select **Add
 Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
-should appear as well as a separate GUI for the synthesizer.
+should appear.
 
 Now right click once more in the Track-pane and select
 **Add Midi Track**. Another track appears called
