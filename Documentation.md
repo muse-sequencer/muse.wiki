@@ -2,8 +2,9 @@
 
 ## A brief history of computer audio and MusE
 
-To quickly summarize over a decade (two decades!) of open source development: in 1999
-Werner Schweer released the first version of MusE, muse-0.0.1.tar.gz, in
+To quickly summarize over a decade (two decades!) of open source development: 
+
+In 1999 Werner Schweer released the first version of MusE as the package muse-0.0.1.tar.gz. In
 it's first few releases (actually not few, Werner relentlessly churned
 out new releases) MusE was only a midi sequencer. The target was to
 create a fully fledged midi sequencer for the Linux operating system.
@@ -52,7 +53,8 @@ getting things started.
 MusE now supports PulseAudio, in this scenario you don't even need jack.
 For realtime playing, the latency will likely be an issue though, i personally use 
 it all the time while mixing as it is very fast to setup.
-type `muse3 -t` to start MusE with pulse audio backend.
+
+Type `muse3 -t` to start MusE with pulse audio backend.
 
 ## Getting up and running
 
@@ -62,15 +64,18 @@ There are several ways to install MusE depending on your situation. The
 most convenient way is to install a prepackaged version from your chosen
 distribution. The drawback of this is that it may not be the most recent
 version. 
-This is something we want to improve, if you feel this is a hinderance do let us know, maybe the solution can be sped up.
+
+This is something we want to improve, if you feel this is a hindrance do let us know, maybe the solution can be sped up.
 
 ### Installation from source
 
 Building MusE from source is not hard, there are a number of
 prerequistes that must be met but the actual building should be painless
-(ha, famous last words).  
-Please follow the instructions in the README file in the package file, or at:
+(ha, famous last words).
+  
+Have a look at the detailed instructions in the README file in the package file, or at:
 <https://github.com/muse-sequencer/muse>
+
 
 ### Hardware
 
@@ -87,7 +92,7 @@ various forums available on the internet often contain good information.
 Chances are someone has already tried your configuration and/or had your
 specific problem and the solution is already written down.
 
-These days (2020) many USB soundcards work out of the box.
+These days (2020) most soundcards are USB based and many work out of the box. But please do not take this as gospel if you are in the market to buy a sound card though. Research it before buying.
 
 ### Launching
 
@@ -149,21 +154,29 @@ trying to start MusE as.
 ###  PulseAudio
 
 MusE can now conveniently be started without Jack, either by changing audio device configuration
-in MusEs settings or by starting MusE with the argument -t:
+in MusEs settings or by starting MusE with the argument -t, like this:
+
 `$> muse3 -t`
+
+Do note however that running with PulseAudio might not be good enough if you want to record in realtime, listening to what you are doing. The latency of PulseAudio (though not bad) might be a bit much for playing along. For editing and mixing it is however perfectly usable.
 
 ### Midi only
 
-MusE can be started in Midi-only mode where MusE does not have any
+MusE can also be started in Midi-only mode, where MusE does not have any
 external dependencies apart from ALSA midi. In this case start MusE from
 a terminal: `$> muse3 -a`
 
+This is a remnant of old times, in general there should be very little reason to disable audio in this way, but the option is there if someone finds this to be useful.
 
 ### ALSA midi with Jack
 
 If Jack is running, by default MusE will not use ALSA devices,
-preferring Jack midi instead. To force ALSA devices to be used as well
-as Jack midi, start MusE with the -A option: `$> muse2 -A`
+preferring jack-midi instead. To force ALSA devices to be used as well
+as jack-midi, start MusE with the -A option: `$> muse3 -A`. 
+
+Note (2020), though this is still more or less true, these days it is possible to turn on/off ALSA devices dynamically in the device configuration.
+
+There is actually a case that could be made that ALSA midi is a better option due to potential latency issues with jack-midi. This is not a universal truth but in MusE's case it is still debated as true.
 
 ### Command line parameters
 
@@ -172,9 +185,10 @@ Run `$> muse3 -h` to see all command line parameters of MusE, especially when tr
 ## Beginners tutorial
 
 To get a quick grip of what MusE can achieve please follow this
-beginners tutorial. 
-There are also several videos on this subject here:
-https://github.com/muse-sequencer/muse/wiki/Tutorials
+beginners tutorial.
+ 
+> There are also several videos on this subject here:
+>https://github.com/muse-sequencer/muse/wiki/Tutorials
 
 ### Midi Setup
 
