@@ -540,6 +540,29 @@ There is also a Midi Track variation called Drum Track, they are however
 not distinguishable from Midi Tracks in the Mixer. Also the strips for
 midi tracks are different in the Mixer than in the Track-pane view.
 
+## Keyboard shortcuts
+
+MusE has a number of keyboard shortcuts for various uses, let's go through the ones applicable to the mixer. _Note that most shortcuts can be changed in the settings_
+
+First of, it can happen that focus is stuck in a widget and the keyboard shortcuts seems not working, before giving up try hitting the ESC key. In the case of the mixer this should revert focus to the mixer-window.
+
+Here is a list of keyboard shortcuts:
+
+**CTRL+ALT LEFT**, **CTRL+ALT RIGHT** are used for switching which track is currently selected, a yellow outline will be displayed on the currently selected track.
+
+> _By CTRL+clicking on a track label it is also possible to select several tracks._
+
+While a track is selected use the following shortcuts:
+
+**CTRL+SHIFT M** will toggle the mute state of selcted track(s)
+
+**CTRL+SHIFT S** will toggle the solo state of selected track(s)
+
+**CTRL+SHIFT LEFT**, **CTRL+SHIFT RIGHT** will change the panning of selected track(s)
+
+**CTRL+SHIFT UP**, **CTRL+SHIFT DOWN** will change the volume of selected track(s)
+
+
 # Tracks and parts
 
 MusE arranges your music in *tracks* and
