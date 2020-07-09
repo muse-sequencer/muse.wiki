@@ -16,6 +16,7 @@
 * [Introduction](https://github.com/muse-sequencer/muse/wiki/Documentation#introduction)
 * [Basic overview](https://github.com/muse-sequencer/muse/wiki/Documentation#basic-overview)
 * [Tracks and parts](https://github.com/muse-sequencer/muse/wiki/Documentation#tracks-and-parts)
+* [Panic button](https://github.com/muse-sequencer/muse/wiki/Documentation#panic-local-off-reset-instrument-and-init-instrument)
 * [Routes](https://github.com/muse-sequencer/muse/wiki/Documentation#routes)
 * [Track soloing](https://github.com/muse-sequencer/muse/wiki/Documentation#track-soloing)
 * [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
