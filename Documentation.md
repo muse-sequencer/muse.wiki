@@ -562,7 +562,9 @@ While a track is selected use the following shortcuts:
 
 **CTRL+SHIFT UP**, **CTRL+SHIFT DOWN** will change the volume of selected track(s)
 
-# Panic, Local Off, Reset Instrument, and Init Instrument buttons
+
+# Panic, Local Off, Reset Instrument, and Init Instrument
+
 
 ## The Panic button
 In rare cases some midi notes may be stuck on, and you just want them to shut up immediately.
