@@ -1,4 +1,5 @@
 == MusE 3.1.1 release July 18, 2020 ==
+(aka: MusE for Workgroups... HA! joke's over.)
 
 This is mostly a bugfix release following 3.1. Links at the bottom.<br>
 A number of small and bigger bugs have been squashed (and probably a few added).
