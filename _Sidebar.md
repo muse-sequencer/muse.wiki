@@ -33,3 +33,6 @@
 * [HiDPI](https://github.com/muse-sequencer/muse/wiki/HiDPI)
 * [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
 * [MIDI scripting](https://github.com/muse-sequencer/muse/wiki/MIDI-event-scripting-file-format)
+
+**How-To**
+* [Recording MIDI into MusE with DR-880.md (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/recording-midi-into-muse_dr-880)
