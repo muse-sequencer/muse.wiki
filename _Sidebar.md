@@ -35,4 +35,4 @@
 * [MIDI scripting](https://github.com/muse-sequencer/muse/wiki/MIDI-event-scripting-file-format)
 
 **How-To**
-* [Recording MIDI with DR-880 (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/Recording-MIDI-with_DR-880)
+* [Recording MIDI with DR-880 (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/Recording-MIDI-with-DR-880)
