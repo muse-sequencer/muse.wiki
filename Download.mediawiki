@@ -1,4 +1,4 @@
-{{download}}
+= Download =
 MusE is foremost available for Linux, we hope it's just a matter of time before it is ported to your (other) favourite platform.
 
 == Linux Binaries ==
