@@ -36,4 +36,4 @@
 
 **How-To**
 * [Recording MIDI with DR-880 (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/Recording-MIDI-with-DR-880)
-* [Synthpop tutorial (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Synthpop-Tutorial)
+* [Synthpop tutorial (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Synthpop-tutorial)
