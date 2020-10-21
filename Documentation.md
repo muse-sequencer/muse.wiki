@@ -920,7 +920,7 @@ Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-ch
 
 Plugins are small add-ons which can process a track's data.
 
-MIDI plugins operate on midi and drum tracks, and are found in the
+MIDI plugins (scripts) operate on midi and drum tracks, and are found in the
 **Midi** menu.
 
 Audio plugins can be applied to any track handling audio (that is,
