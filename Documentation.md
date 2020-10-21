@@ -717,7 +717,7 @@ them), and offer all of the functionality, though in a different way.
 They allow you to re-order the drum map efficiently, you can open parts
 from multiple drum tracks in *one* drum editor
 (MusE will separate the sounds from different tracks according to your
-settings, see the "Window Config" menu), and you can set programs as
+settings, see the "Display" menu), and you can set programs as
 with normal MIDI tracks.
 
 #### MIDI trackinfo controls:
