@@ -19,7 +19,7 @@
 * [Panic button](https://github.com/muse-sequencer/muse/wiki/Documentation#panic-local-off-reset-instrument-and-init-instrument)
 * [Routes](https://github.com/muse-sequencer/muse/wiki/Documentation#routes)
 * [Track soloing](https://github.com/muse-sequencer/muse/wiki/Documentation#track-soloing)
-* [Plugins](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
+* [Plugins/Scripts](https://github.com/muse-sequencer/muse/wiki/Documentation#plugins)
 * [Automation](https://github.com/muse-sequencer/muse/wiki/Documentation#automation)
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
 * [Usage of the editors](https://github.com/muse-sequencer/muse/wiki/usage-of-the-editors)
