@@ -1,53 +1,40 @@
 ## Python remote control
 
-MusE can be remotely controlled by the Python scripting language,
- even over a network.
+MusE can be remotely controlled by the Python scripting language, even over a network.
 
 It supports Python 2 or 3.
 It requires Pyro 4 (Python Remote Objects).
 
-Once Python and Pyro have been installed, support them by
- setting this MusE cmake option to 'ON':
+Once Python and Pyro have been installed, make sure that this MusE cmake option is set to 'ON':
 
-`ENABLE_PYTHON`   
-(Default is 'OFF')
+`ENABLE_PYTHON` (Default is 'ON')
 
 Then build and install MusE.
 
-To enable the feature, include the command line option
- '-y' when starting MusE.
+To enable the feature, include the command line option '-y' when starting MusE.
 
 The feature uses Pyro to talk on the network.
-If you want to talk to other machines, ensure that the
- network host name resolves to a valid address.
-Pyro won't broadcast if the host name resolves to 127.0.0.1,
- but it'll work fine locally.
+If you want to talk to other machines, ensure that the network host name resolves to a valid address.
+Pyro won't broadcast if the host name resolves to 127.0.0.1, but it'll work fine locally.
 
-If desired, the Pyro nameserver can be started manually
- before starting MusE, for example like this:
+If desired, the Pyro nameserver can be started manually before starting MusE, for example like this:
 `python -m Pyro4.naming [-n <hostname>] [-p <port>]`
  or
 `python3 -m Pyro4.naming [-n <hostname>] [-p <port>]`
 
-If a Pyro nameserver is NOT already running when MusE
- is started, MusE will automatically start it for you,
- with default settings.
+If a Pyro nameserver is NOT already running when MusE is started, MusE will automatically start it for you, with default settings.
 
-The Pyro nameserver host name and port can be set with
- these MusE command line options:
+The Pyro nameserver host name and port can be set with these MusE command line options:
 `--pyro-ns-host<host>  --pyro-ns-port<port>`
 
-The Pyro daemon host name and port can be set with
- these MusE command line options:
+The Pyro daemon host name and port can be set with these MusE command line options:
 `--pyro-daemon-host=<host> --pyro-daemon-port<port>`
 
-The Pyro communication timeout can be set with
- this MusE command line option:
+The Pyro communication timeout can be set with this MusE command line option:
  `--pyro-comm-timeout<time (s)>`
 
 It is set to about five seconds by default.
-When closing MusE, there may be noticable delay of
- up to the given amount of time.
+When closing MusE, there may be noticable delay of up to the given amount of time.
  
 When launched with -y MusE will initialize a Python bridge.
 This means you can access MusE internals via Python
