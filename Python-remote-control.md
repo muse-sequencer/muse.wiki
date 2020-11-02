@@ -2,7 +2,7 @@
 
 MusE can be remotely controlled by the Python scripting language, even over a network.
 
-It supports Python 2 or 3.
+It supports Python 3.
 It requires Pyro 4 (Python Remote Objects).
 
 Once Python and Pyro have been installed, make sure that this MusE cmake option is set to 'ON':
