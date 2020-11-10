@@ -37,11 +37,13 @@ Add Drum Track for controlling the drums, and make sure it is connected to the B
 Add a part, 1 bar long, and add some kicks and snares.
 
 5. In the Arranger: Adjust the From and To markers to the beginning and end of the new part, and set Muse to Loop. Press Play. You should hear the Kick and Snare, the Kick to the left and the Snare to the right.
+
 ![Listening to the snare and kick](img/mc5.png)
 
 6. Disable normal output of drums
 Select the Black Pearl synth track.
 In the mixer strip, make sure Black Pearl is not outputting to the main output by deselecting `Out 1`. Now you cannot hear anything but the meter is still moving.
+
 ![Deselect Out 1](img/mc5.png)
 
 7. Create an Audio Group Track for the kick drum
@@ -49,11 +51,16 @@ Create an Audio Group Track and rename it "BP Kick".
 
 8. Setup the Audio Group Track for the kick drum
 In the mixer strip set it to stereo to be able to pan it (enable the "eternity" symbol).
+
 ![Set the Audio Group Track to Stereo](img/mc8a.png)
+
 Click `Input routing`, set it to `Mono`, and in the list presented by `Black Pearl Drumkit Multi LV2` select channel 1: 1 and 2 (left and right). The meter should start to move.
+
 ![Setup the input channels](img/mc8b.png)
+
 Click `Output routing`, set it to `Stereo` and in the list below `Out 1` select `1 > 1` (left) and `2 > 2` (right). (They are selected as a pair.)
 You should now hear the kick.
+
 ![Setup the output channels](img/mc8c.png)
 
 9. Create an Audio Group Track for the snare drum 
