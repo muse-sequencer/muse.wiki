@@ -28,6 +28,7 @@ Right click in the Tracks list and select `Add Synth > LV2 (Synths) > Black Pear
 2. Set the Channel grouping to Mono
 In the Audio Track for the drumkit click the small arrow to the right.
 Select `Output routing > Channel grouping: Mono`.
+
 ![Set the Channel grouping to Mono](img/mc2.png)
 
 3. Add a Drum Track
