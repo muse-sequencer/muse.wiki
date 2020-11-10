@@ -73,9 +73,23 @@ A short example of input data:
 There are a few existing scripts in this directory that can be used as 
 templates for creating more advanced scripts.
 
+- Constant Length - Set note length (dialog).
+- Constant Velocity For Note - Set fixed velocity for specified note (dialog).
+- CreateBassline - Creates a sequence of notes of a specified pitch, quantization and gate length (dialog).
+- Delay2048 - obsolete - removed.
 - DoNothing - just reads the input file, loops through the lines and outputs them again.
 - DoubleSpeed - reads all notes and outputs them with all ticks divided in half.
-- RemoveShortEvents - a script with a GUI in PyQt which removes events shorter then the set note length
+- Humanize - Humanize notes by randomizing velocity and position (dialog).
+- RandomizeVelocityRelative - Randomize the note velocity relative to its current value (dialog).
+- RandomPosition1 - Randomize the note position relative to its current value (dialog).
+- RemoveAftertouch - Removes all Aftertouch controller data.
+- RemoveDoubles - If note with same tick, pitch, velocity already exists, new note is skipped.
+- RemoveShortEvents - Remove events shorter than specified length (dialog).
+- Rhythm1 - Creates a simple drum rhythm.
+- SpeedDouble - Doubles tempo of existing notes.
+- SpeedHalf - Halves tempo of existing notes.
+- SwingQuantize1 - Quantize to specified beat (dialog).
+- TempoDelay - Creates delay with midi notes (dialog).
 
 For the moment there are only scripts written in python in the standard installation. 
 
