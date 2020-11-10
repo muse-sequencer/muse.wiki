@@ -4,17 +4,15 @@ The example uses the AVL Drumkit Black Pearl Multi. The goal is to have separate
 
 From [AVL Drumkits](http://x42-plugins.com/x42/x42-avldrums):
 
-```
-Multi Channel Layout
-The plugin ports are named, when using pin-management in Ardour or Mixbus, the names are displayed. Also fan-out will use the port-name as part of the created bus. For reference the 9 ports are
-1 Kick (mono)
-2 Snare (mono)
-3 Hi-Hat (mono)
-4 Tom (mono)
-5 Floor-Tom (mono)
-6+7 Cymbals (stereo)
-8+9 Percussions (stereo)
-```
+> Multi Channel Layout
+> The plugin ports are named, when using pin-management in Ardour or Mixbus, the names are displayed. Also fan-out will use the port-name as part of the created bus. For reference the 9 ports are
+> 1 Kick (mono)
+> 2 Snare (mono)
+> 3 Hi-Hat (mono)
+> 4 Tom (mono)
+> 5 Floor-Tom (mono)
+> 6+7 Cymbals (stereo)
+> 8+9 Percussions (stereo)
 
 Make sure you have installed the AVL Drumkit from for example [AVL Drumkits](http://x42-plugins.com/x42/x42-avldrums) or [KXStudio Plugins Repository](https://kx.studio/Repositories:Plugins).
 
