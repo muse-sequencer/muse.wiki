@@ -6,13 +6,20 @@
 
 [Internationalisation](https://github.com/muse-sequencer/muse/wiki/Internationalisation) 
 
-**Media**
+<details>
+  <summary>Media</summary>
+  
+<!-- **Media** -->
 * [Screenshots](https://github.com/muse-sequencer/muse/wiki/Screenshots)
 * [Tutorials](https://github.com/muse-sequencer/muse/wiki/Tutorials)
 * [Demos](https://github.com/muse-sequencer/muse/wiki/Demos)
 * [Demo songs](https://github.com/muse-sequencer/muse/wiki/Demo-songs)
+</details>
 
-**Documentation**
+<details>
+  <summary>Documentation</summary>
+
+<!-- **Documentation** -->
 * [Introduction](https://github.com/muse-sequencer/muse/wiki/Documentation#introduction)
 * [Basic overview](https://github.com/muse-sequencer/muse/wiki/Documentation#basic-overview)
 * [Tracks and parts](https://github.com/muse-sequencer/muse/wiki/Documentation#tracks-and-parts)
@@ -24,8 +31,12 @@
 * [Configuration](https://github.com/muse-sequencer/muse/wiki/Documentation#configuration)
 * [Usage of the editors](https://github.com/muse-sequencer/muse/wiki/usage-of-the-editors)
 * [MIDI editor shortcuts](https://github.com/muse-sequencer/muse/wiki/midi-editor-shortcuts)
+</details>
 
-**Special topics**
+<details>
+  <summary>Special topics</summary>
+
+<!-- **Special topics** -->
 * [Style sheets and colours](https://github.com/muse-sequencer/muse/wiki/style-sheets-and-colours)
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
 * [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
@@ -33,8 +44,13 @@
 * [HiDPI](https://github.com/muse-sequencer/muse/wiki/HiDPI)
 * [Python remote control](https://github.com/muse-sequencer/muse/wiki/python-remote-control)
 * [MIDI scripting](https://github.com/muse-sequencer/muse/wiki/MIDI-event-scripting-file-format)
+</details>
 
-**How-To**
+<details>
+  <summary>How-To</summary>
+
+<!-- **How-To** -->
 * [Recording MIDI with DR-880 (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/Recording-MIDI-with-DR-880)
 * [Synthpop tutorial (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Synthpop-tutorial)
 * [Use multichannel audio plugins (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Multichannel-audio-plugins)
+</details>
