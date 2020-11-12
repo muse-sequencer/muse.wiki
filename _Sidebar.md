@@ -7,7 +7,7 @@
 [Internationalisation](https://github.com/muse-sequencer/muse/wiki/Internationalisation) 
 
 <details>
-  <summary>Media</summary>
+  <summary><b>Media</b></summary>
   
 <!-- **Media** -->
 * [Screenshots](https://github.com/muse-sequencer/muse/wiki/Screenshots)
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-  <summary>Documentation</summary>
+  <summary><b>Documentation</b></summary>
 
 <!-- **Documentation** -->
 * [Introduction](https://github.com/muse-sequencer/muse/wiki/Documentation#introduction)
@@ -34,7 +34,7 @@
 </details>
 
 <details>
-  <summary>Special topics</summary>
+  <summary><b>Special topics</b></summary>
 
 <!-- **Special topics** -->
 * [Style sheets and colours](https://github.com/muse-sequencer/muse/wiki/style-sheets-and-colours)
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-  <summary>How-To</summary>
+  <summary><b>How-To</b></summary>
 
 <!-- **How-To** -->
 * [Recording MIDI with DR-880 (by lctrcvw)](https://github.com/muse-sequencer/muse/wiki/Recording-MIDI-with-DR-880)
