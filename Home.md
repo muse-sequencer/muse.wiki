@@ -1,3 +1,3 @@
 Welcome to the MusE Wiki!
 
-Please see the table on the right for available pages.
+See the list of contents on the right for available pages.
