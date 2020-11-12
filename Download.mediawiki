@@ -27,7 +27,7 @@ Our development happens here on github, checkout the git repository on the base 
 Instructions are here:
 https://github.com/muse-sequencer/muse
 
-== Binaries ==
+== Distribution binaries ==
 If you don't want to compile your software on your own, a prebuild binary would be the best way to install MusE. They should be available for most Linux distributions.
 
 === DEB ===
