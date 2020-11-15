@@ -1,3 +1,37 @@
+== MusE 4.0pre1 release November 15, 2020 ==
+
+2020 is drawing to a close, the world is upside down, it is high time for a new MusE release to atleast do our part to brighten the day. Apart from the usual bunch of bug fixes and improvements the most prominent new feature is the new tabbed UI with docks! By default now with a dark theme. Looks cool and works great! Do try it out and let us know what you think.
+
+A very condensed list of other changes very loosely ordered:
+* Lots of new icons
+* More customizable colours
+* Reworked mixer strips
+* Menus rearranged to make more sense in new UI layout
+* Added more shortcuts
+* New: Add new toolbars to replace the separate transport window.
+* Fix: Issues with saving window geometry/state. 
+* Add: Refresh function for the midi Scripts menu.
+* Fixed bug #853: Crash in infinite loop in latency code. 
+* Add: Draw marker/position symbols as labels in the position toolbar. 
+* Add: Show index of active part in title bar/tab in multi-part editors. 
+* Settings > Midi Division fixes: Full re-work of grid raster and snap system
+* Wave Editor now has Snap to grid
+* Fixed crash in #842 extending parts to the left
+* Pianoroll: Lots of improvements including vector drawed piano keys and tooltips with note information.
+* Midi import/export improvements, including  key signatures supports 'minor' keys as well.
+
+For the complete list of changes see:
+https://github.com/muse-sequencer/muse/blob/muse_4_0pre1/muse3/ChangeLog
+
+The homepage:
+https://muse-sequencer.github.io/
+Download: 
+https://github.com/muse-sequencer/muse/releases/download/4.0pre1/muse-4.0pre1.tar.gz
+Demos page: 
+https://github.com/muse-sequencer/muse/wiki/Demos
+Forum: 
+https://linuxmusicians.com/viewforum.php?f=61
+
 == MusE 3.1.1 release July 18, 2020 ==
 (aka: MusE for Workgroups... HA! joke's over.)
 
