@@ -1,6 +1,7 @@
 == MusE 4.0pre1 release November 15, 2020 ==
 
-2020 is drawing to a close, the world is upside down, it is high time for a new MusE release to atleast do our part to brighten the day. Apart from the usual bunch of bug fixes and improvements the most prominent new feature is the new tabbed UI with docks! By default now with a dark theme. Looks cool and works great! Do try it out and let us know what you think.
+2020 is drawing to a close, the world is upside down, it is high time for a new MusE release to atleast do our part in brightening the day. Apart from the usual bunch of bug fixes and improvements the most prominent new feature is the new tabbed UI with docks! By default now with a dark theme. Looks cool and works great! Do try it out and let us know what you think.
+As this is a pre release, please take extra care in reporting issues to us.
 
 A very condensed list of other changes very loosely ordered:
 * Lots of new icons
