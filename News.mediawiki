@@ -26,10 +26,13 @@ https://github.com/muse-sequencer/muse/blob/muse_4_0pre1/muse3/ChangeLog
 
 The homepage:
 https://muse-sequencer.github.io/
+
 Download: 
 https://github.com/muse-sequencer/muse/releases/download/4.0pre1/muse-4.0pre1.tar.gz
+
 Demos page: 
 https://github.com/muse-sequencer/muse/wiki/Demos
+
 Forum: 
 https://linuxmusicians.com/viewforum.php?f=61
 
