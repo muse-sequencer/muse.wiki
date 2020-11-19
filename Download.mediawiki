@@ -10,7 +10,7 @@ If your distribution only has an old version you can install it from source '''f
 There is now AppImage available for the latest development release (master):
 https://github.com/muse-sequencer/muse/releases/download/latest/MusE-master-x86_64.AppImage
 
-AppImages for the stable releases will be added as well in future.
+AppImages for the stable releases are also available, starting with 4.0.0-pre1 (see below).
 
 == Source ==
 
