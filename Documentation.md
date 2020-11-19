@@ -699,16 +699,13 @@ for' and automatically recognize any midi controller operated by you.
     For MIDI tracks, you can specify a clef here. This only affects the
     score editor.
 
-### The trackinfo side bar
+### The mixer strip side bar
 
-In the arranger and the part editors, you'll have a trackinfo sidebar on
+In the arranger and the part editors, you'll have a mixer sidebar on
 the left side. You can set up track-type specific things there.
 
-### MIDI trackinfo sidebar
-
-The MIDI trackinfo sidebar lets you change program, volume, pan and
-more. This sidebar can also be viewed at the left of the pianoroll
-editor.
+The MIDI sidebar lets you change program, volume, pan and
+more. 
 
 ### Drum tracks
 
@@ -720,7 +717,7 @@ from multiple drum tracks in *one* drum editor
 settings, see the "Display" menu), and you can set programs as
 with normal MIDI tracks.
 
-#### MIDI trackinfo controls:
+#### MIDI controls:
 
   - **Output port:**  
     This drop-down list selects the midi port to send midi output from
@@ -792,11 +789,10 @@ your adjustments may be overridden by the instrument when the transport
 is moved back to position zero. If this behaviour is undesired, you can
 set the Song Type to 'NO' meaning no song type.
 
-### Audio trackinfo sidebar
+### Audio sidebar
 
-Unlike the midi trackinfo sidebar, the audio trackinfo side bar is
-nothing more than an embedded audio mixer strip, the exact same strip as
-found in the mixers. (See [mixer](#mixer)).
+The audio side bar is also an embedded audio mixer strip, the exact 
+same strip as found in the mixers. (See [mixer](#mixer)).
 
 #### Effects rack:
 
@@ -921,7 +917,8 @@ Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-ch
 Plugins are small add-ons which can process a track's data.
 
 MIDI plugins (scripts) operate on midi and drum tracks, and are found in the
-**Midi** menu.
+**Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger they are
+in the **Functions** menu (or **Midi** in MusE < 4.0).
 
 Audio plugins can be applied to any track handling audio (that is,
 inputs, outputs, wave tracks, synth tracks). The effects rack section
@@ -933,7 +930,7 @@ All audio track types (Input, Output, Group, Wave, Synth, and Aux) have
 an effects rack into which audio plugins can be inserted in a chain.
 Currently each rack can accommodate up to four plugins.
 
-MusE currently supports LADSPA plugins and DSSI synth and effects
+MusE currently supports LADSPA plugins and DSSI/LV2/VST2 synth and effects
 plugins.
 
 Plugins can be added by double-clicking on an entry in the effect rack
