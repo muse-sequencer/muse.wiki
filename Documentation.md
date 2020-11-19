@@ -944,8 +944,8 @@ One must carefully consider how many audio inputs and outputs a plugin
 has, and how may channels the particular audio track has (1 mono or 2
 stereo), and how MusE uses the plugins in the rack.
 
-Learn more about this in the appendix Understanding the Effects Rack:
-[3](#apx_effects_rack "wikilink")
+Learn more about this in the appendix 
+[Understanding the Effects Rack](Understanding-the-effects-rack.md)
 
 ### Audio plugin Graphical User Interfaces (GUIs)
 
