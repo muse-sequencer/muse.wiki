@@ -945,7 +945,7 @@ has, and how may channels the particular audio track has (1 mono or 2
 stereo), and how MusE uses the plugins in the rack.
 
 Learn more about this in the appendix 
-[Understanding the Effects Rack](Understanding-the-effects-rack.md)
+[Understanding the Effects Rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack).
 
 ### Audio plugin Graphical User Interfaces (GUIs)
 
