@@ -731,11 +731,11 @@ with normal MIDI tracks.
     This button selects whether midi input is passed through to the
     selected output port.  
 
-Depending on your midi devices and settings, there are cases when this
-should be off such as using the same port and channel for input and
-output (otherwise a double-note *echo* will be
-heard), and cases when it must be on such as when using a synthesizer
-track as output device.
+    Depending on your midi devices and settings, there are cases when this
+    should be off such as using the same port and channel for input and
+    output (otherwise a double-note *echo* will be
+    heard), and cases when it must be on such as when using a synthesizer
+    track as output device.
 
   - **Input detect indicator:**  
     Blinks when midi activity is detected on the selected midi channels
@@ -791,12 +791,12 @@ set the Song Type to 'NO' meaning no song type.
 
 ### Audio sidebar
 
-The audio side bar is also an embedded audio mixer strip, the exact 
+The audio side bar is an embedded audio mixer strip, the exact 
 same strip as found in the mixers. (See [mixer](#mixer)).
 
 #### Effects rack:
 
-On the top of the audio trackinfo sidebar, there is an effects rack
+On the top of the audio sidebar, there is an effects rack
 which allows you to apply various plugins on the audio. For more
 information on this, refer to [effects rack](#effects-rack").
 
@@ -917,8 +917,8 @@ Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-ch
 Plugins are small add-ons which can process a track's data.
 
 MIDI plugins (scripts) operate on midi and drum tracks, and are found in the
-**Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger they are
-in the **Functions** menu (or **Midi** in MusE < 4.0).
+**Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger this is submenu
+of the **Functions** menu (or **Midi** menu in MusE < 4.0).
 
 Audio plugins can be applied to any track handling audio (that is,
 inputs, outputs, wave tracks, synth tracks). The effects rack section
