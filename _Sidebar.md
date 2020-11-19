@@ -37,7 +37,7 @@
   <summary><b>Special topics</b></summary>
 
 <!-- **Special topics** -->
-* [UI customizing](https://github.com/muse-sequencer/muse/wiki/style-sheets-and-colours)
+* [UI customizing](https://github.com/muse-sequencer/muse/wiki/ui-customizing)
 * [Understanding the effects rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack)
 * [Instrument definitions](https://github.com/muse-sequencer/muse/wiki/instrument-definitions)
 * [Metronome](https://github.com/muse-sequencer/muse/wiki/metronome)
