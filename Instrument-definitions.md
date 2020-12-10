@@ -1,12 +1,15 @@
 ## MusE loadable Midi Instrument Definitions
 
 * File Extension  ".idf"
-* Searched in "instruments" in 'share' installation subdirectory.
-*  Can be viewed, created or edited with menu 'Midi -> Edit Instrument'
+* Searched in "instruments" in "share" installation subdirectory (global)
+  and in "~/.config/MusE/MusE/instruments" (user-specific).
+  You can copy your own valid .idf files into the user-specific folder
+  (MusE restart is necessary to make them visible in the Instrument Editor).
+* Can be viewed, created or edited with menu 'Midi -> Edit Instrument...'
 * In the Instrument Editor, when an existing instrument is modified
      and saved, a COPY of that instrument is saved in the user's
-     ~/.config/MusE directory, and it is used instead. This preserves
-     original instruments while allowing modifications.
+     "~/.config/MusE/MusE/instruments" directory, and it is used instead. 
+     This preserves original instruments while allowing modifications.
 
 All found instrument definitions are presented by MusE
 in Settings->Config->MidiPorts in Pulldown in column "Instrument".
