@@ -6,4 +6,4 @@ To cope with these issues, a new parameter exists as of MusE 3.1 (Global setting
 
 As the behaviour of the plugins can be very individual, there is a possibility to override the setting on a per plugin basis. This can be done in the Settings found in the generic plugin GUI. 
 
-Some plugins ignore the window size set by the caller (MusE in this case) and resize their windows uncontrollably (e.g. Surge).
+Some plugins ignore the window size set by the caller (MusE in this case) and resize their windows uncontrollably.
