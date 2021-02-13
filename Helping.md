@@ -40,7 +40,8 @@ The process of building MusE with debug differs from the usual build instruction
  3. now run 'make' and 'make install'
  4. start muse with 'gdb <path to the installed muse binary, e.g $HOME/muse_debug/bin/muse3 
     if you built it with the prefix suggested above>'
- 5. type run at the gdb prompt. MusE should now start
+ 5. type run at the gdb prompt. MusE should now start.  
+    _The debugger may stop MusE during start up a few times. If the MusE GUI does not show up and you get back the (gdb) prompt in the terminal, type 'continue' and press enter and the startup should proceed. Repeat this until MusE has fully started, it should get there eventually._
  6. do the procedure in MusE that causes it to crash.
  7. the gdb console will have stopped the binary at the crash point, type 'bt full' 
     to print a full backtrace leading up to the problem.
