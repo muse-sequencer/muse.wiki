@@ -19,18 +19,19 @@ There are three common reasons why the RTC timer may not work.
 
 If you are having trouble getting rtc working try these changes:
 Add the following line:
-echo 3072 >/sys/class/rtc/rtc0/max_user_freq
+```echo 3072 >/sys/class/rtc/rtc0/max_user_freq```
 to /etc/rc.local directly above the "exit" line.
 
 However, it may still not work because the permissions to /dev/rtc may revert to root only.
 The solution to this is documented on http://linuxmusicians.com/viewtopic.php?f=27&t=2191
 
-1) Create a file: /etc/udev/rules.d/40-timer-permissions.rules
+1. Create a file: /etc/udev/rules.d/40-timer-permissions.rules
 
-2) Put the following lines in it:
+2. Put the following lines in it:
+```
 KERNEL=="rtc0", GROUP="audio"
 KERNEL=="hpet", GROUP="audio"
-
+```
 This information was compiled from this mailinglist message http://sourceforge.net/p/lmuse/mailman/message/32887880/
 
 ### Alsa Timer
@@ -39,7 +40,12 @@ _The following paragraph may be out of date. Some solid advice for enabling a hi
 
 ALSA is the fallback timer that MusE will use in most cases, in it's default configuration it relies on a kernel setting for it's maximum resolution. Laptop configurations often use a slower timer as a means to conserve battery. To improve the Alsa Timer look for an alternative kernel for your distribution, many distributions supply a multimedia and/or realtime kernel, these generally have a higher timer setting as well as often other patches to improve responsiveness which are a GOOD THING(tm) with audio applications in general.
 
+### Enable high performance timer in ALSA
+
 Recently we discovered that if the alsa-timer does not perform as well as MusE wishes, it may be because the kernel module snd_hrtimer is not loaded.
+
+Some background information can be found [here](https://linuxmusicians.com/viewtopic.php?t=19896).
+
 For testing it can be loaded by hand with the command:
 
 `$ modprobe snd_hrtimer`
@@ -58,6 +64,8 @@ videodev
 v4l2loopback_dc
 snd_hrtimer
 ```
+
+For non debian systems there should be a similar way for adding module loading.
  
 ## Dummy Timer
 
