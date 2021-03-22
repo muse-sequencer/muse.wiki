@@ -83,6 +83,11 @@ dssi-vst package does not work without some serious code voodoo.
 
 Today (2021) There are several alternatives to using dssi-vst for enabling Windows VST-plugin
 compatibility, this includes projects Airwave, LinVst and Carla. There are others as well.
+
+[ A note from Tim: ] For several years dssi-vst had not been working well. But recent tests showed it is in fact
+ working very well again, apparently due to some necessary work in the Linux kernel being finally done.
+I showed that with a few tweaks to its somewhat outdated build configuration scripts, it can work flawlessly again!
+
 ```
 
 
@@ -130,6 +135,8 @@ If you can't find what you are searching for here in the documentation or in the
 ## Is MusE running on Windows (or other favourite OS)
 
 There is no working port to Windows so far but there has been some work to make it build. This port does require more work before it is usable. If you feel you could and want to help us port MusE to other platforms, feel free to get in touch on the forum.
+
+MusE has been built for the BSD operating system and a known 'port' package is available for BSD. Check if it is updated at all.
 
 ## Using midi sometimes gives strange results pressing some keys on the keyboard
 
