@@ -1,6 +1,8 @@
 # Support
 
-On this page are various FAQ-like items that may help in fixing issues with MusE. You are very welcome to visit our [forum](https://linuxmusicians.com/viewforum.php?f=61) and ask our community. The developers usually hang out there too. 
+On this page are various FAQ-like items listed, that may help in understanding in fixing certain issues with MusE. 
+
+You are also very welcome to visit our [forum](https://linuxmusicians.com/viewforum.php?f=61) to join our community and ask questions there. The developers usually hang out there too. 
 
 ## MusE complaining about less than 500hz timer upon startup
 
