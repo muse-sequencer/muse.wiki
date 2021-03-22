@@ -123,7 +123,12 @@ MusE does not require any specific type of soundcard, if the soundcard is suppor
 
 There are no specific requirements, any computer built in the last 10 years should be capable of running MusE. Some computers, e.g. the smallest netbooks may not be able to run that many audio channels, but it will work.
 
-More importantly is perhaps that MusE wants good realtime support which works best with a specific realtime kernel. For most distros there are specific -rt or lowlatency kernels to install. For information on this search the net for 'linux realtime support' or ask on the muse mailinglist, we are happy to hear from you.
+More importantly is perhaps that MusE wants good realtime support.
+Check if you are running a sufficiently new linux kernel > 2.6.x.
+A modern, standard desktop kernel should suit virtually all needs.
+For even stricter realtime performance a so-called 'low latency' or 'realtime' kernel may be available.
+Check your distro's packages for availability.
+For information on this search the net for 'linux realtime support' or ask on the muse forum or mailinglist, we are happy to hear from you.
 
 ## I'm stuck, I can't get anything to work, can someone help me?
 
