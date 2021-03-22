@@ -7,7 +7,7 @@ On this page are various FAQ-like items that may help in fixing issues with MusE
 MusE requires a high performance timer to be able to keep a stable beat. It is recommended that your operating system be setup to allow at least a 500hz timer, MusE will warn you if this is not available. Roughly it can be said that the higher resolution the better. 1000hz is a good round number, way above what most people are able to recognize.
 MusE supports several timing sources, RTC, ALSA and Dummy.
 
-Hint: For the easiest setup, skip ahead to ALSA-timer chapter.
+**Hint: For the easiest setup, skip ahead to the ALSA-timer chapter.**
 
 ### RTC Timer
 
@@ -75,7 +75,15 @@ The Dummy timer is used in some circumstances as a fallback when the timing is n
 
 ## Windows VST support through DSSI + patch
 
-_This chapter contains old information and although the support is still there the underlying dssi-vst package does not work without some serious code voodoo._
+```
+This chapter contains old information and although the support is still there the underlying 
+dssi-vst package does not work without some serious code voodoo.
+
+Today (2021) There are several alternatives to using dssi-vst for enabling Windows VST-plugin
+compatibility, this includes projects Airwave, LinVst and Carla. There are others as well.
+```
+
+
 When using muse with DSSI enabled it is possible to, by the dssi-vst package, utilize win32 VST(i) plugins. This is a great improvement as a world of synths and plugins are available (be aware that not all are supported, though many do work perfectly).
 dssi-vst patch
 
@@ -109,7 +117,7 @@ MusE does not require any specific type of soundcard, if the soundcard is suppor
 
 ## Hardware - what other hardware do I have to run MusE?
 
-There are no specific requirements, any computer built since the millenium should be capable of running MusE. Some computers, e.g. the smallest netbooks may not be able to run that many audio channels, but it will work.
+There are no specific requirements, any computer built in the last 10 years should be capable of running MusE. Some computers, e.g. the smallest netbooks may not be able to run that many audio channels, but it will work.
 
 More importantly is perhaps that MusE wants good realtime support which works best with a specific realtime kernel. For most distros there are specific -rt or lowlatency kernels to install. For information on this search the net for 'linux realtime support' or ask on the muse mailinglist, we are happy to hear from you.
 
@@ -117,13 +125,9 @@ More importantly is perhaps that MusE wants good realtime support which works be
 
 If you can't find what you are searching for here in the documentation or in the READMEs (if you have the source package) Please feel free to contact us on our [forum](https://linuxmusicians.com/viewforum.php?f=61)!
 
-## Where can I get more information about Linux Audio in general?
+## Is MusE running on Windows (or other favourite OS)
 
-You want to have a look at the MusE's Links section. We also introduce some nice programs in the Tools section.
-
-## Is MusE running on Windows
-
-There is no working port so far but there has been some work to make it buildable under windows. It does however require more work before it is usably. If you feel you could and want to help us port MusE to other platforms, feel free to get in touch on the forum.
+There is no working port to Windows so far but there has been some work to make it build. This port does require more work before it is usable. If you feel you could and want to help us port MusE to other platforms, feel free to get in touch on the forum.
 
 ## Using midi sometimes gives strange results pressing some keys on the keyboard
 
