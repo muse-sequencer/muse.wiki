@@ -115,10 +115,6 @@ If all went well proceed with compiling dssi-vst according to the instructions.
 
 Note that building the package on UBUNTU and derivatives produces binary files with wrong names. The binaries dssi-vst-scanner.exe and dssi-vst-server.exe should be renamed dssi-vst-scanner and dssi-vst-server before installation or the installation won't be complete.
 
-## Wave - output ports are still visible in qjackctl although deleted in MusE
-
-This is because of the undo function which just hides the track from the arranger. This could not have been done differently because then you would lose all your routings if you use "undo" from within MusE.
-
 ## Is my soundcard supported by MusE?
 
 MusE does not require any specific type of soundcard, if the soundcard is support in Linux by either ALSA or directly by jack (some firewire devices), it can be used by MusE. It is however recommended to use a soundcard that is aimed at music making as they usually allow lower latency.
