@@ -54,3 +54,5 @@
 * [Synthpop tutorial (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Synthpop-tutorial)
 * [Use multichannel audio plugins (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Multichannel-audio-plugins)
 </details>
+
+[Support](https://github.com/muse-sequencer/muse/wiki/Support)
