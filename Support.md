@@ -84,9 +84,10 @@ dssi-vst package does not work without some serious code voodoo.
 Today (2021) There are several alternatives to using dssi-vst for enabling Windows VST-plugin
 compatibility, this includes projects Airwave, LinVst and Carla. There are others as well.
 
-[ A note from Tim: ] For several years dssi-vst had not been working well. But recent tests showed it is in fact
- working very well again, apparently due to some necessary work in the Linux kernel being finally done.
-I showed that with a few tweaks to its somewhat outdated build configuration scripts, it can work flawlessly again!
+[ A note from Tim: ] For several years dssi-vst had not been working well. But recent tests
+ showed it is in fact working very well again, apparently due to some necessary work in the
+ Linux kernel being finally done. I showed that with a few tweaks to its somewhat outdated
+ build configuration scripts, it can work flawlessly again!
 
 ```
 
