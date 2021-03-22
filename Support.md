@@ -19,11 +19,13 @@ There are three common reasons why the RTC timer may not work.
 
 If you are having trouble getting rtc working try these changes:
 Add the following line:
-```echo 3072 >/sys/class/rtc/rtc0/max_user_freq```
+```
+echo 3072 >/sys/class/rtc/rtc0/max_user_freq
+```
 to /etc/rc.local directly above the "exit" line.
 
 However, it may still not work because the permissions to /dev/rtc may revert to root only.
-The solution to this is documented on http://linuxmusicians.com/viewtopic.php?f=27&t=2191
+The solution to this listed below (as documented here http://linuxmusicians.com/viewtopic.php?f=27&t=2191)
 
 1. Create a file: /etc/udev/rules.d/40-timer-permissions.rules
 
@@ -36,7 +38,7 @@ This information was compiled from this mailinglist message http://sourceforge.n
 
 ### Alsa Timer
 
-_The following paragraph may be out of date. Some solid advice for enabling a high frequency alsa-timer at the end._ 
+_The following paragraph may be out of date. Some solid advice for enabling a high frequency alsa-timer is available in the following chapter._ 
 
 ALSA is the fallback timer that MusE will use in most cases, in it's default configuration it relies on a kernel setting for it's maximum resolution. Laptop configurations often use a slower timer as a means to conserve battery. To improve the Alsa Timer look for an alternative kernel for your distribution, many distributions supply a multimedia and/or realtime kernel, these generally have a higher timer setting as well as often other patches to improve responsiveness which are a GOOD THING(tm) with audio applications in general.
 
@@ -67,7 +69,7 @@ snd_hrtimer
 
 For non debian systems there should be a similar way for adding module loading.
  
-## Dummy Timer
+### Dummy Timer
 
 The Dummy timer is used in some circumstances as a fallback when the timing is not a strict requirement. It is not a viable alternative for general timing in MusE.
 
