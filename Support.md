@@ -142,8 +142,11 @@ For most Linux systems it is possible to retrieve core dump files from a crash, 
 ulimit -c 1000000000 
 
 Then, when MusE crashes, you will get a coredump. Coredumps can be used to extract info about what happened. Get in contact with us trough our mailing list and explain what happened, maybe we can recover the error based on your coredump and what you did.
-Precount doesn't work / Prerecord and Preroll are always disabled.
 
-The metronome settings window has a section for "Precount", but the precount doesn't work. Behind the scenes, the support for precount was removed when MusE was Jack-enabled. Jack simply doesn't support it. This is also why the Prerecord and Preroll checkboxes are always disabled.
+## Metronome Precount: Prerecord and Preroll are always disabled.
 
-A workaround is to position the left loop marker where recording should start, then enable Punch-in. You can then position the song pointer (cursor) before that point by as many bars as you want. When you start recording the song will play from the song pointer position, giving you a lead in before recording starts at the punch-in point.
+The metronome settings window has a section for "Precount". This lets MusE count in a specific amount before rolling the transport,
+ giving you time to grab your instrument, prepare your voice etc. before the transport starts rolling.
+There are some versatile settings in there, see the metronome settings dialog.
+But the Prerecord and Preroll checkboxes are always disabled.
+This is simply because it was not quite understood what their intention was, so they are disabled for now ;-)
