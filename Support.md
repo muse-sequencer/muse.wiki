@@ -4,6 +4,21 @@ On this page are various FAQ-like items listed, that may help in understanding i
 
 You are also very welcome to visit our [forum](https://linuxmusicians.com/viewforum.php?f=61) to join our community and ask questions there. The developers usually hang out there too. 
 
+## Recommended setup to enable realtime audio support:
+* Create an "audio" group if it does not already exists and put yourself into this group
+
+* For realtime priority, you may want to ensure either the file:
+`/etc/security/limits.conf` or `/etc/security/limits.d/audio.conf` contains:
+
+```
+@audio   -  rtprio     95
+@audio   -  memlock    unlimited
+```
+
+Some distros have a graphical menu or tool which does this for you.
+For example Ubuntu Studio Controls.
+
+
 ## MusE complaining about less than 500hz timer upon startup
 
 MusE requires a high performance timer to be able to keep a stable beat. It is recommended that your operating system be setup to allow at least a 500hz timer, MusE will warn you if this is not available. Roughly it can be said that the higher resolution the better. 1000hz is a good round number, way above what most people are able to recognize.
