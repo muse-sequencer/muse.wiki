@@ -1,5 +1,23 @@
 Go and get through our gallery. See MusE in action! Get the taste! 
 
+## MusE 4.0
+
+<a href="img/muse4_arranger.png"><img src="img/muse4_arranger-s.png"></a>
+
+## MusE 3.1
+
+<a href="img/muse3_arranger_new.png"><img src="img/muse3_arranger_new-s.jpg"></a>
+
+<a href="img/muse3_arranger.jpg"><img src="img/muse3_arranger-s.jpg"></a>
+
+<a href="img/muse3_midi.png"><img src="img/muse3_midi-s.png"></a>
+
+<a href="img/muse3_drum.png"><img src="img/muse3_drum-s.png"></a>
+
+<a href="img/muse3_wave.png"><img src="img/muse3_wave-s.png"></a>
+
+<a href="img/muse3_mixer.png"><img src="img/muse3_mixer-s.png"></a>
+
 ## MusE 2.1
 
 <a href="img/muse2_1_song.png"><img src="img/muse2_1_song-s.png"></a>
