@@ -4,6 +4,8 @@ Go and get through our gallery. See MusE in action! Get the taste!
 
 <a href="img/muse4_arranger.png"><img src="img/muse4_arranger-s.png"></a>
 
+<a href="img/muse4_arranger_el.png"><img src="img/muse4_arranger_el-s.png"></a>
+
 ## MusE 3.1
 
 <a href="img/muse3_arranger_new.png"><img src="img/muse3_arranger_new-s.jpg"></a>
