@@ -33,7 +33,7 @@ Keys are always referred to in bold uppercase, e.g.
 the shift key.  
 Sometimes terminal examples are written tabbed in with a fixed font to
 visualize more closely what something looks like on the screen. E.g.  
-`$> muse2`  
+`$> muse4`  
 
 ## Getting up and running for impatient people
 
@@ -65,12 +65,14 @@ most convenient way is to install a prepackaged version from your chosen
 distribution. The drawback of this is that it may not be the most recent
 version. 
 
-This is something we want to improve, if you feel this is a hindrance do let us know, maybe the solution can be sped up.
+### AppImage
+
+Starting with version 4.0, MusE is available as a distro-independent AppImage, both for the (pre-)releases and the current development version (master). All you have to do is download the desired AppImage and make the downloaded file executable (some desktops offer to do that for you and also create a start menu entry automatically).
 
 ### Installation from source
 
 Building MusE from source is not hard, there are a number of
-prerequistes that must be met but the actual building should be painless
+prerequisites that must be met but the actual building should be painless
 (ha, famous last words).
   
 Have a look at the detailed instructions in the README file in the package file, or at:
@@ -80,8 +82,7 @@ Have a look at the detailed instructions in the README file in the package file,
 ### Hardware
 
 MusE on the Linux platform supports midi through ALSA and jack-midi and
-audio through Jack and PulseAudio. For information on what hardware is generally supported there
-are some convenient places to check:
+audio through Jack and PulseAudio. For information on what hardware is generally supported there are some convenient places to check:
 
   - Alsa soundcard matrix at
     <http://www.alsa-project.org/main/index.php/Matrix:Main>
@@ -105,16 +106,16 @@ conveniently available from there.
 ### Audio preconditions
 
 In the standard case MusE expects to find and connect to the Jack audio
-server <http://jackaudio.org>. Make sure jack is installed (if MusE was
+server <http://jackaudio.org>. Make sure Jack is installed (if MusE was
 installed with a distribution-package Jack will very likely already be
-installed) For Jack to run with best performance your system should be
+installed). For Jack to run with best performance your system should be
 sufficiently tuned to allow it to run with realtime capabilities. The
 realtime configuration is configuration of the operating system and
-roughly consists of two parts.
+roughly consists of two parts:
 
 1.  By default on most distros only the superuser lets applications
     setup realtime capabilities. Please see the APPENDIX for setting up
-    realtime
+    realtime.
 2.  Maximizing performance. A standard linux installation may not able
     to reach the performance required by a power user. This requires
     exchanging the linux kernel for a so called lowlatency or realtime kernel, this
@@ -139,7 +140,7 @@ trying to start MusE as.
 ###  PulseAudio
 
 MusE can now conveniently be started without Jack, either by changing audio device configuration
-in MusEs settings or by starting MusE with the argument -t, like this:
+in MusE's settings or by starting MusE with the argument -t, like this:
 
 `$> muse4 -t`
 
@@ -184,12 +185,10 @@ can make sound.
 
 ### Soft synth test
 
-With MusE up and running right click in the Track-pane (see Fig.
-[2.8](#basic-overview)) and select **Add
-Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
+With MusE up and running right click in the track pane (see [Arranger](#basic-overview)) and select **Add Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
 should appear.
 
-Now right click once more in the Track-pane and select
+Now right click once more in the track pane and select
 **Add Midi Track**. Another track appears called
 Track 1, and its track list Port column should show it is bound to the
 synth that was just created vam-0. If it is not, click on the Track 1
@@ -198,15 +197,13 @@ vam-0.
 
 Now select the Pencil tool icon from the toolbar, alternatively press
 the shortcut key **D**. Move the mouse over to
-the arranger canvas as referenced in Fig.
-[2.8](#basic-overview) and point at the midi track, the
-mouse should have changed to a small pencil. Draw a Part along the midi
+the arranger canvas as referenced in [Arranger](#basic-overview) and point at the midi track, themouse should have changed to a small pencil. Draw a part along the midi
 track using the mouse. For this exercise it is not important where or
-how large the drawn Part is. When you are done double click on the drawn
+how large the drawn part is. When you are done double click on the drawn
 part. This will open up the Piano Roll editor. To the left of the Piano
 Roll there are piano keys in a vertical line, try clicking on the keys
-in this virtual keyboard each click should be rewarded with a synth
-sound (maybe of questionable quality, a sound nevertheless)
+in this virtual keyboard - each click should be rewarded with a synth
+sound (maybe of questionable quality, a sound nevertheless).
 
 <div align="center">
 <img src="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></img>
@@ -217,17 +214,15 @@ sound (maybe of questionable quality, a sound nevertheless)
 If you got sound from the previous exercise you can carry on to the
 next, or keep reading for further enlightenment in case you come upon
 trouble later on. If there is no sound we need to do some fault hunting.
-First off, click on Arranger window once more and select the vam-0 track
-in the track-pane.
+First off, open the Mixer window (**F10**) and look for the the vam-0 track there.
 
-<div align="CENTER">
+<!-- <div align="CENTER">
 <img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png"></img>
-</div>
+</div> -->
 
 Now bring back Piano Roll window and align the windows so you can see
-the piano keys as well as the Meter on the Mixer Strip (see the 5
-Function by function chapter for more information on these windows). The
-result should be something like the following:
+the piano keys as well as the Mixer (see the 5
+Function by function chapters for more information on these windows).
 
 When pressing one of the keys on virtual Keyboard the Meter on the Mixer
 Strip should light up in green to visualize that the Synth is making
@@ -236,7 +231,7 @@ anything differently than described. Now, if the Meter lights up but
 there is still no sound we need to check the routing between the tracks.
 Click on the Arranger window again and select the Out 1 track, this is
 the predefined output which MusE by default loads at startup, at the
-bottom of Mixer Strip there are two buttons looking like tele- jacks,
+top of Mixer Strip there are two buttons looking like arrows,
 these bring up the inputs and outputs of the track, click on the right
 one, the output and make sure that it is connected to some valid outputs
 on your system.
@@ -292,18 +287,16 @@ should see the following configuration.
 <img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png"></img>
 </div>
   
-Note the buttons on each mixer strip. hover over them to see their
+Note the buttons on each mixer strip. Hover over them to see their
 functionality. For more information on all the buttons see coming
 chapters about the mixer. For now lets just do what we must.  
-1. click on the stereo symbol over the slider to change the input to a
+1. Click on the stereo symbol over the slider to change the input to a
 mono track.  
-2. do the same for the wave track (optional)  
-3. click on the Mute (gray speaker) icon on the input track to unmute
+2. Do the same for the wave track (optional) . 
+3. Click on the Mute icon on the input track to unmute.
 it.  
-4. click on the input routing button (see the tooltip, it looks like a
-tele plug) on the input track and select an appropriate connection from
-your system.  
-5. click on the output routing button on the input track and select
+4. Click on the input routing button on the input track and select an appropriate connection from your system.  
+5. Click on the output routing button on the input track and select
 **Track 1**  
   
 Already after the meter on the input track should be able to display
@@ -320,7 +313,7 @@ In the mixer click on the red **record** dot on
 the Audio Track to arm it for recording (or enable if you will). Now
 when there is audio coming into the input it will also show up on the
 Audio Track. Also note that all the input and output routing buttons on
-the tracks now have the same gray color, this means that all of the
+the tracks now have the same active color, this means that all of the
 tracks have a proper connection.
 
 <div align="CENTER">
@@ -408,14 +401,11 @@ track-pane) are:
   - Wave track
   - Synth track
   - Midi track
-
-There is also a Midi Track variation called Drum Track, they are however
-not distinguishable from Midi Tracks in the Mixer. Also the strips for
-midi tracks are different in the Mixer than in the Track-pane view.
+  - Drum track
 
 ## Keyboard shortcuts
 
-MusE has a number of keyboard shortcuts for various uses, let's go through the ones applicable to the mixer. _Note that most shortcuts can be changed in the settings_
+MusE has a number of keyboard shortcuts for various uses, let's go through the ones applicable to the mixer. _Note that most shortcuts can be changed in the settings._
 
 First of, it can happen that focus is stuck in a widget and the keyboard shortcuts seems not working, before giving up try hitting the ESC key. In the case of the mixer this should revert focus to the mixer-window.
 
@@ -427,13 +417,13 @@ Here is a list of keyboard shortcuts:
 
 While a track is selected use the following shortcuts:
 
-**CTRL+SHIFT M** will toggle the mute state of selcted track(s)
+**META+M** will toggle the mute state of selcted track(s)
 
-**CTRL+SHIFT S** will toggle the solo state of selected track(s)
+**META+N** will toggle the solo state of selected track(s)
 
-**CTRL+SHIFT LEFT**, **CTRL+SHIFT RIGHT** will change the panning of selected track(s)
+**ALT+LEFT**, **ALT+RIGHT** will change the panning of selected track(s)
 
-**CTRL+SHIFT UP**, **CTRL+SHIFT DOWN** will change the volume of selected track(s)
+**ALT+UP**, **ALT+DOWN** will change the volume of selected track(s)
 
 
 # Panic, Local Off, Reset Instrument, and Init Instrument
@@ -442,23 +432,20 @@ While a track is selected use the following shortcuts:
 ## The Panic button
 In rare cases some midi notes may be stuck on, and you just want them to shut up immediately.
 
-The 'panic' button sends the midi controller 'all sounds off' and 'reset all controls' mode commands
- (controllers 0x78 and 0x79) to all channels on all MusE midi ports.
+The 'panic' button sends the midi controller 'all sounds off' and 'reset all controls' mode commands (controllers 0x78 and 0x79) to all channels on all MusE midi ports.
 
 The panic button is found in the Arranger and Midi Editor toolbars, and several other window toolbars.
 
 These days MusE has three extra buttons under the Panic button. Here is what they do:
 
 ## The Local Off button
-The local off sends the midi controller 'local off' mode command (controller 0x7a)
- to all channels on all MusE midi ports.
+The local off sends the midi controller 'local off' mode command (controller 0x7a) to all channels on all MusE midi ports.
 
 ## The Reset Instrument button
 The 'reset instrument' button sends note-offs to all channels on all MusE midi ports.
 
 ## The Init Instrument button
-The 'init instrument' button re-sends initialization messages (typically mode sysex messages)
- as defined by the instrument (see the Edit Instrument dialog).
+The 'init instrument' button re-sends initialization messages (typically mode sysex messages) as defined by the instrument (see the Edit Instrument dialog).
 
 This is usually done automatically but can be turned off in Settings, hence the manual button here.
 
@@ -531,16 +518,14 @@ list and then adding the desired track, or via the edit menu.
 Tracks have several attributes:
 
   - **Mute:**  
-    If you click on the *Mute* field (denoted
-    with a "M" column header), the track gets muted and stops producing
+    If you click on the *Mute* field, the track gets muted and stops producing
     sound.
   - **Solo:**  
-    The solo button ("S" column
-    header) singles out a track for listening. It mutes some other
+    The solo button singles out a track for listening. It mutes some other
     tracks but may phantom solo others. For more info see the section on
-    [soloing](#track-soloing) and [phantom soloing](#phantom-soloing)
+    [soloing](#track-soloing) and [phantom soloing](#phantom-soloing).
   - **Record:**  
-    The R column "arms" your track for recording. When you rec-arm your
+    The record column "arms" your track for recording. When you rec-arm your
     song and have no tracks rec-armed, you won't be able to record
     anything. See also the config option "move rec-arm with selection".
   - **Track name:**  
@@ -600,7 +585,7 @@ with normal MIDI tracks.
   - **Input and output routing:**  
     Selects midi ports and channels to receive midi from, and soloing
     paths. (See [Routes](#routes)).
-  - **Midi through:**  
+  <!-- - **Midi through:**  
     This button selects whether midi input is passed through to the
     selected output port.  
 
@@ -608,11 +593,11 @@ with normal MIDI tracks.
     should be off such as using the same port and channel for input and
     output (otherwise a double-note *echo* will be
     heard), and cases when it must be on such as when using a synthesizer
-    track as output device.
+    track as output device. -->
 
-  - **Input detect indicator:**  
+  <!-- - **Input detect indicator:**  
     Blinks when midi activity is detected on the selected midi channels
-    on the selected midi input ports.
+    on the selected midi input ports. -->
   - **Transpose:**  
     This transposes midi input notes up or down in pitch. This is very
     useful if your midi keyboard hasn't enough keys or the selected
@@ -646,25 +631,26 @@ with normal MIDI tracks.
   - **Pan:**  
     Adjusts the midi pan controller.
 
-The buttons beside the Prog, Volume, and Pan boxes store the value, at
+<!-- The buttons beside the Prog, Volume, and Pan boxes store the value, at
 the current transport position, for midi automation. (See
-[automation](#midi-automation)).
+[automation](#midi-automation)). -->
 
-Note that the 'Prog' button stores H-Bank and L-Bank along with 'Prog'
-value, so there are no H-Bank and L-Bank buttons.
+<!-- Note that the 'Prog' button stores H-Bank and L-Bank along with 'Prog'
+value, so there are no H-Bank and L-Bank buttons. -->
 
-The 'All' button simply stores all three Program (and banks), Volume,
-and Pan values at once.
+<!-- The 'All' button simply stores all three Program (and banks), Volume,
+and Pan values at once. -->
 
 *Tip:* If the Song Type is GM, GS, or XG, you
 may need to store desired values at transport position zero, otherwise
 your adjustments may be overridden by the instrument when the transport
-is moved back to position zero. If this behaviour is undesired, you can
-set the Song Type to 'NO' meaning no song type.
+is moved back to position zero. 
+<!-- If this behaviour is undesired, you can
+set the Song Type to 'NO' meaning no song type. -->
 
-### Audio sidebar
+### Audio/MIDI sidebar
 
-The audio side bar is an embedded audio mixer strip, the exact 
+The side bar is an embedded mixer strip, the exact 
 same strip as found in the mixers. (See [mixer](#mixer)).
 
 #### Effects rack:
@@ -680,8 +666,8 @@ Within MIDI, drum and wave tracks, you can create
 wave data which can be moved around, copied, cloned and deleted
 independent from other parts.
 
-Parts are created by selecting the pencil tool and then drawing onto the
-right part area in the arranger. You can move them with the arrow tool,
+Parts are created by selecting the Pencil tool and then drawing onto the
+right part area in the arranger. You can move them with the Arrow tool,
 delete them using the **DEL** key, and a
 right-click opens a popup menu. This menu allows you even more stuff,
 such as setting the part's color, saving the part to disk etc.. You can
@@ -699,7 +685,7 @@ while holding down the **CTRL** key.
 Routes are how tracks are connected together and to the outside world.
 (They are also how Jack midi ports connect to the outside world. See
 midi [port configuration](#midi-ports)). Each
-track strip has two buttons whose icons look like plugs. One button is
+track strip has two buttons whose icons look like arrows. One button is
 for input routing and the other is for output routing. Clicking on these
 buttons will pop up a menu of available input or output routes that you
 can connect to. Most audio tracks list other tracks to connect to, but
@@ -750,8 +736,7 @@ attribute](#tracks)).
 
 In order to solo a track and mute others so that it is heard, MusE
 employs 'phantom' soloing: When a track is soloed, MusE automatically
-solos all tracks routed to and from this track. (See [routes](#routes)). A phantom soloed track is indicated by a
-black square in the track pane solo column. (See [track attributes](#tracks)).
+solos all tracks routed to and from this track. (See [routes](#routes)). A phantom soloed track is indicated in the track pane solo column. (See [track attributes](#tracks)).
 
 <div align="CENTER">
 
@@ -773,13 +758,15 @@ chains allow the entire chain to be soloed.
 
 Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-chain-routes)).
 
+# Scripts
+
+MIDI scripts operate on midi and drum tracks, and are found in the
+**Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger this is a submenu
+of the **Functions** menu (or **Midi** menu in MusE < 4.0).
+
 # Plugins
 
 Plugins are small add-ons which can process a track's data.
-
-MIDI plugins (scripts) operate on midi and drum tracks, and are found in the
-**Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger this is submenu
-of the **Functions** menu (or **Midi** menu in MusE < 4.0).
 
 Audio plugins can be applied to any track handling audio (that is,
 inputs, outputs, wave tracks, synth tracks). The effects rack section
@@ -789,9 +776,9 @@ describes this. (See [effects rack](#the-audio-effects-rack")).
 
 All audio track types (Input, Output, Group, Wave, Synth, and Aux) have
 an effects rack into which audio plugins can be inserted in a chain.
-Currently each rack can accommodate up to four plugins.
+Currently each rack can accommodate up to eight plugins.
 
-MusE currently supports LADSPA plugins and DSSI/LV2/VST2 synth and effects
+MusE currently supports LADSPA effect plugins and DSSI/LV2/VST2 synth and effects
 plugins.
 
 Plugins can be added by double-clicking on an entry in the effect rack
@@ -805,7 +792,7 @@ One must carefully consider how many audio inputs and outputs a plugin
 has, and how may channels the particular audio track has (1 mono or 2
 stereo), and how MusE uses the plugins in the rack.
 
-Learn more about this in the appendix 
+Learn more about this in  
 [Understanding the Effects Rack](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack).
 
 ### Audio plugin Graphical User Interfaces (GUIs)
@@ -816,7 +803,7 @@ affect its behaviour and operate on the sound.
 MusE can show a generic GUI which contains all of the plugin's controls
 arranged in a rather plain generic fashion.
 
-Some plugins may also have a native GUI which looks much better (it was
+Some plugins may also have a native GUI which usually looks better (it was
 specifically designed for the plugin).
 
 Both GUI types are opened from the effects rack right-click popup menu.
@@ -904,9 +891,9 @@ There are a few ways to enter MIDI automation data:
   - By right-clicking any midi control and choosing an operation from
     the automation popup menu. This includes storing and erasing
     automation events.
-  - By adjusting volume, pan, bank or program boxes in the midi
+  <!-- - By adjusting volume, pan, bank or program boxes in the midi
     trackinfo panel and clicking the corresponding volume, pan, or
-    program buttons. (See midi [trackinfo](#tracks)).
+    program buttons. (See midi [trackinfo](#tracks)). -->
   - By drawing the data on a midi part's automation graphs.
 
 Here is a screen shot of a midi track, containing a midi part which has
@@ -925,7 +912,7 @@ the green dot indicates there is some data.
 
 MIDI ports provide an abstraction layer for your MIDI hardware and
 synthesizers (which can be both software and hardware synthesizers), and
-other MIDI applications. Port are numbered. In order to produce sound,
+other MIDI applications. Ports are numbered. In order to produce sound,
 each MIDI track is assigned to exactly one MIDI port, to which the MIDI
 events are then sent.
 
@@ -937,7 +924,7 @@ the audio input and output track abstraction to the outside world.
 
 #### MIDI port configuration
 
-In the midi/softsynth configuration menu, you must map the port numbers
+In the midi/softsynth configuration dialog, you must map the port numbers
 to the actual devices (by selecting ALSA or jack midi ports, or synth
 plugins).
 
@@ -946,7 +933,7 @@ soft synth, right-clicking the Ports column of the synth or any track
 using the synth lets you launch the synth's GUI.
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p>
+<img src="man/midi_config_window.png"></img></p>
 </div>
 
 #### Columns in the MIDI configuration ports list:
