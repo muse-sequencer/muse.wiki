@@ -44,17 +44,17 @@ command in a terminal:
 Or, if you prefer, use the launcher utility
 <http://qjackctl.sourceforge.net/QJackCtl> to get some help starting
 Jack. After this, start MusE from the menu or fire up another terminal
-and type `muse3`.  
+and type `muse4`.  
 If this didn't work out read on for the slightly more complete route for
 getting things started.
 
 ## Getting up and running for really impatient people
 
-MusE now supports PulseAudio, in this scenario you don't even need jack.
-For realtime playing, the latency will likely be an issue though, i personally use 
-it all the time while mixing as it is very fast to setup.
+MusE now supports PulseAudio, in this scenario you don't even need Jack.
+For realtime playing, the latency will likely be an issue though, but can be used 
+e.g. for mixing as it is very fast to setup.
 
-Type `muse3 -t` to start MusE with pulse audio backend.
+Type `muse4 -t` to start MusE with PulseAudio backend.
 
 ## Getting up and running
 
@@ -79,7 +79,7 @@ Have a look at the detailed instructions in the README file in the package file,
 
 ### Hardware
 
-MusE on the Linux platform supports midi through ALSA and Jack-midi and
+MusE on the Linux platform supports midi through ALSA and jack-midi and
 audio through Jack and PulseAudio. For information on what hardware is generally supported there
 are some convenient places to check:
 
@@ -96,7 +96,7 @@ These days (2020) most soundcards are USB based and many work out of the box. Bu
 
 ### Launching
 
-After installation the binary `muse3` is installed on your computer. If
+After installation the binary `muse4` is installed on your computer. If
 MusE was installed from a distribution repository the binary may have a
 different name depending on the distribution policies. Most
 distributions do however install a menu entry so MusE should be
@@ -122,9 +122,9 @@ roughly consists of two parts.
 
 ### Running MusE
 
-Find MusE in the menu or open a terminal and enter muse3.
+Find MusE in the menu or open a terminal and enter muse4.
 
-`$> muse3` 
+`$> muse4` 
  
 A splash screen should pop up followed by the main application window
 and you are off!  
@@ -132,23 +132,8 @@ If an error like the screenshot below pops up the Jack audio server is
 either not running or started as a different user than what you are
 trying to start MusE as.
 
-
-<div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.1:</strong>Jack server missing</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/no_audio.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<div align="center">
+<img src="https://github.com/muse-sequencer/muse/wiki/man/no_audio.png"></img>
 </div>
 
 ###  PulseAudio
@@ -156,7 +141,7 @@ trying to start MusE as.
 MusE can now conveniently be started without Jack, either by changing audio device configuration
 in MusEs settings or by starting MusE with the argument -t, like this:
 
-`$> muse3 -t`
+`$> muse4 -t`
 
 Do note however that running with PulseAudio might not be good enough if you want to record in realtime, listening to what you are doing. The latency of PulseAudio (though not bad) might be a bit much for playing along. For editing and mixing it is however perfectly usable.
 
@@ -164,7 +149,7 @@ Do note however that running with PulseAudio might not be good enough if you wan
 
 MusE can also be started in Midi-only mode, where MusE does not have any
 external dependencies apart from ALSA midi. In this case start MusE from
-a terminal: `$> muse3 -a`
+a terminal: `$> muse4 -a`
 
 This is a remnant of old times, in general there should be very little reason to disable audio in this way, but the option is there if someone finds this to be useful.
 
@@ -172,7 +157,7 @@ This is a remnant of old times, in general there should be very little reason to
 
 If Jack is running, by default MusE will not use ALSA devices,
 preferring jack-midi instead. To force ALSA devices to be used as well
-as jack-midi, start MusE with the -A option: `$> muse3 -A`. 
+as jack-midi, start MusE with the -A option: `$> muse4 -A`. 
 
 Note (2020), though this is still more or less true, these days it is possible to turn on/off ALSA devices dynamically in the device configuration.
 
@@ -180,7 +165,7 @@ There is actually a case that could be made that ALSA midi is a better option du
 
 ### Command line parameters
 
-Run `$> muse3 -h` to see all command line parameters of MusE, especially when trying to isolate some issue it may be good to play with the various parameters for limiting plugin loading or more verbose debug trace.
+Run `$> muse4 -h` to see all command line parameters of MusE, especially when trying to isolate some issue it may be good to play with the various parameters for limiting plugin loading or more verbose debug trace.
 
 ## Beginners tutorial
 
@@ -211,9 +196,7 @@ synth that was just created vam-0. If it is not, click on the Track 1
 Port column to open a drop-down list of available devices and choose
 vam-0.
 
-![Arrow_tool](https://github.com/muse-sequencer/muse/wiki/man/arrow_tool.png)
-
-Now select the drawing tool icon from the toolbar, alternatively press
+Now select the Pencil tool icon from the toolbar, alternatively press
 the shortcut key **D**. Move the mouse over to
 the arranger canvas as referenced in Fig.
 [2.8](#basic-overview) and point at the midi track, the
@@ -225,19 +208,9 @@ Roll there are piano keys in a vertical line, try clicking on the keys
 in this virtual keyboard each click should be rewarded with a synth
 sound (maybe of questionable quality, a sound nevertheless)
 
-<table style="width:10%;">
-<caption><strong>Figure 2.2:</strong> vam synthesizer</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
+<div align="center">
+<img src="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></img>
 </div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></img></p></td>
-</tr>
-</tbody>
-</table>
 
 ### Missing sound
 
@@ -248,22 +221,7 @@ First off, click on Arranger window once more and select the vam-0 track
 in the track-pane.
 
 <div align="CENTER">
-
-
-<table style="width:10%;">
-<caption><strong>Figure 2.3:</strong> Midi editor view</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png"></img>
 </div>
 
 Now bring back Piano Roll window and align the windows so you can see
@@ -321,21 +279,7 @@ When MusE is first started right click in an empty space on the track
 view
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.4:</strong> Add track</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png"></img>
 </div>
 
 and select **Add Audio Input**. Right click
@@ -345,23 +289,8 @@ additional tracks are now visible in the Arranger, "Input 1" and "Track
 should see the following configuration.
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.5:</strong> Mixer with one input</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
+<img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png"></img>
 </div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
-</div>
-
   
 Note the buttons on each mixer strip. hover over them to see their
 functionality. For more information on all the buttons see coming
@@ -395,21 +324,7 @@ the tracks now have the same gray color, this means that all of the
 tracks have a proper connection.
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.6:</strong> Mixer buttons</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png"></img>
 </div>
 
   
@@ -420,21 +335,7 @@ have not saved our song we are presented with a dialog to do just
 that.  
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.7:</strong> Save song</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png"></img>
 </div>
 
 Note the check box for creating a project folder, when working with
@@ -458,21 +359,7 @@ different editors, their purpose and what functions they support.
 ## Main/Arranger
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.8:</strong> MusE main window</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png"></img>
 </div>
 
 Above is the main window of MusE, the Arranger, this is what greets you
@@ -489,21 +376,7 @@ this composition wave files, the multicolored line are different Parts
 of a drum track.
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.9:</strong> MusE main window with arrangement</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png"></img>
 </div>
 
 ## Mixer
@@ -882,19 +755,7 @@ black square in the track pane solo column. (See [track attributes](#tracks)).
 
 <div align="CENTER">
 
-<table style="width:10%;">
-<caption><strong>Figure 2.10:</strong> Soloing, with phantom soloing</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png"></img></p></td>
-</tr>
-</tbody>
-</table>
+<img src="https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png"></img>
 
 </div>
 
@@ -1018,21 +879,7 @@ Here is a screenshot of automation WRITE mode, and some automation data,
 with the track pane automation popup menu showing (see [track automation](#tracks)):
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.11:</strong> Audio automation graphs</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png"></img>
 </div>
 
 
@@ -1069,22 +916,7 @@ The 'Ctrl' popup menu (bottom left) shows available midi controllers and
 the green dot indicates there is some data.
 
 <div align="CENTER">
-
-
-<table style="width:10%;">
-<caption><strong>Figure 2.12:</strong> MIDI automation graphs</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png"></img>
 </div>
 
 # Configuration
@@ -1114,21 +946,7 @@ soft synth, right-clicking the Ports column of the synth or any track
 using the synth lets you launch the synth's GUI.
 
 <div align="CENTER">
-
-<table style="width:10%;">
-<caption><strong>Figure 2.13:</strong> Midi configuration window</caption>
-<colgroup>
-<col style="width: 10%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div align="CENTER">
-</div>
-<p><img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p></td>
-</tr>
-</tbody>
-</table>
-
+<img src="https://github.com/muse-sequencer/muse/wiki/man/midi_config_window.png"></img></p>
 </div>
 
 #### Columns in the MIDI configuration ports list:
