@@ -134,17 +134,17 @@ either not running or started as a different user than what you are
 trying to start MusE as.
 
 <div align="center">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/no_audio.png"></img>
+<img src="man/no_audio.png"></img>
 </div>
 
 ###  PulseAudio
 
 MusE can now conveniently be started without Jack, either by changing audio device configuration
-in MusE's settings or by starting MusE with the argument -t, like this:
+in MusE's settings (and restarting) or by starting MusE with the argument -t, like this:
 
 `$> muse4 -t`
 
-Do note however that running with PulseAudio might not be good enough if you want to record in realtime, listening to what you are doing. The latency of PulseAudio (though not bad) might be a bit much for playing along. For editing and mixing it is however perfectly usable.
+Do note however that running with PulseAudio might not be good enough if you want to record in realtime, listening to what you are doing. The latency of PulseAudio (though not bad) might be a bit much for playing along. The RTaudio/PulseAudio driver does not support latency reporting so no latency correction is possible (like with the Jack driver). For editing and mixing it is however perfectly usable.
 
 ### Midi only
 
@@ -206,7 +206,7 @@ in this virtual keyboard - each click should be rewarded with a synth
 sound (maybe of questionable quality, a sound nevertheless).
 
 <div align="center">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/vam_synth.png"></img>
+<img src="man/vam_synth.png"></img>
 </div>
 
 ### Missing sound
@@ -217,7 +217,7 @@ trouble later on. If there is no sound we need to do some fault hunting.
 First off, open the Mixer window (**F10**) and look for the the vam-0 track there.
 
 <!-- <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_editor_vam.png"></img>
+<img src="man/main_window_with_midi_editor_vam.png"></img>
 </div> -->
 
 Now bring back Piano Roll window and align the windows so you can see
@@ -238,7 +238,7 @@ on your system.
 
 <div align="CENTER">
 
-![output_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png)
+![output_routing](man/output_routing.png)
 
 </div>
 
@@ -274,7 +274,7 @@ When MusE is first started right click in an empty space on the track
 view
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_add_track.png"></img>
+<img src="man/main_window_add_track.png"></img>
 </div>
 
 and select **Add Audio Input**. Right click
@@ -284,17 +284,16 @@ additional tracks are now visible in the Arranger, "Input 1" and "Track
 should see the following configuration.
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input.png"></img>
+<img src="man/mixer_with_one_input.png"></img>
 </div>
   
 Note the buttons on each mixer strip. Hover over them to see their
 functionality. For more information on all the buttons see coming
 chapters about the mixer. For now lets just do what we must.  
 1. Click on the stereo symbol over the slider to change the input to a
-mono track.  
+mono track (optional).  
 2. Do the same for the wave track (optional) . 
-3. Click on the Mute icon on the input track to unmute.
-it.  
+3. Click on the Mute icon on the input track to unmute it (optional).  
 4. Click on the input routing button on the input track and select an appropriate connection from your system.  
 5. Click on the output routing button on the input track and select
 **Track 1**  
@@ -317,7 +316,7 @@ the tracks now have the same active color, this means that all of the
 tracks have a proper connection.
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/mixer_with_one_input_buttons.png"></img>
+<img src="man/mixer_with_one_input_buttons.png"></img>
 </div>
 
   
@@ -328,7 +327,7 @@ have not saved our song we are presented with a dialog to do just
 that.  
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/project_my_first_song.png"></img>
+<img src="man/project_my_first_song.png"></img>
 </div>
 
 Note the check box for creating a project folder, when working with
@@ -352,7 +351,7 @@ different editors, their purpose and what functions they support.
 ## Main/Arranger
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_annotated.png"></img>
+<img src="man/main_window_annotated.png"></img>
 </div>
 
 Above is the main window of MusE, the Arranger, this is what greets you
@@ -369,7 +368,7 @@ this composition wave files, the multicolored line are different Parts
 of a drum track.
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_arrangement.png"></img>
+<img src="man/main_window_with_arrangement.png"></img>
 </div>
 
 ## Mixer
@@ -390,7 +389,7 @@ track-pane) are:
 
 <div align="CENTER">
 
-![mixer](https://github.com/muse-sequencer/muse/wiki/man/mixer.png)
+![mixer](man/mixer.png)
 
 </div>
 
@@ -696,7 +695,7 @@ ports.
 
 <div align="CENTER">
 
-![output_routing](https://github.com/muse-sequencer/muse/wiki/man/output_routing.png)
+![output_routing](man/output_routing.png)
 
 </div>
 
@@ -705,7 +704,7 @@ and channels to the track using a handy popup matrix.
 
 <div align="CENTER">
 
-![midi_routing_matrix](https://github.com/muse-sequencer/muse/wiki/man/midi_routing_matrix.png)
+![midi_routing_matrix](man/midi_routing_matrix.png)
 
 </div>
 
@@ -740,7 +739,7 @@ solos all tracks routed to and from this track. (See [routes](#routes)). A phant
 
 <div align="CENTER">
 
-<img src="https://github.com/muse-sequencer/muse/wiki/man/soloing_window.png"></img>
+<img src="man/phantom_soloing.png"></img>
 
 </div>
 
@@ -866,7 +865,7 @@ Here is a screenshot of automation WRITE mode, and some automation data,
 with the track pane automation popup menu showing (see [track automation](#tracks)):
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_automation.png"></img>
+<img src="man/main_window_with_automation.png"></img>
 </div>
 
 
@@ -903,7 +902,7 @@ The 'Ctrl' popup menu (bottom left) shows available midi controllers and
 the green dot indicates there is some data.
 
 <div align="CENTER">
-<img src="https://github.com/muse-sequencer/muse/wiki/man/main_window_with_midi_automation.png"></img>
+<img src="man/main_window_with_midi_automation.png"></img>
 </div>
 
 # Configuration
@@ -928,9 +927,10 @@ In the midi/softsynth configuration dialog, you must map the port numbers
 to the actual devices (by selecting ALSA or jack midi ports, or synth
 plugins).
 
-Try left-clicking on the "Ports" column of some MIDI track. If you use a
-soft synth, right-clicking the Ports column of the synth or any track
-using the synth lets you launch the synth's GUI.
+Try the context menu of the "Port" column of some MIDI track to see and change
+the settings per track. If you use a
+soft synth, right-clicking the Track type column of the synth or any midi track
+using the synth lets you launch the synth's GUI (generic and/or native if available).
 
 <div align="CENTER">
 <img src="man/midi_config_window.png"></img></p>
@@ -940,7 +940,7 @@ using the synth lets you launch the synth's GUI.
 
   - **GUI:**  
     For synthesizer devices, indicates if a gui is available and if it
-    is showing. Click to show.
+    is showing. Click to show or hide.
   - **I:**  
     If present, the port can accept MIDI input. Click to enable or
     disable it.
