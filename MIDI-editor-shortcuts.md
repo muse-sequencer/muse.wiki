@@ -12,15 +12,16 @@ midi and drum editors.
 Edit toolbar shortcuts:
 
 * A - **Pointer tool**   Allows to select and move already existing notes with the mouse
-* D - **Draw tool**      Draw new notes by clicking on the canvas
+* D - **Draw tool**      Draw new notes by clicking on the canvas or resize existing notes 
 * E - **Eraser tool**    Delete notes by clicking on them
-* P - **Pan tool**       Scroll view vertically (not very useful in this day and age, 
-                     scrollwheel or mouse pad scrolling is recommended)
 * F - **Line draw tool** Can be used to manipulate values in the controller view at 
                      the bottom by drawing lines over several notes to
                      create ramps.
 * U - **Cursor tool**    Only available in the drum editor, see the following chapter
                      about drum editing using cursor.
+
+* P - **Pan tool**       Scroll view vertically (not very useful in this day and age, 
+                     scrollwheel or mouse pad scrolling is recommended)
 
 Snap shortcuts:
 
@@ -31,8 +32,8 @@ Snap shortcuts:
 * 5 - Snap grid 16
 * 6 - Snap grid 32
 * 7 - Snap grid 64
-* , - Toggle dotted snap
-* . - Toggle triplets
+* , and . - Toggle dotted snap
+* T - Toggle triplets
 
 ### Drum editing using shortcuts
 
