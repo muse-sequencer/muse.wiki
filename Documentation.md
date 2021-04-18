@@ -81,8 +81,8 @@ Have a look at the detailed instructions in the README file in the package file,
 
 ### Hardware
 
-MusE on the Linux platform supports midi through ALSA and jack-midi and
-audio through Jack and PulseAudio. For information on what hardware is generally supported there are some convenient places to check:
+MusE on the Linux platform supports midi through **ALSA** and **jack-midi** and
+audio through **Jack** and **PulseAudio**. For information on what hardware is generally supported there are some convenient places to check:
 
   - Alsa soundcard matrix at
     <http://www.alsa-project.org/main/index.php/Matrix:Main>
@@ -93,7 +93,7 @@ various forums available on the internet often contain good information.
 Chances are someone has already tried your configuration and/or had your
 specific problem and the solution is already written down.
 
-These days (2020) most soundcards are USB based and many work out of the box. But please do not take this as gospel if you are in the market to buy a sound card though. Research it before buying.
+These days (2020) most soundcards are USB based and many work out of the box. But please do not take this as gospel if you are in the market to buy a sound card. Please research it before buying.
 
 ### Launching
 
@@ -255,11 +255,7 @@ the information given in this document is not enough, try googling your
 problem and/or get in touch with one of the online forums for MusE or
 Linux audio in general. See some pointers in the Support chapter.*
 
-### Recording Midi
-
-TBD
-
-### Recording Audio
+### Introduction to recording Audio
 
 At this point we'll make a slight detour into full on audio recording.
 Getting audio out of MusE has already been covered in the previous
@@ -330,20 +326,22 @@ that.
 <img src="man/project_my_first_song.png"></img>
 </div>
 
-Note the check box for creating a project folder, when working with
+Note the check box for creating a **project folder**, when working with
 audio this is very much recommended or you may soon loose track of what
-audio files belong to which song.  
+audio files belong to which song.
+
 Finally we are ready to start recording! The process is completed by
 clicking on the **Play** button in the Arranger.
 If all went well MusE then starts to record a wave file from the Input
-Track placed in your song directory.  
-When you wish to stop recording press **Stop**
-in the Arranger, now the resulting waveform should be visible in the
+Track placed in your song directory. At this point, do try to make some noise so something is indeed recorded.
+When you wish to stop recording press the **Stop** button.
+Now the resulting waveform should be visible on the newly created part in the
 Arranger. After rewinding the Play position and pressing
 **Play** again the resulting sound should be
 audible through the connected output.
+A quick note about rewinding: This may not be necessary as there is a setting for doing automatic **Rewind on Stop** on the **Settings** menu, if this was checked it will already have returned to the starting point upon pressing stop.
 
-# Basic overview
+# Basic overview of MusE
 
 In this section we will make a step by step walk-through of all the
 different editors, their purpose and what functions they support.
@@ -384,8 +382,7 @@ on/off from the mixer. Some may find it a good idea to use the two
 mixers A and B setup with different setup and store this in your song
 template(s), more about this in the Song Template section. It can be
 argued that everything in MusE is a track analogous to the Unix idiom
-that everything is a file. The types of tracks visible in the mixer (and
-track-pane) are:
+that everything is a file. 
 
 <div align="CENTER">
 
@@ -393,6 +390,8 @@ track-pane) are:
 
 </div>
 
+The types of tracks visible in the mixer (and
+track-pane) are:
   - Audio output
   - Audio input
   - Group track
@@ -402,27 +401,82 @@ track-pane) are:
   - Midi track
   - Drum track
 
-## Keyboard shortcuts
+### Keyboard shortcuts in mixer
 
-MusE has a number of keyboard shortcuts for various uses, let's go through the ones applicable to the mixer. _Note that most shortcuts can be changed in the settings._
+Checkout the chapter about shortcuts for more information [here](Useful-keyboard-shortcuts.md).
 
-First of, it can happen that focus is stuck in a widget and the keyboard shortcuts seems not working, before giving up try hitting the ESC key. In the case of the mixer this should revert focus to the mixer-window.
+# Editing in MusE
 
-Here is a list of keyboard shortcuts:
+## Midi editor
+The MIDI editor in MusE is a traditional pianoroll type editor that exist in the majority of MIDI editors out there so hopefully you are already accustomed to their workflow.
 
-**CTRL+ALT LEFT**, **CTRL+ALT RIGHT** are used for switching which track is currently selected, a yellow outline will be displayed on the currently selected track.
+Basically the editing start with having a midi track and either recording midi unto this track from an external midi keyboard OR creating a midi part by hand using the draw tool (keyboard shortcut **D**) in the arranger. 
 
-> _By CTRL+clicking on a track label it is also possible to select several tracks._
+When a midi part exists in the arranger you can simply double click on it OR select it and press **Ctrl+E** to open the pianoroll.
 
-While a track is selected use the following shortcuts:
+<div align="CENTER">
 
-**META+M** will toggle the mute state of selcted track(s)
+![](man/pianoroll_with_notes.png)
 
-**META+N** will toggle the solo state of selected track(s)
+</div>
 
-**ALT+LEFT**, **ALT+RIGHT** will change the panning of selected track(s)
+Omitting the channel strip on the far left, the pianoroll consists of three parts, **piano keys**, **canvas** and the **controller view**. 
 
-**ALT+UP**, **ALT+DOWN** will change the volume of selected track(s)
+### Piano
+To the left are the piano keys, a representation of a piano. Clicking on the piano keys plays the relevant note using the midi device connected to this midi track.
+
+### Canvas
+Next is the canvas which extends lanes from each piano key over the canvas where notes can be placed and edited over the duration of the part.
+
+*Actually notes can be placed after the part too and the part will be automatically extended, they can however not be placed before the part start, in that case the part must be resized in the arranger prior to editing.*
+
+### Controller view
+Finally, at the bottom is the default controller view, which shows **Velocity**. The controller view can be changed to show any other available controller by clicking on the Select controller button to the left of the view. 
+
+If there is space for it, additional controller views can be added from the **Display->Add controller view** menu alternative.
+
+As in the screenshot above the controller view will show a representation of the controller the view shows, in this case velocity. The events in the view can be changed using the mouse with the **Pencil** or **Draw** tool.
+
+In the case of **Velocity** only the available events can be manipulated, but for most other controllers, for instance **Pan**, new events can be added with the same procedure.
+
+<div align="CENTER">
+
+![](man/pianoroll_controller_view_pan.png)
+
+</div>
+
+If you explicitly do not want to add new events but only change existing events while editing, hold down the **CTRL** key while drawing.
+
+Also you may sometimes want to remove controllers, in that case check out the chapter about the [Event editor](#event-editor).
+
+### Pianoroll editing
+
+In the pianoroll there are a number of tools on the toolbar for manipulating notes in the pianoroll. They are also listed in the right click menu on the canvas:
+<div align="CENTER">
+
+![](man/pianoroll_right_click_menu.png)
+
+</div>
+
+- **Pointer** this is the default tool where clicking on parts selects them and clicking and dragging moves parts. 
+
+
+- **Pan** and **Zoom** tools are still available and reminders of past without mice with scroll-wheels, which is the recommended way pan and zoom.
+  - mouse wheel to pan up/down
+  - shift+mouse wheel to pan left/right
+  - ctrl+mouse wheel to zoom in/out
+
+*The letters to the right of each tool is the currently selected keyboard shortcut.*
+
+### Keyboard shortcuts in pianoroll
+
+Checkout the chapter about shortcuts for more information [here](Useful-keyboard-shortcuts.md).
+
+# Drum editor
+The drum editor in MusE follows the matrix editor design which is very common in MIDI editors and as the pianoroll consist of three different parts. Drum list, canvas and
+# Event editor
+
+# Mastertrack editor(s)
 
 
 # Panic, Local Off, Reset Instrument, and Init Instrument
@@ -451,8 +505,8 @@ This is usually done automatically but can be turned off in Settings, hence the 
 # Tracks and parts
 
 MusE arranges your music in *tracks* and
-*parts*. The following section shall provide
-you an overview of how things are done with MusE. If you are or were a
+*parts*. The following section will provide
+an overview of how things are done with MusE. If you are or were a
 Cubase or Cakewalk user, you will feel familiar with this.
 
 ## Tracks
@@ -468,6 +522,8 @@ MIDI and drum tracks hold MIDI event data. They don't differ much,
 except that drum tracks offer a special editor which is more suitable
 for drum editing.
 
+MIDI and drum tracks send their MIDI information to a MIDI output device, this is either a device externally to MusE or even the computer, for instance a Yamaha DX7 to give a retro example. The MIDI output device may also be an internal soft synth, represented by the Synthesizer track type below.
+
 ### Wave tracks
 
 They hold audio data which can be just played back or be piped through
@@ -475,7 +531,7 @@ effect plugin chains. They offer automation for these plugins.
 
 ### Audio input tracks
 
-These provide the path for your audio data from outside into your
+These provide the path for your audio data from outside MusE into your
 project. Set up the physical audio inputs you want to connect your audio
 input track with, and then route the input tracks to various other
 tracks such as wave tracks.
@@ -505,7 +561,7 @@ can be more convenient than using several group tracks.
 ### Synthesizer tracks
 
 This type of track is a software synthesizer which MIDI and drum tracks
-can be assigned to.
+can be assigned to. Meaning that the notes played on the MIDI or drum track will be sent to the synth for generating audio.
 
 ### Creation
 
@@ -649,7 +705,7 @@ set the Song Type to 'NO' meaning no song type. -->
 
 ### Audio/MIDI sidebar
 
-The side bar is an embedded mixer strip, the exact 
+The side bar, also called Track-Pane, is an embedded mixer strip, the exact 
 same strip as found in the mixers. (See [mixer](#mixer)).
 
 #### Effects rack:

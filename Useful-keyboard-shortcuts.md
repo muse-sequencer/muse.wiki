@@ -1,3 +1,30 @@
+# Useful shortcuts in MusE
+
+MusE has a number of keyboard shortcuts for various uses, let's go through the ones applicable to each editor. _Note that most shortcuts can be changed in the settings._
+
+## Arranger shortcuts
+
+
+## Mixer shortcuts
+
+First of, it can happen that focus is stuck in a widget and the keyboard shortcuts seems not working, before giving up try hitting the ESC key. In the case of the mixer this should revert focus to the mixer-window.
+
+Here is a list of keyboard shortcuts:
+
+**CTRL+ALT LEFT**, **CTRL+ALT RIGHT** are used for switching which track is currently selected, a yellow outline will be displayed on the currently selected track.
+
+> _By CTRL+clicking on a track label it is also possible to select several tracks._
+
+While a track is selected use the following shortcuts:
+
+**META+M** will toggle the mute state of selcted track(s)
+
+**META+N** will toggle the solo state of selected track(s)
+
+**ALT+LEFT**, **ALT+RIGHT** will change the panning of selected track(s)
+
+**ALT+UP**, **ALT+DOWN** will change the volume of selected track(s)
+
 ## MIDI editor shortcuts
 
 In the midi editors Pianoroll and Drumeditor there are a number of keyboard 
