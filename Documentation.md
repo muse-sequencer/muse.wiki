@@ -4,7 +4,7 @@
 
 To quickly summarize over a decade (two decades!) of open source development: 
 
-In 1999 Werner Schweer released the first version of MusE as the package muse-0.0.1.tar.gz. In
+In the early days of 2000 Werner Schweer released the first version of MusE as the package muse-0.0.1.tar.gz. In
 it's first few releases (actually not few, Werner relentlessly churned
 out new releases) MusE was only a midi sequencer. The target was to
 create a fully fledged midi sequencer for the Linux operating system.
