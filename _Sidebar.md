@@ -55,4 +55,4 @@
 * [Use multichannel audio plugins (by oscillator)](https://github.com/muse-sequencer/muse/wiki/Multichannel-audio-plugins)
 </details>
 
-[Support/FAQ](https://github.com/muse-sequencer/muse/wiki/Support---FAQ.md)
+[Support/FAQ](https://github.com/muse-sequencer/muse/wiki/Support---FAQ)
