@@ -114,7 +114,7 @@ If an error like the screenshot below pops up the Jack audio server is either no
 <img src="man/no_audio.png"></img>
 </div>
 
-###  Running with PulseAudio backend
+### Running with PulseAudio backend
 
 MusE can now conveniently be started without Jack, either by changing audio device configuration in MusE's settings (and restarting) or by starting MusE with the argument -t, like this:
 
@@ -122,7 +122,7 @@ MusE can now conveniently be started without Jack, either by changing audio devi
 
 Do note however that running with PulseAudio might not be good enough if you want to record in realtime and listening to what you are doing. The latency of PulseAudio (though not bad) is probably a bit much for playing along. The RTaudio/PulseAudio driver does not support latency reporting so no latency correction is possible (like with the Jack driver). For editing and mixing it is however perfectly usable.
 
-### Running with Midi only
+### Running Midi-only
 
 MusE can also be started in Midi-only mode, where MusE does not have any external dependencies apart from ALSA midi. In this case start MusE from a terminal: 
 
@@ -151,48 +151,40 @@ Will list all command line parameters of MusE. Especially when trying to isolate
 To get a quick grip of what MusE can achieve please follow this
 beginners tutorial.
  
-> There are also several videos on this subject here:
->https://github.com/muse-sequencer/muse/wiki/Tutorials
+> There are also several videos on this subject here: [Tutorials](Tutorials.md)
 
-## Midi Setup
+## Soft synth test
 
-First off, fire up MusE as was described in the previous chapter, making
-sure that the jack audio server is started with sufficient configuration
-to allow for audio output without breakup. Also make sure your system
-can make sound.
+Fire up MusE as was described in the previous chapter, try to make sure that the jack audio server is started with sufficient configuration to allow for audio output without breakup. 
 
-### Soft synth test
+As an alternative you can opt for starting MusE with the Pulse Audio backend (see [above](#running-with-pulseaudio-backend)).
 
-With MusE up and running right click in the track pane (see [Arranger](#basic-overview)) and select **Add Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
+Also, please make sure your system can actually make sound, for instance that you haven't left the volume at zero. Not that that has ever happened to anyone :).
+
+With MusE up and running, right click in the track pane (see [Arranger](#basic-overview)) and select **Synth > MESS > vam soft synth**. A Soft Synth track called vam-0
 should appear.
 
 Now right click once more in the track pane and select
-**Add Midi Track**. Another track appears called
-Track 1, and its track list Port column should show it is bound to the
-synth that was just created vam-0. If it is not, click on the Track 1
-Port column to open a drop-down list of available devices and choose
-vam-0.
+**Midi Track**. Another track appears called
+Track 1, and its track list **Port** column should show it is bound to the synth that was just created vam-0. If it for some reason is not, right-click on the Track 1 Port column to open a drop-down list of available devices and choose vam-0.
 
 Now select the Pencil tool icon from the toolbar, alternatively press
-the shortcut key **D**. Move the mouse over to
-the arranger canvas as referenced in [Arranger](#basic-overview) and point at the midi track, themouse should have changed to a small pencil. Draw a part along the midi
-track using the mouse. For this exercise it is not important where or
-how large the drawn part is. When you are done double click on the drawn
-part. This will open up the Piano Roll editor. To the left of the Piano
-Roll there are piano keys in a vertical line, try clicking on the keys
-in this virtual keyboard - each click should be rewarded with a synth
-sound (maybe of questionable quality, a sound nevertheless).
+the shortcut key **D**. Move the mouse over to the arranger canvas as referenced in [Arranger](#basic-overview) and point at the midi track, the mouse should have changed to a small pencil. Draw a part along the midi track using the mouse. For this exercise it is not important where or how large the drawn part is. When you are done double click on the drawn part. This will open up the Piano Roll editor. To the left of the Piano Roll there are piano keys in a vertical line, try clicking on the keys in this virtual keyboard - each click should be rewarded with a synth sound (maybe of questionable quality, a sound nevertheless). 
+
+If this produces sound you have successfully completed this test. Clicking **ESC** will close the midi editor and return you to the Arranger window.
+
+As a last thing, locate the colum Port in the tracklist and find the entry for the vam synth, it should read as a number and the word vam-0, double clicking on the port should reward you with popping up the GUI for the Vam synthesizer, as shown in the screenshot below.
 
 <div align="center">
 <img src="man/vam_synth.png"></img>
 </div>
 
-### Missing sound
+## Missing sound
 
 If you got sound from the previous exercise you can carry on to the
-next, or keep reading for further enlightenment in case you come upon
-trouble later on. If there is no sound we need to do some fault hunting.
-First off, open the Mixer window (**F10**) and look for the the vam-0 track there.
+next chapter, or keep reading for further enlightenment in case you come upon trouble later on. 
+
+If there is no sound we need to do some fault hunting. First off, open the Mixer window (**F10**) and look for the the vam-0 track there.
 
 <!-- <div align="CENTER">
 <img src="man/main_window_with_midi_editor_vam.png"></img>
@@ -202,122 +194,100 @@ Now bring back Piano Roll window and align the windows so you can see
 the piano keys as well as the Mixer (see the 5
 Function by function chapters for more information on these windows).
 
-When pressing one of the keys on virtual Keyboard the Meter on the Mixer
-Strip should light up in green to visualize that the Synth is making
-sound, if it is not try to trace back your steps and and see if you did
-anything differently than described. Now, if the Meter lights up but
-there is still no sound we need to check the routing between the tracks.
-Click on the Arranger window again and select the Out 1 track, this is
-the predefined output which MusE by default loads at startup, at the
-top of Mixer Strip there are two buttons looking like arrows,
-these bring up the inputs and outputs of the track, click on the right
-one, the output and make sure that it is connected to some valid outputs
-on your system.
+When pressing one of the keys on virtual Keyboard the Meter on the Mixer Strip should light up in green to visualize that the Synth is making sound, if it is not, try to back trace your steps and see if you did anything differently than described. Now, if the Meter lights up but there is still no sound we need to check the routing between the tracks. 
 
+To check the output routing, click on the Arranger window again and select the Out 1 track, this is the predefined output which MusE by default loads at startup. At the top of Mixer Strip there are two buttons looking like arrows, these bring up the inputs and outputs of the track.
 <div align="CENTER">
 
-![output_routing](man/output_routing.png)
+![output_routing](man/mixer_out_arrows.png)
 
 </div>
 
-Click on the outputs to select them, if you did changes here go back and
-try clicking on the Piano Roll keyboard again, hopefully it helped. If
-there still are problems make sure your system actually can make sound
-through Jack, this is however getting outside the scope of this
-manual.  
-  
-*This might be the time to bring up the concept of
-community support. Open source software could never be what it is
-without the support given by individuals on forums and mailinglists, if
-the information given in this document is not enough, try googling your
-problem and/or get in touch with one of the online forums for MusE or
-Linux audio in general. See some pointers in the Support chapter.*
+Click on the right one, the *output arrow*, and make sure that it is connected to some valid outputs on your system.
 
-### Introduction to recording Audio
+<div align="CENTER">
 
-At this point we'll make a slight detour into full on audio recording.
-Getting audio out of MusE has already been covered in the previous
-chapters so we will concentrate on the additional steps needed to record
-onto an audio track.  
+![](man/output_routing.png)
+
+</div>
+
+Click on the outputs to select them, if you did changes here go back and try clicking on the Piano Roll keyboard again, hopefully it helped. If there still are problems make sure your system actually can make sound through Jack, this is however getting outside the scope of this manual. On tip however is to try the jack_simple_client application which is usually bundled with jack. This is a command line tool that when executed should output a tone on jacks output device.
+
+`$> jack_simple_client` 
   
-When MusE is first fired up, the output track has already been created
-(more about this in the chapter about templates), to proceed with audio
-recording we need to add two additional tracks, a wave track and an
-input track.  
-When MusE is first started right click in an empty space on the track
-view
+*This might be the time to bring up the concept of community support. Open source software could never be what it is without the support given by individuals on forums and mailinglists, if the information given in this document is not enough, try googling your problem and/or get in touch with one of the online forums for MusE or Linux audio in general. See some pointers in the [Support](Support---FAQ) section.*
+
+## Introduction to recording Audio
+
+At this point we'll make a slight detour into full on audio recording. Getting audio out of MusE has already been covered in the previous chapters so we will concentrate on the additional steps needed to record sound onto an audio track.  
+  
+When MusE is first fired up, the output track has already been created (more about this in the chapter about templates), to proceed with audio recording we need to add two additional tracks, a wave track and an input track. When MusE is first started, right click in an empty space on the track view.
 
 <div align="CENTER">
 <img src="man/main_window_add_track.png"></img>
 </div>
 
-and select **Add Audio Input**. Right click
-again and also select **Add Wave Track**. Two
-additional tracks are now visible in the Arranger, "Input 1" and "Track
-1", bring up the mixer with **F10** and you
-should see the following configuration.
+and select **Audio Input**. Right click again and also select **Wave Track**. Two additional tracks are now visible in the Arranger, "Input 1" and "Track 1". Bringing up the mixer with **F10** should show the following configuration.
 
 <div align="CENTER">
 <img src="man/mixer_with_one_input.png"></img>
 </div>
   
-Note the buttons on each mixer strip. Hover over them to see their
-functionality. For more information on all the buttons see coming
-chapters about the mixer. For now lets just do what we must.  
-1. Click on the stereo symbol over the slider to change the input to a
-mono track (optional).  
-2. Do the same for the wave track (optional) . 
-3. Click on the Mute icon on the input track to unmute it (optional).  
-4. Click on the input routing button on the input track and select an appropriate connection from your system.  
+Do note all the buttons on each mixer strip. Hover over them to see their respective functionality. For more information on all the buttons see the chapter about [the mixer](#mixer). 
+
+For now lets just do what we must. *Note that the first three steps are likely not needed as this should already be their default setting but are listed to highlight their functionality as they are common errors*
+1. Click on the stereo symbol over the slider to change the input to a mono track (optional step).  
+2. Do the same for the wave track (optional step) . 
+3. Click on the Mute icon on the input track to unmute it (optional step).  
+4. Click on the input routing button on the input track and select an appropriate connection from your system, where you hopefully have an audio source connected.  
 5. Click on the output routing button on the input track and select
 **Track 1**  
   
-Already after the meter on the input track should be able to display
-that there is incoming sound from your sound source. If there actually
-is sound coming from your sound source, that is.  
+Already after step 4, the meter on the input track should come alive if there is incoming sound from your sound source.
+
 We are now nearly ready to start recording. First we need to select a
-location to store the files. MusE does not use a centralized storage of
-soundfiles but uses the path of the song-file (extension .med) as
-guidance as to where the audio files should be placed. Now as it happens
-MusE will prohibit us from starting a recording until the songfile has
-been stored. So lets take advantage of this behaviour and just go ahead
-and try to record. Let's get started.  
+location to store the files as MusE does not use a centralized storage of soundfiles. MusE instead uses the path of the song-file (extension .med) as guidance as to where the audio files will be placed. 
+
+As it happens MusE will prohibit us from starting a recording until the songfile has been stored. So lets take advantage of this behaviour and just go ahead and try to record. 
+
 In the mixer click on the red **record** dot on
-the Audio Track to arm it for recording (or enable if you will). Now
-when there is audio coming into the input it will also show up on the
-Audio Track. Also note that all the input and output routing buttons on
-the tracks now have the same active color, this means that all of the
-tracks have a proper connection.
+the Audio Track to **ARM** it for recording (or **enable** if you prefer). Now when there is audio coming into the input it will also show up on the Audio Track. Also note that all the input and output routing buttons on the tracks now have the same active color, this means that all of the tracks have a proper connection.
 
 <div align="CENTER">
 <img src="man/mixer_with_one_input_buttons.png"></img>
 </div>
 
   
-All fine and dandy. Now bring up the arranger window and find the round,
-red on white **record** button and click on it.
-This is your queue to MusE to prepare for recording. However since we
-have not saved our song we are presented with a dialog to do just
-that.  
+All fine and dandy. Now bring up the arranger window and find the round, red on white **record** button and click on it.
+This is your command to MusE to prepare for recording. However since we have (deliberately) not saved our song, we are presented with a dialog to do just that.  
 
 <div align="CENTER">
 <img src="man/project_my_first_song.png"></img>
 </div>
 
-Note the check box for creating a **project folder**, when working with
-audio this is very much recommended or you may soon loose track of what
-audio files belong to which song.
+Note the check box for **Create project subfolder**, when working with
+audio this is very much recommended or you may soon loose track of what audio files belong to which song.
 
-Finally we are ready to start recording! The process is completed by
-clicking on the **Play** button in the Arranger.
-If all went well MusE then starts to record a wave file from the Input
-Track placed in your song directory. At this point, do try to make some noise so something is indeed recorded.
-When you wish to stop recording press the **Stop** button.
-Now the resulting waveform should be visible on the newly created part in the
+Finally we are ready to start recording! The process is completed by clicking on the **Play** button in the Arranger.
+
+If all went well, MusE then starts to record a wave file from the Input Track placed in your song directory. At this point, do try to make some noise so something is indeed recorded. 
+
+When you wish to stop recording press the **Stop** button. Now the resulting waveform should be visible on the created part in the
 Arranger. After rewinding the Play position and pressing
-**Play** again the resulting sound should be
-audible through the connected output.
-A quick note about rewinding: This may not be necessary as there is a setting for doing automatic **Rewind on Stop** on the **Settings** menu, if this was checked it will already have returned to the starting point upon pressing stop.
+**Play** again the resulting sound should be played through the connected output.
+
+*A quick note about rewinding: This may not be necessary as there is a setting for doing automatic **Rewind on Stop** on the **Settings** menu, if this was checked it will already have returned to the starting point upon pressing stop!*
+
+## Recording MIDI with external device
+
+Let us briefly complete this beginners tutorial by going over how to record MIDI into MusE from an external keyboard.
+
+First complete the steps in the first tutorial, [Soft synth test](#Soft-synth-test). This will ensure that we have a synthesizer connected that can play back the recorded MIDI. 
+
+If you want to use some other synth from the Soft synth list, or for that matter an hardware synth that is fine too. If clicking on the piano in the Piano Roll produces sound you are good to go.
+
+### Connect external MIDI device
+
 
 # Basic overview of MusE
 
@@ -364,7 +334,7 @@ that everything is a file.
 
 <div align="CENTER">
 
-![mixer](man/mixer.png)
+![](man/mixer.png)
 
 </div>
 
