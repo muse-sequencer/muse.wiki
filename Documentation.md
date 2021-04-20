@@ -221,7 +221,7 @@ Click on the outputs to select them, if you did changes here go back and try cli
 
 At this point we'll make a slight detour into full on audio recording. Getting audio out of MusE has already been covered in the previous chapters so we will concentrate on the additional steps needed to record sound onto an audio track.  
   
-When MusE is first fired up, the output track has already been created (more about this in the chapter about templates), to proceed with audio recording we need to add two additional tracks, a wave track and an input track. When MusE is first started, right click in an empty space on the track view.
+When MusE is first fired up, the output track has already been created (more about this in the [templates](#templates) chapter), to proceed with audio recording we need to add two additional tracks, a wave track and an input track. When MusE is first started, right click in an empty space on the track view.
 
 <div align="CENTER">
 <img src="man/main_window_add_track.png"></img>
@@ -353,6 +353,48 @@ track-pane) are:
 
 Checkout the chapter about shortcuts for more information [here](Useful-keyboard-shortcuts.md).
 
+# Projects
+
+MusE projects consist of one **.med** file and any number of audio files, if recorded audio is used. As was noted in the quick start tutorial it is recommended to check the *Create project subfolder* if your projects will record audio files.
+
+Note that this is for audio files that MusE creates, if you have external audio files that are imported into MusE it does not matter in this respect as MusE will reference the original wave file location. To make your project portable and more easy to backup it is however a good idea to put imported wave files in the project folder too, before importing them.
+
+MusE will create projects under the global project folder, which initially is `$HOME/MusE`. It will be created if it does not exist. So, as an example, if a project named GreatSong is created with the subfolder option checked the path to the **.med** file will be `$HOME/MusE/GreatSong/GreatSong.med`. Furthermore any audio files that MusE creates will be placed in the `$HOME/MusE/GreatSong` folder.
+
+The Global project folder can be changed from within the **New project** dialog.
+
+## Templates
+
+After you have begun to have a deeper understanding on how you prefer to work with MusE you may find that there are certain configuration parameters that always want to have. For instance, always create Input tracks for all your physical inputs on your sound card, or maybe create some instances of your favourite soft synths that you always use a bunch of. This can be achieved in MusE by creating templates.
+
+## Startup templates
+
+Infact MusE always uses templates. By default when MusE is started a template called **default.med** is loaded, this template contains only an **Output track** which should be connected to the sound card, if a sound card exists.
+
+In the **Settings->Global Settings** dialog under the **Application** tab the startup template can be changed to any template that exists on your system. 
+
+### Creating templates
+
+To create a template for a specific use-case, simply configure the things that you want to have pre-setup in your projects as you usually would when making a song, but before you start actually creating music select **File->Save As Template** and give the template a descriptive file name and save it in the selected folder. 
+
+<div align="CENTER">
+
+![](man/template_superrock.png)
+
+</div>
+
+*Note: It is not against the rules to actually add music to a template, by all means do if you have a specific use-case, but for most people it probably does not belong there*
+
+### Use templates
+
+The **File->New from Template...** will show a list of available templates. By default the dialog will show templates from the **Global** view, which are some templates bundled with MusE as examples. Clicking on the **User** button will display the template that was just created.
+
+<div align="CENTER">
+
+![](man/template_load.png)
+
+</div>
+
 # Editing in MusE
 
 ## Midi editor
@@ -400,6 +442,7 @@ Also you may sometimes want to remove controllers, in that case check out the ch
 ### Pianoroll editing
 
 In the pianoroll there are a number of tools on the toolbar for manipulating notes in the pianoroll. They are also listed in the right click menu on the canvas:
+
 <div align="CENTER">
 
 ![](man/pianoroll_right_click_menu.png)
@@ -427,8 +470,15 @@ The drum editor in MusE follows the matrix editor design which is very common in
 # Mastertrack editor(s)
 
 
-# Panic, Local Off, Reset Instrument, and Init Instrument
+# The Panic Toolbar
 
+<div align="CENTER">
+
+![](man/panic_toolbar.png)
+
+</div>
+
+Due to the way MIDI works there is sometimes a need to reinitialize the state of MIDI devices, this functionality is collected on this toolbar.
 
 ## The Panic button
 In rare cases some midi notes may be stuck on, and you just want them to shut up immediately.
@@ -436,8 +486,6 @@ In rare cases some midi notes may be stuck on, and you just want them to shut up
 The 'panic' button sends the midi controller 'all sounds off' and 'reset all controls' mode commands (controllers 0x78 and 0x79) to all channels on all MusE midi ports.
 
 The panic button is found in the Arranger and Midi Editor toolbars, and several other window toolbars.
-
-These days MusE has three extra buttons under the Panic button. Here is what they do:
 
 ## The Local Off button
 The local off sends the midi controller 'local off' mode command (controller 0x7a) to all channels on all MusE midi ports.
@@ -448,7 +496,7 @@ The 'reset instrument' button sends note-offs to all channels on all MusE midi p
 ## The Init Instrument button
 The 'init instrument' button re-sends initialization messages (typically mode sysex messages) as defined by the instrument (see the Edit Instrument dialog).
 
-This is usually done automatically but can be turned off in Settings, hence the manual button here.
+This is usually done automatically on project load but can be turned off in Settings, hence the manual button here.
 
 # Tracks and parts
 
@@ -763,9 +811,17 @@ Solo chains are accessed via routing menus. (See [solo chain routes](#soloing-ch
 
 # Scripts
 
+MusE has a script interface for creating or manipulating midi through external programs.
+
 MIDI scripts operate on midi and drum tracks, and are found in the
 **Scripts** menu (or **Plugins** in MusE < 4.0). In the Arranger this is a submenu
 of the **Functions** menu (or **Midi** menu in MusE < 4.0).
+
+It is mostly useful for making the same change on a lot of places at once. 
+As an example there is a script that processes all selected notes and makes them the same length. There are a number of bundeled scripts but more can be added by the user when a need arises.
+
+To make a script, read through the [documentation](https://github.com/muse-sequencer/muse/blob/master/src/share/scripts/README.txt), also available in the source distribution.
+
 
 # Plugins
 
@@ -800,39 +856,22 @@ Learn more about this in
 
 ### Audio plugin Graphical User Interfaces (GUIs)
 
-Once a plugin is added, you need a way to manipulate its controls, which
-affect its behaviour and operate on the sound.
-
-MusE can show a generic GUI which contains all of the plugin's controls
-arranged in a rather plain generic fashion.
-
-Some plugins may also have a native GUI which usually looks better (it was
-specifically designed for the plugin).
-
-Both GUI types are opened from the effects rack right-click popup menu.
+Once a plugin is added, you need a way to manipulate its controls, which affect its behaviour and operate on the sound. MusE can show a generic GUI which contains all of the plugin's controls arranged in a rather plain generic fashion. Many plugins do however have a native GUI which usually looks better (it was specifically designed for the plugin). Both GUI types are opened from the effects rack right-click popup menu.
 
 # Automation
 
-Automation is the ability to record (or construct) and playback exact
-sequences of control movements.
+Automation is the ability to record (or construct) and playback exact sequences of control movements.
 
-MIDI and audio automation are each currently uniquely different, but
-share some similarities.
+MusE can automate both MIDI and audio but they are handled somewhat differently although they share a number of similarities.
 
 ## Audio automation
 
-Almost all graphical audio controls in MusE can be automated.
-
-This includes an audio track's volume and pan, and the controls of any
-plugins in the effects rack, and if the track is a synthesizer track,
-all of the synth's controls.
+Almost all graphical audio controls in MusE can be automated. This includes an audio track's volume and pan, and the controls of any plugins in the effects rack, and if the track is a synthesizer track, all of the synth's controls.
 
 Each control has a manual adjustment value. This value is shown when
 there is no automation data at all, or automation has been disabled.
 
-For plugin and synth controls, it is usually more desirable to
-manipulate automation with the generic plugin GUIs, because MusE has
-full control over their behaviour. (See [plugin GUIs](#the-audio-effects-rack)).
+For plugin and synth controls, it is usually more desirable to manipulate automation with the generic plugin GUIs, because MusE has full control over their behaviour. (See [plugin GUIs](#the-audio-effects-rack)).
 
 There are a few ways to enter audio automation data:
 
@@ -846,7 +885,7 @@ There are a few ways to enter audio automation data:
   - By drawing the data on the audio track's automation graphs. (See
     [track automation](#tracks)).
 
-#### Audio automation modes
+### Audio automation modes
 
 Each audio track strip has an automation mode button at the bottom.
 There are four automation modes:
@@ -914,59 +953,35 @@ the green dot indicates there is some data.
 ## MIDI ports
 
 MIDI ports provide an abstraction layer for your MIDI hardware and
-synthesizers (which can be both software and hardware synthesizers), and
-other MIDI applications. Ports are numbered. In order to produce sound,
-each MIDI track is assigned to exactly one MIDI port, to which the MIDI
-events are then sent.
+synthesizers (which can be both software and hardware synthesizers), and other MIDI applications. Ports are numbered. In order to produce sound, each MIDI track is assigned to exactly one MIDI port, to which the MIDI events are then sent.
 
-The advantage of this abstraction layer is that if your system changes,
-for example you change MIDI hardware, then you need only modify the
-ports instead of all the tracks using those ports. This is similar to
-the audio input and output track abstraction to the outside world.
+The advantage of this abstraction layer is that if your system changes, for example you change MIDI hardware, then you need only modify the ports instead of all the tracks using those ports. This is similar to the audio input and output track abstraction to the outside world. 
 
+## MIDI port configuration
 
-#### MIDI port configuration
+In the midi/softsynth configuration dialog, you must map the port numbers to the actual devices (by selecting ALSA or jack midi ports, or synth plugins).
 
-In the midi/softsynth configuration dialog, you must map the port numbers
-to the actual devices (by selecting ALSA or jack midi ports, or synth
-plugins).
-
-Try the context menu of the "Port" column of some MIDI track to see and change
-the settings per track. If you use a
-soft synth, right-clicking the Track type column of the synth or any midi track
+Try the context menu of the "Port" column of some MIDI track to see and change the settings per track. If you use a soft synth, right-clicking the Track type column of the synth or any midi track
 using the synth lets you launch the synth's GUI (generic and/or native if available).
 
 <div align="CENTER">
 <img src="man/midi_config_window.png"></img></p>
 </div>
 
-#### Columns in the MIDI configuration ports list:
+### Columns in the MIDI configuration ports list:
 
   - **GUI:**  
-    For synthesizer devices, indicates if a gui is available and if it
-    is showing. Click to show or hide.
+    For synthesizer devices, indicates if a gui is available and if it is showing. Click to show or hide.
   - **I:**  
-    If present, the port can accept MIDI input. Click to enable or
-    disable it.
+    If present, the port can accept MIDI input. Click to enable or disable it.
   - **O:**  
-    If present, the port can send MIDI output. Click to enable or
-    disable it.
+    If present, the port can send MIDI output. Click to enable or disable it.
   - **Instrument:**  
-    Selects the instrument to be used when MIDI is played through the
-    port.
+    Selects the instrument to be used when MIDI is played through the port.
   - **Device name:**  
-    Selects or creates a MIDI device assigned to the port. These can be
-    Jack MIDI devices or ALSA MIDI devices (if ALSA is enabled), or soft
-    synthesizers. Jack MIDI devices are created by selecting Create Jack
-    Device from the Device name drop-down menu. Jack MIDI devices can be
-    renamed as you wish by clicking the device name. Soft synthesizers
-    are created by clicking in the soft synthesizer list and then Add
-    Instance. Or you can simply create a new synthesizer track from the
-    arranger track list, or even the mixer menus.
+    Selects or creates a MIDI device assigned to the port. These can be Jack MIDI devices or ALSA MIDI devices (if ALSA is enabled), or soft synthesizers. Jack MIDI devices are created by selecting Create Jack Device from the Device name drop-down menu. Jack MIDI devices can be renamed as you wish by clicking the device name. Soft synthesizers are created by clicking in the soft synthesizer list and then Add Instance. Or you can simply create a new synthesizer track from the arranger track list, or even the mixer menus.
   - **In and Out routes:**  
-    These are for Jack MIDI devices, they are the routes to and from
-    available Jack MIDI ports. Jack may provide different alias names
-    for these ports, you can select which alias is shown.
+    These are for Jack MIDI devices, they are the routes to and from available Jack MIDI ports. Jack may provide different alias names for these ports, you can select which alias is shown.
   - **Default in channels:**  
     Auto-connect these port channels to new midi or drum tracks.
   - **Default out channel:**  
@@ -974,26 +989,16 @@ using the synth lets you launch the synth's GUI (generic and/or native if availa
   - **State:**  
     Indicates the state of the port including any errors opening it.
 
-## Global settings
+## Audio settings
 
-### Audio settings
-
-#### Minimum control period
+### Minimum control period
 
 Plugins can usually process an arbitrarily small (or large) amount of
 samples. If some plugin control value changes continuously, to provide
 ideal listening experience, MusE would need to call the plugin 44100
-times a second, asking for one single value at a time. With the minimum
-control period setting, the user can force MusE to ask the plugin for at
-least N values. Setting this value to 64 would in this situation make
-MusE call the plugin 689 = 44100/64 times a second, asking for 64 values
-at a time. While doing this will reduce accuracy of control changes, it
-may also reduce CPU usage, because calling the plugin more often,
-requesting smaller chunks, is more expensive than calling it seldomly,
-requesting larger chunks.
-
-##### Recommendation
+times a second, asking for one single value at a time. With the minimum control period setting, the user can force MusE to ask the plugin for at least N values. Setting this value to 64 would in this situation make MusE call the plugin 689 = 44100/64 times a second, asking for 64 values at a time. While doing this will reduce accuracy of control changes, it may also reduce CPU usage, because calling the plugin more often, requesting smaller chunks, is more expensive than calling it seldomly, requesting larger chunks.
 
 If you have no performance problems, or if you want to do the final
-downmix of your project, set this to a low value. If you're experiencing
-performance problems, increasing this value might help.
+downmix of your project, setting this to a low value ensures fine grained parameter changes which could mean improved sound quality. 
+
+And conversely, if you're experiencing performance problems, increasing this value might help.
