@@ -302,16 +302,7 @@ different editors, their purpose and what functions they support.
 
 Above is the main window of MusE, the Arranger, this is what greets you
 when launching MusE. The Arranger consists of two main parts, the
-Track-pane and the Arranger canvas. The Track-pane lists all currently
-visible tracks and the Arranger canvas contains all Parts of the
-composition. The screenshot above shows an empty project. Below is MusE
-with a song in progress, turns out it wasn't a very good song, but for
-our purposes it is fine. In the below screenshot there are a lot of
-tracks visible in the Track-pane, each have an icon which indicate it's
-type, wave-track, input, output etcetera, more about that later. In the
-Arranger canvas a number of parts are visible, the ones in yellow are in
-this composition wave files, the multicolored line are different Parts
-of a drum track.
+Track-pane and the Arranger canvas. The Track-pane lists all currently visible tracks and the Arranger canvas contains all Parts of the composition. The screenshot above shows an empty project. Below is MusE with a song in progress, turns out it wasn't a very good song, but for our purposes it is fine. In the below screenshot there are a lot of tracks visible in the Track-pane, each have an icon which indicate it's type, wave-track, input, output etcetera, more about that later. In the Arranger canvas a number of parts are visible, the ones in yellow are in this composition wave files, the multicolored line are different Parts of a drum track.
 
 <div align="CENTER">
 <img src="man/main_window_with_arrangement.png"></img>
@@ -320,11 +311,7 @@ of a drum track.
 ## Mixer
 
 Choosing **View > Mixer A** or
-**B** from the menu in the main window will
-bring up the mixer as viewed below. The mixer will open with all options
-enabled, showing channel strips for all tracks in the current setup,
-depending on how far you have gotten this view may become very large, at
-which point it may be a good idea to limit what is viewed in the Mixer.
+**B** from the menu in the main window will bring up the mixer as viewed below. The mixer will open with all options enabled, showing channel strips for all tracks in the current setup, depending on how far you have gotten this view may become very large, at which point it may be a good idea to limit what is viewed in the Mixer.
 From the view menu all the different kinds of tracks can be toggled
 on/off from the mixer. Some may find it a good idea to use the two
 mixers A and B setup with different setup and store this in your song
@@ -439,7 +426,7 @@ If you explicitly do not want to add new events but only change existing events 
 
 Also you may sometimes want to remove controllers, in that case check out the chapter about the [Event editor](#event-editor).
 
-### Pianoroll editing
+### Pianoroll graphical editing
 
 In the pianoroll there are a number of tools on the toolbar for manipulating notes in the pianoroll. They are also listed in the right click menu on the canvas:
 
@@ -463,8 +450,63 @@ In the pianoroll there are a number of tools on the toolbar for manipulating not
 
 Checkout the chapter about shortcuts for more information [here](Useful-keyboard-shortcuts.md).
 
+### Pianoroll toolbar
+
+#### Add controller view button
+
+Adds a controller view as described in the [controller](#controller-view) chapter.
+
+#### Step recording button
+
+Another way to record midi into the pianoroll is with **Step recording**, available on the **Pianoroll tools** toolbar.
+<div align="CENTER">
+<img src="man/pianoroll_step_recording.png"></img>
+</div>
+
+When checked each click on the Piano Roll will produce a recorded note for the key clicked, the length of the note is derived from the Snap value in the Pos/Snap/Solo-tools toolbar.
+
+<div align="CENTER">
+<img src="man/pianoroll_possnapsolotools.png"></img>
+</div>
+
+#### Midi input button
+
+if the **Midi input** button is checked any configured Midi input device will produce the same result as clicking on the Piano Roll.
+
+#### Play events button
+
+If checked it will play the note being clicked with the mouse. If the dropdown is set to **Play Chords** all notes will be played when multiple notes are dragged.
+
 # Drum editor
-The drum editor in MusE follows the matrix editor design which is very common in MIDI editors and as the pianoroll consist of three different parts. Drum list, canvas and
+
+The drum editor in MusE follows the matrix editor design which is very common in MIDI editors and as the pianoroll consist of three different parts. For the drum editor they are: **Drum list**, **Canvas** and **Controller view**.
+
+<div align="CENTER">
+<img src="man/drumeditor_main.png"></img>
+</div>
+
+## Controller view
+
+This one works exactly the same as with the **Piano Roll** so refer to the chapter [here](#Controller-view).
+
+## Drum Canvas
+
+The **Drum Canvas** works in a similar way as the **Piano Roll Canvas** but not completely. For starters, all notes in the **Drum Canvas** look like tiny (usually blue) diamonds and they are nearly always placed exactly on the vertical lines. As in the **Piano Roll** they are placed on the horizontal lines, but the horizontal lines do not represent piano keys but instead a unique drum sound as defined in the Drum list.
+
+## Drum List
+
+## Cursor Mode
+
+## Pianoroll toolbar
+
+Works the same as in the Piano Roll, see this [chapter](#Pianoroll-toolbar).
+
+## Snap
+
+## Quantization
+
+## Drum map
+
 # Event editor
 
 # Mastertrack editor(s)
