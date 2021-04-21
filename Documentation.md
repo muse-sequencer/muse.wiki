@@ -288,6 +288,21 @@ If you want to use some other synth from the Soft synth list, or for that matter
 
 ### Connect external MIDI device
 
+Nowadays most external MIDI devices have a USB connector, connecting this to your computer should yield a USB-MIDI device.
+If your device is more old-style (some would say better) it has a traditional MIDI connector, to connect this to your computer you need to have a MIDI port on your computer. Many more advanced soundcards have MIDI connectors builtin but there are also stand alone USB-MIDI converters for this purpose.
+
+For the purpose of this guide, let's assume you have a means to connect your external MIDI keyboard to your computer. 
+
+Here is an example configuration:
+<div align="CENTER">
+<img src="man/midi_config_window_closed_device.png"></img>
+</div>
+
+The **XP MIDI mate MIDI 1** listed in the **Useable devices** is a USB-MIDI converter through which I have my external MIDI keyboard connected.
+
+Note that the device **State** says Closed. This signals that this MIDI device has not been assigned to a Port. This can quickly be remedied by clicking on the first non configured **Device Name** in the **Device port assignments** dialog and select the **XP MIDI mate MIDI 1** device. More about this in the [midi ports](#midi-ports) chapter.
+
+After doing this the State of the device will change to **OK**. Also note the green diamonds in the **I** and **O** columns, this signifies that the device is capable of both receiving and sending MIDI information. These should already be set to the right state but if they for some reason do not, enable them and click **Apply**
 
 # Basic overview of MusE
 
