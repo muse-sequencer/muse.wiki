@@ -197,18 +197,15 @@ Function by function chapters for more information on these windows).
 When pressing one of the keys on virtual Keyboard the Meter on the Mixer Strip should light up in green to visualize that the Synth is making sound, if it is not, try to back trace your steps and see if you did anything differently than described. Now, if the Meter lights up but there is still no sound we need to check the routing between the tracks. 
 
 To check the output routing, click on the Arranger window again and select the Out 1 track, this is the predefined output which MusE by default loads at startup. At the top of Mixer Strip there are two buttons looking like arrows, these bring up the inputs and outputs of the track.
+
 <div align="CENTER">
-
-![output_routing](man/mixer_out_arrows.png)
-
+<img src="man/mixer_out_arrows.png"></img>
 </div>
 
 Click on the right one, the *output arrow*, and make sure that it is connected to some valid outputs on your system.
 
 <div align="CENTER">
-
-![](man/output_routing.png)
-
+<img src="man/output_routing.png"></img>
 </div>
 
 Click on the outputs to select them, if you did changes here go back and try clicking on the Piano Roll keyboard again, hopefully it helped. If there still are problems make sure your system actually can make sound through Jack, this is however getting outside the scope of this manual. On tip however is to try the jack_simple_client application which is usually bundled with jack. This is a command line tool that when executed should output a tone on jacks output device.
@@ -278,7 +275,7 @@ Arranger. After rewinding the Play position and pressing
 
 *A quick note about rewinding: This may not be necessary as there is a setting for doing automatic **Rewind on Stop** on the **Settings** menu, if this was checked it will already have returned to the starting point upon pressing stop!*
 
-## Recording MIDI with external device
+## Recording MIDI with external Keyboard
 
 Let us briefly complete this beginners tutorial by going over how to record MIDI into MusE from an external keyboard.
 
@@ -294,16 +291,32 @@ If your device is more old-style (some would say better) it has a traditional MI
 For the purpose of this guide, let's assume you have a means to connect your external MIDI keyboard to your computer. 
 
 Here is an example configuration:
+
 <div align="CENTER">
 <img src="man/midi_config_window_closed_device.png"></img>
 </div>
 
-The **XP MIDI mate MIDI 1** listed in the **Useable devices** is a USB-MIDI converter through which I have my external MIDI keyboard connected.
+The **XP MIDI mate MIDI 1** listed in the **Useable devices** is a USB-MIDI adapter through which I have my external MIDI keyboard connected.
 
-Note that the device **State** says Closed. This signals that this MIDI device has not been assigned to a Port. This can quickly be remedied by clicking on the first non configured **Device Name** in the **Device port assignments** dialog and select the **XP MIDI mate MIDI 1** device. More about this in the [midi ports](#midi-ports) chapter.
+Note that the device **State** says Closed. This signals that this device has not been assigned to a Port. It can quickly be remedied by clicking on the first non configured **Device Name** in the **Device port assignments** dialog and select the **XP MIDI mate MIDI 1** device. More about this in the [midi ports](#midi-ports) chapter.
 
-After doing this the State of the device will change to **OK**. Also note the green diamonds in the **I** and **O** columns, this signifies that the device is capable of both receiving and sending MIDI information. These should already be set to the right state but if they for some reason do not, enable them and click **Apply**
+After doing this, the State of the device will change to OK. Also note the green diamonds in the **I** and **O** columns, which signifies that the device is capable of both receiving and sending MIDI information. These should already be set to the right state but if they for some reason do not, enable them and click Apply and/or OK.
 
+### Checking connectivity
+
+With the external MIDI device configured in MusE go back to the arranger. Set up a software synth as in chapter [Soft Synth Test](#Soft-synth-test) and add a MIDI track connected to this track.
+
+Now click on the **input monitor** button, green circle, for the midi track in the track list.
+If everything was configured OK you should now be able to play on the keyboard and hear the sound from the software synth!
+
+### Enable Metronome
+
+Now let us quickly enable the metronome so we have a beat to play to. Among the toolbars there are two toolbars, **Metronome** and **Tempo**. Make sure the Metronome button is checked, more reading about the metronome [here](#metronome-configuration) The tempo is not necessary to change for this test but for future reference this is where the tempo is changed. 
+By default the tempo-map is enabled which can complicate things but more on that later on.
+
+### Make a quick recording
+
+With that all the configuration should be
 # Basic overview of MusE
 
 In this section we will make a step by step walk-through of all the
@@ -335,9 +348,7 @@ argued that everything in MusE is a track analogous to the Unix idiom
 that everything is a file. 
 
 <div align="CENTER">
-
-![](man/mixer.png)
-
+<img src="man/mixer.png"></img>
 </div>
 
 The types of tracks visible in the mixer (and
@@ -380,9 +391,7 @@ In the **Settings->Global Settings** dialog under the **Application** tab the st
 To create a template for a specific use-case, simply configure the things that you want to have pre-setup in your projects as you usually would when making a song, but before you start actually creating music select **File->Save As Template** and give the template a descriptive file name and save it in the selected folder. 
 
 <div align="CENTER">
-
-![](man/template_superrock.png)
-
+<img src="man/template_superrock.png"></img>
 </div>
 
 *Note: It is not against the rules to actually add music to a template, by all means do if you have a specific use-case, but for most people it probably does not belong there*
@@ -392,9 +401,7 @@ To create a template for a specific use-case, simply configure the things that y
 The **File->New from Template...** will show a list of available templates. By default the dialog will show templates from the **Global** view, which are some templates bundled with MusE as examples. Clicking on the **User** button will display the template that was just created.
 
 <div align="CENTER">
-
-![](man/template_load.png)
-
+<img src="man/template_load.png"></img>
 </div>
 
 # Editing in MusE
@@ -407,9 +414,7 @@ Basically the editing start with having a midi track and either recording midi u
 When a midi part exists in the arranger you can simply double click on it OR select it and press **Ctrl+E** to open the pianoroll.
 
 <div align="CENTER">
-
-![](man/pianoroll_with_notes.png)
-
+<img src="man/pianoroll_with_notes.png"></img>
 </div>
 
 Omitting the channel strip on the far left, the pianoroll consists of three parts, **piano keys**, **canvas** and the **controller view**. 
@@ -420,10 +425,10 @@ To the left are the piano keys, a representation of a piano. Clicking on the pia
 ### Canvas
 Next is the canvas which extends lanes from each piano key over the canvas where notes can be placed and edited over the duration of the part.
 
-*Actually notes can be placed after the part too and the part will be automatically extended, they can however not be placed before the part start, in that case the part must be resized in the arranger prior to editing.*
+*Actually notes can be placed after the part too and the part will be automatically extended. Events can however not be placed before the part start, in that case the part must be resized in the arranger prior to editing.*
 
 ### Controller view
-Finally, at the bottom is the default controller view, which shows **Velocity**. The controller view can be changed to show any other available controller by clicking on the Select controller button to the left of the view. 
+Finally, at the bottom is the default controller view, which shows **Velocity**. The controller view can be changed to show any other available controller by clicking on the **Select controller** button to the left of the view. 
 
 If there is space for it, additional controller views can be added from the **Display->Add controller view** menu alternative.
 
@@ -432,9 +437,7 @@ As in the screenshot above the controller view will show a representation of the
 In the case of **Velocity** only the available events can be manipulated, but for most other controllers, for instance **Pan**, new events can be added with the same procedure.
 
 <div align="CENTER">
-
-![](man/pianoroll_controller_view_pan.png)
-
+<img src="man/pianoroll_controller_view_pan.png"></img>
 </div>
 
 If you explicitly do not want to add new events but only change existing events while editing, hold down the **CTRL** key while drawing.
@@ -446,9 +449,7 @@ Also you may sometimes want to remove controllers, in that case check out the ch
 In the pianoroll there are a number of tools on the toolbar for manipulating notes in the pianoroll. They are also listed in the right click menu on the canvas:
 
 <div align="CENTER">
-
-![](man/pianoroll_right_click_menu.png)
-
+<img src="man/pianoroll_right_click_menu.png"></img>
 </div>
 
 - **Pointer** this is the default tool where clicking on parts selects them and clicking and dragging moves parts. 
@@ -502,7 +503,7 @@ The drum editor in MusE follows the matrix editor design which is very common in
 
 ## Controller view
 
-This one works exactly the same as with the **Piano Roll** so refer to the chapter [here](#Controller-view).
+This one works exactly the same as with the **Piano Roll** so refer to that [chapter](#Controller-view).
 
 ## Drum Canvas
 
@@ -525,14 +526,28 @@ Works the same as in the Piano Roll, see this [chapter](#Pianoroll-toolbar).
 # Event editor
 
 # Mastertrack editor(s)
+The mastertrack contains tempo, time signature and key of your song. All of these can be changed to your liking at any point during the song. There are two mastertrack editors, the **List editor** and the **Graphical editor**.
 
+<div align="CENTER">
+<img src="man/mastertrack_list_editor.png"></img>
+</div>
+
+This example shows the **Mastertrack list editor** with all parameters initially set at the beginning of the song but also a number of tempo changes later on.
+
+The buttons at the top of the dialog can be used to modify the entries. Double clicking can also be used to achieve the same thing.
+
+<div align="CENTER">
+<img src="man/mastertrack_graphical_editor.png"></img>
+</div>
+
+Here is the same example but the **Mastertrack graphical editor** is also shown. A tempo ramp where the song slows down, has been made with the drawing tool.
+
+*A common beginners mistake is that tempo changes have been added to the mastertrack by mistake. This can be remedied by selecting the offending line in the Mastertrack list editor and clicking the **Delete** button.*
 
 # The Panic Toolbar
 
 <div align="CENTER">
-
-![](man/panic_toolbar.png)
-
+<img src="man/panic_toolbar.png"></img>
 </div>
 
 Due to the way MIDI works there is sometimes a need to reinitialize the state of MIDI devices, this functionality is collected on this toolbar.
@@ -803,18 +818,14 @@ output track output routing menus list available Jack audio output
 ports.
 
 <div align="CENTER">
-
-![output_routing](man/output_routing.png)
-
+<img src="man/output_routing.png"></img>
 </div>
 
 Meanwhile MIDI and drum tracks allow you to route available MIDI ports
 and channels to the track using a handy popup matrix.
 
 <div align="CENTER">
-
-![midi_routing_matrix](man/midi_routing_matrix.png)
-
+<img src="man/midi_routing_matrix.png"></img>
 </div>
 
 ## Anti circular routing
@@ -847,9 +858,7 @@ employs 'phantom' soloing: When a track is soloed, MusE automatically
 solos all tracks routed to and from this track. (See [routes](#routes)). A phantom soloed track is indicated in the track pane solo column. (See [track attributes](#tracks)).
 
 <div align="CENTER">
-
 <img src="man/phantom_soloing.png"></img>
-
 </div>
 
 ## Soloing chains
@@ -914,6 +923,30 @@ Learn more about this in
 ### Audio plugin Graphical User Interfaces (GUIs)
 
 Once a plugin is added, you need a way to manipulate its controls, which affect its behaviour and operate on the sound. MusE can show a generic GUI which contains all of the plugin's controls arranged in a rather plain generic fashion. Many plugins do however have a native GUI which usually looks better (it was specifically designed for the plugin). Both GUI types are opened from the effects rack right-click popup menu.
+
+# Metronome Configuration
+
+The Metronome in MusE is enabled either with the Metronome toolbar toolbutton or the keyboard shortcut **C** 
+
+Configuration of the Metronome can be done with the **Settings->Metronome** dialog.
+
+<div align="CENTER">
+<img src="man/settings_metronome.png"></img>
+</div>
+
+It can be configured to output clicks on the audio output and/or emit MIDI to be played back by an external MIDI device. By default audio output is enabled but not MIDI. 
+
+A few sound samples are bundled with MusE to be used as metronome sound. If you have a favourite metronome sound it is also possible to copy this file as a .WAV to the metronome folder under `share/muse-4.0/metronome in the installation.`
+
+## Tempo and Tempo-map
+The default setting for the metronome is 120 bpm, but it would be a bit sad if this was not configurable. This can be changed on the Tempo toolbar or the Transport panel **View->Transport Panel** or keyboard shortcut **F11**.
+
+Forthermore, by default the **mastertrack-tempo** is enabled (the green button on the Tempo toolbar or the Transport panel). This can be a bit confusing for the beginner but for making music with tempo changes this is a necessity.
+
+What it means in practice is that changing the tempo will be added as a tempo change where the play position is currently at. 
+So if you are not making music with tempo changes, make sure to either uncheck the **mastertrack-tempo** button or always make the change after having rewinded the song to the beginning.
+
+*If you happen to have done a tempo change unintentionally and it is a little late to undo the **Master track list** editor is your friend. More about this [here](#mastertrack-editor(s)) 
 
 # Automation
 
