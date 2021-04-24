@@ -1,3 +1,29 @@
+== MusE 4.0 April 24, 2021 ==
+
+It is with great joy we present to you the final release of MusE 4.0. A great many things have been added and improved since the last stable release, nine months ago. To give a rather useless metric about the amount of work that has gone into MusE, our code repository has had more than 700 committs since the release of MusE 3.1.1!
+
+Here is an extremely condensed list of the most important changes since 3.1.1:
+* The core feature of 4.0 is the redesigned user interface with a huge amount of quality of life improvements.
+* Tabbed UI with Docks for common utility editors like Marker List, Mastertrack List and Event List.
+* All new dark theme with a lot of graphical improvements including lots of icons reworked in vector format.
+* Many new toolbars for quick access to common operations.
+* A lot of menu operations now list their related keyboard shortcut.
+* Many new keyboard shortcuts.
+* We now have an AppImage for easy installation on all distributions both for releases and the bleeding edge development version.
+* Many many other fixes and improvements.
+
+For the complete list of changes see:<br>
+https://github.com/muse-sequencer/muse/blob/4.0.0/src/ChangeLog
+
+The homepage:<br>
+https://muse-sequencer.github.io/<br>
+Download:<br>
+https://github.com/muse-sequencer/muse/releases/download/4.0.0/muse-4.0.tar.gz<br>
+Demos page:<br> 
+https://github.com/muse-sequencer/muse/wiki/Demos<br>
+Forum:<br>
+https://linuxmusicians.com/viewforum.php?f=61
+
 == MusE 4.0pre1 release November 15, 2020 ==
 
 2020 is drawing to a close, the world is upside down, it is high time for a new MusE release to at least do our part in brightening the day. Apart from the usual bunch of bug fixes and improvements the most prominent new feature is the new tabbed UI with docks! By default now with a dark theme. Looks cool and works great! Do try it out and let us know what you think.<br>
