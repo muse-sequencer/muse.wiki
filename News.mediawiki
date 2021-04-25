@@ -19,6 +19,7 @@ The homepage:<br>
 https://muse-sequencer.github.io/<br>
 Download:<br>
 https://github.com/muse-sequencer/muse/releases/download/4.0.0/muse-4.0.tar.gz<br>
+https://github.com/muse-sequencer/muse/releases/download/4.0.0/MusE-4.0.0-x86_64.AppImage<br>
 Demos page:<br> 
 https://github.com/muse-sequencer/muse/wiki/Demos<br>
 Forum:<br>
