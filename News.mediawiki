@@ -1,6 +1,6 @@
 == MusE 4.0 April 24, 2021 ==
 
-It is with great joy we present to you the final release of MusE 4.0. A great many things have been added and improved since the last stable release, nine months ago. To give a rather useless metric about the amount of work that has gone into MusE, our code repository has had more than 700 commits since the release of MusE 3.1.1!
+It is with great joy we present to you the final release of MusE 4.0. A great many things have been added and improved since the last stable release, nine months ago. To give a rather useless metric about the amount of work that has gone into MusE 4.0, our code repository has had more than 700 commits since the release of MusE 3.1.1!
 
 Here is an extremely condensed list of the most important changes since 3.1.1:
 * The core feature of 4.0 is the redesigned user interface with a huge amount of quality of life improvements.
