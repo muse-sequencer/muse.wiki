@@ -21,17 +21,25 @@
 
 <!-- **Documentation** -->
 * [Introduction](Documentation#introduction)
-* [Basic overview](Documentation#basic-overview)
+* [Getting up and running](Documentation#getting-up-and-running)
+* [Beginners tutorial](Documentation#beginners-tutorial)
+* [Basic overview of MusE](Documentation#basic-overview-of-muse)
+* [Projects](Documentation#projects)
+* [Editing in MusE](Documentation#editing-in-muse)
+* [Drum editor](Documentation#drum-editor)
+* [Event editor](Documentation#event-editor)
+* [Mastertrack editor(s)](Documentation#mastertrack-editor(s))
+* [The Panic Toolbar](Documentation#the-panic-toolbar)
 * [Tracks and parts](Documentation#tracks-and-parts)
-* [Panic button](Documentation#panic-local-off-reset-instrument-and-init-instrument)
 * [Routes](Documentation#routes)
 * [Track soloing](Documentation#track-soloing)
 * [Scripts](Documentation#scripts)
 * [Plugins](Documentation#plugins)
+* [Metronome Configuration](Documentation#metronome-configuration)
 * [Automation](Documentation#automation)
 * [Configuration](Documentation#configuration)
 * [Usage of the editors](usage-of-the-editors)
-* [MIDI editor shortcuts](midi-editor-shortcuts)
+* [Useful keyboard shortcuts](useful-keyboard-shortcuts)
 </details>
 
 <details>

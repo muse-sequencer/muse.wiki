@@ -316,7 +316,6 @@ By default the tempo-map is enabled which can complicate things but more on that
 
 ### Make a quick recording
 
-With that all the configuration should be
 # Basic overview of MusE
 
 In this section we will make a step by step walk-through of all the
