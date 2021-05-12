@@ -28,14 +28,14 @@ and work on the copy.
       
 ### Step 3:
 
-Edit "muse_fr.ts" manually or use the Qt "linguist" tool:
+Edit "muse_fr.ts" manually or use the QtLinguist tool:
 
     linguist muse_fr.ts
 
 ### Step 4:
 
 Save the edited file "muse_fr.ts" from linguist and start File->Release. This generates the file "muse_fr.qm".
-Copy this file into your muse installation folder, <prefix>/share/muse-3.1/locale/
+Copy this file into your muse installation folder, <prefix>/share/muse-4.0/locale/
 
 or
 
@@ -51,9 +51,9 @@ Copy your edited "muse_fr.ts" into share/locale in the source tree and rebuild/i
 Test:
 If your system locale is set to the same language as your translation, simply start MusE:
 
-    muse3
+    muse4
 
 Otherwise, start MusE with the desired locale using the -l flag
 
-    muse3 -l fr
+    muse4 -l fr
 
