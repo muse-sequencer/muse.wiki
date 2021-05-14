@@ -10,9 +10,6 @@ If you want to do a new translation, start with creating an empty translation fi
 
 ### Step 2:
 
-If you want to update an existing translation and you downloaded
-a stable release (not a snapshot) of MusE, skip to step 3.
-
 Populate your .ts file with the newest strings
 
             mkdir build
