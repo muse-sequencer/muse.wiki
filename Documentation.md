@@ -478,7 +478,7 @@ Another way to record midi into the pianoroll is with **Step recording**, availa
 <img src="man/pianoroll_step_recording.png"></img>
 </div>
 
-When checked each click on the Piano Roll will produce a recorded note for the key clicked, the length of the note is derived from the Snap value in the Pos/Snap/Solo-tools toolbar.
+When checked each click on the Piano will produce a recorded note for the key clicked, the length of the note is derived from the Snap value in the Pos/Snap/Solo-tools toolbar.
 
 <div align="CENTER">
 <img src="man/pianoroll_possnapsolotools.png"></img>
@@ -486,7 +486,7 @@ When checked each click on the Piano Roll will produce a recorded note for the k
 
 #### Midi input button
 
-if the **Midi input** button is checked any configured Midi input device will produce the same result as clicking on the Piano Roll.
+if the **Midi input** button is checked any configured Midi input device will produce the same result as clicking on the Piano.
 
 #### Play events button
 
