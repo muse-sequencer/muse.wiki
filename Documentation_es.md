@@ -1,5 +1,3 @@
-[TOCM]
-
 # Introducción
 
 ## Una breve historia del audio por computadora y MusE
