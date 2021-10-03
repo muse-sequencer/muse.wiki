@@ -1,3 +1,4 @@
+[TOCM]
 
 # Introducción
 
@@ -134,15 +135,15 @@ Para obtener una idea rápida de lo que puede lograr MusE, siga este tutorial pa
 
 Inicie MusE como se describió en el capítulo anterior e intente asegurarse de que el servidor de audio Jack se inicie con la configuración suficiente para permitir la salida de audio sin microcortes.
 
-Como alternativa, puede optar por iniciar MusE con el entorno Pulse Audio (vea [Ejecutando MusE con el entorno PulseAudio](#running-with-pulseaudio-backend)).
+Como alternativa, puede optar por iniciar MusE con el entorno Pulse Audio (vea Ejecutando MusE con el entorno PulseAudio [Ejecutando MusE con el entorno PulseAudio](#ejecutando-muse-con-el-entorno-pulseaudio)).
 
 Además, asegúrese de que su sistema realmente pueda emitir sonido chequeando, por ejemplo, que no haya dejado el volumen a cero. No es que eso no le haya pasado a nadie :)
 
-Con MusE en funcionamiento, haga clic con el botón derecho en el panel pistas (track panel) (vea [Arreglador](#basic-overview)) y seleccione **Synth > MESS > vam soft synth**. Debería aparecer una pista de Soft Synth llamada vam-0.
+Con MusE en funcionamiento, haga clic con el botón derecho en el panel pistas (track panel) (vea [Arreglador](#descripción-básica-de-muse)) y seleccione **Synth > MESS > vam soft synth**. Debería aparecer una pista de Soft Synth llamada vam-0.
 
 Ahora haga clic derecho una vez más en el panel de pistas y seleccione **Pista Midi** (**Midi Track**). Aparece otra pista llamada Track 1, y su columna **Port** en la lista de pistas debería mostrar que está vinculada al sintetizador que se acaba de crear vam-0. Si por alguna razón esto no es así, haga clic con el botón derecho en la columna Port para abrir una lista desplegable de dispositivos disponibles y elija vam-0.
 
-Ahora seleccione el icono del Lápiz de la barra de herramientas, o presione la tecla de método abreviado **D**. Mueva el mouse sobre la ventana del Arreglador (arranger canvas) como se hace referencia en el Arreglador [Arranger](#basic-overview) y apunte a la pista midi. El cursor del ratón debería haber cambiado a un lápiz pequeño. Dibuje una parte a lo largo de la pista midi con el ratón. Para este ejercicio, no importa dónde o qué tan grande sea la parte dibujada. Cuando haya terminado, haga doble clic en la parte dibujada. Esto abrirá el editor de teclado (pianoroll editor). A la izquierda del Piano Roll hay teclas de piano en una línea vertical; intente hacer clic en las teclas de este teclado virtual; cada clic debe producir un sonido en el sintetizador (tal vez de calidad cuestionable, pero un sonido de todos modos).
+Ahora seleccione el icono del Lápiz de la barra de herramientas, o presione la tecla de método abreviado **D**. Mueva el mouse sobre la ventana del Arreglador (arranger canvas) como se hace referencia en el Arreglador [Arranger](#descripción-básica-de-muse) y apunte a la pista midi. El cursor del ratón debería haber cambiado a un lápiz pequeño. Dibuje una parte a lo largo de la pista midi con el ratón. Para este ejercicio, no importa dónde o qué tan grande sea la parte dibujada. Cuando haya terminado, haga doble clic en la parte dibujada. Esto abrirá el editor de teclado (pianoroll editor). A la izquierda del Piano Roll hay teclas de piano en una línea vertical; intente hacer clic en las teclas de este teclado virtual; cada clic debe producir un sonido en el sintetizador (tal vez de calidad cuestionable, pero un sonido de todos modos).
 
 Si esto produce sonido, habrá completado con éxito esta prueba. Al hacer clic en **ESC**, se cerrará el editor midi y volverá a la ventana del arreglador.
 
@@ -184,7 +185,7 @@ Haga clic en las salidas para seleccionarlas, si hizo cambios aquí, vuelva e in
 
 En este punto, haremos un pequeño desvío hacia la grabación de audio. La obtención de audio en MusE ya se ha tratado en los capítulos anteriores, por lo que nos concentraremos ahora en los pasos adicionales necesarios para grabar sonido en una pista de audio (audio track).
 
-Cuando MusE se activa por primera vez, la pista de salida (output track) ya ha sido creada (más sobre esto en el [capítulo de plantillas](#templates)). Para continuar con la grabación de audio, necesitamos agregar dos pistas adicionales, una pista de onda (wave track) y una pista de entrada (input track). Cuando se inicia MusE por primera vez, haga clic con el botón derecho en una línea vacía en la vista de pistas (track view)
+Cuando MusE se activa por primera vez, la pista de salida (output track) ya ha sido creada (más sobre esto en el [capítulo de plantillas](#plantillas)). Para continuar con la grabación de audio, necesitamos agregar dos pistas adicionales, una pista de onda (wave track) y una pista de entrada (input track). Cuando se inicia MusE por primera vez, haga clic con el botón derecho en una línea vacía en la vista de pistas (track view)
 
 <div align="CENTER">
 <img src="man/main_window_add_track.png"></img>
@@ -195,7 +196,7 @@ y seleccione **Entrada de audio** (audio input). Haga clic derecho de nuevo y ta
 <div align="CENTER">
 <img src="man/mixer_with_one_input.png"></img>
 </div>
-Revise todos los botones en cada tira del mezclador. Coloca el mouse sobre ellos para conocer sus respectivas funciones. Para obtener más información sobre todos los botones, consulte el capítulo sobre [el Mezclador](#mixer).
+Revise todos los botones en cada tira del mezclador. Coloca el mouse sobre ellos para conocer sus respectivas funciones. Para obtener más información sobre todos los botones, consulte el capítulo sobre el [Mezclador](#mezclador).
 
 Por ahora hagamos lo que debemos. *Tenga en cuenta que es probable que los primeros tres pasos no sean necesarios, ya que esta debería ser ya su configuración predeterminada, pero se enumeran para resaltar su funcionalidad, ya que son errores comunes*.
 
@@ -237,7 +238,7 @@ Cuando desee detener la grabación, presione el botón **Stop**. Ahora la forma 
 
 Completemos brevemente este tutorial para principiantes repasando cómo grabar MIDI en MusE desde un teclado externo.
 
-Primero complete los pasos del primer tutorial, [Prueba de Sintetizador por Software](#Soft-synth-test). Esto asegurará que tengamos un sintetizador conectado que puede reproducir el MIDI grabado
+Primero complete los pasos del primer tutorial, [Prueba de Sintetizador por Software](#prueba-de-sintetizador-por-software). Esto asegurará que tengamos un sintetizador conectado que puede reproducir el MIDI grabado
 
 Puede utilizar algún otro sintetizador del tipo Sintetizador por Software (Soft synth), o para el caso, un sintetizador de hardware, también está bien. Si al hacer clic en el piano en el Piano Roll se produce un sonido, está listo para comenzar.
 
@@ -257,19 +258,19 @@ Aquí hay una configuración de ejemplo:
 
 El **XP MIDI mate MIDI 1** que aparece en los **dispositivos utilizables** (useable devices) es un adaptador USB-MIDI a través del cual tengo mi teclado MIDI externo conectado.
 
-Note que el **estado** del dispositivo dice *Cerrado*. Esto indica que este dispositivo aún no se ha asignado a un puerto. Puede solucionarse rápidamente haciendo clic en el primer **nombre de dispositivo**  (device name) no configurado en el cuadro de diálogo de **asignaciones de puerto de dispositivo** (Device port assignments) y seleccionando el dispositivo **XP MIDI mate MIDI 1**. Lea más sobre esto en el [capítulo de puertos midi](#midi-ports).
+Note que el **estado** del dispositivo dice *Cerrado*. Esto indica que este dispositivo aún no se ha asignado a un puerto. Puede solucionarse rápidamente haciendo clic en el primer **nombre de dispositivo**  (device name) no configurado en el cuadro de diálogo de **asignaciones de puerto de dispositivo** (Device port assignments) y seleccionando el dispositivo **XP MIDI mate MIDI 1**. Lea más sobre esto en el [capítulo de puertos midi](#puertos-midi).
 
 Después de hacer esto, el estado del dispositivo cambiará a OK. También tenga en cuenta los diamantes verdes en las columnas **I** y **O**, lo que significa que el dispositivo es capaz de recibir y enviar información MIDI. Estos ya deberían estar configurados en el estado correcto, pero si por alguna razón no lo hacen, habilítelos y haga clic en Aplicar (Apply) y/o Aceptar (OK).
 
 ### Comprobando la conectividad
 
-Con el dispositivo MIDI externo configurado en MusE, vuelve al Arreglador. Configure un sintetizador de software como en el capítulo [Prueba de Sintetizador por Software](#Soft-synth-test), y agregue una pista MIDI conectada a esta pista.
+Con el dispositivo MIDI externo configurado en MusE, vuelve al Arreglador. Configure un sintetizador de software como en el capítulo [Prueba de Sintetizador por Software](#prueba-de-sintetizador-por-software), y agregue una pista MIDI conectada a esta pista.
 
 Ahora haga clic en el botón del **monitor de entrada** (input monitor), círculo verde, para esta pista midi en la lista de pistas. Si todo estaba bien configurado, ahora debería poder tocar en el teclado y ¡escuchar el sonido del sintetizador de software!
 
 ### Habilitar el metrónomo
 
-Ahora habilitemos rápidamente el metrónomo para que tengamos un pulso al tocar. Entre las barras de herramientas hay dos utilidades, **Metrónomo** y **Tempo**. Asegúrese de que el botón Metrónomo esté marcado; o lea más información sobre  [el metrónomo](#metronome-configuration). No es necesario cambiar el Tempo para esta prueba, pero para referencia futura, aquí es donde se cambia el tempo. De forma predeterminada, el mapa de tempo está habilitado, lo que puede complicar las cosas, pero leeremos más sobre eso un poco más adelante.
+Ahora habilitemos rápidamente el metrónomo para que tengamos un pulso al tocar. Entre las barras de herramientas hay dos utilidades, **Metrónomo** y **Tempo**. Asegúrese de que el botón Metrónomo esté marcado; o lea más información sobre [configuración del metrónomo](#configuración-del-metrónomo). No es necesario cambiar el Tempo para esta prueba, pero para referencia futura, aquí es donde se cambia el tempo. De forma predeterminada, el mapa de tempo está habilitado, lo que puede complicar las cosas, pero leeremos más sobre eso un poco más adelante.
 
 ### Hagamos una grabación rápida
 
@@ -291,7 +292,7 @@ Esta es la ventana principal de MusE, el Arreglador (arranger), y es lo que le d
 <img src="man/main_window_with_arrangement.png"></img>
 </div>
 
-## Mezclador (mixer)
+## Mezclador
 
 Si elige **Vista > Mezclador A** o **B** en el menú de la ventana principal, aparecerá el mezclador como se ve a continuación. El mezclador se abrirá con todas las opciones habilitadas, mostrando los canales para todas las pistas en la configuración actual. Dependiendo de lo lejos que haya llegado, esta vista puede volverse muy grande, por lo que puede ser una buena idea limitar lo que se ve en el Mezclador. Desde el menú de vista (View), todos los diferentes tipos de pistas se pueden activar/desactivar en el mezclador. A algunos les puede resultar una buena idea usar la configuración de dos mezcladores A y B con una configuración diferente y almacenar esto en sus plantillas de canciones. Veremos más sobre esto en la sección Plantilla de canción (song template). Se puede argumentar que todo en MusE sigue el concepto Unix de que todo es un archivo.
 
@@ -323,7 +324,7 @@ MusE creará proyectos en la carpeta de proyectos globales, que inicialmente es 
 
 La carpeta global del proyecto se puede cambiar desde el cuadro de diálogo **Nuevo proyecto** (New project).
 
-## Plantillas (Templates)
+## Plantillas
 
 Una vez que haya comenzado a tener una comprensión más profunda de cómo prefiere trabajar con MusE, es posible que descubra que existen ciertos parámetros de configuración que siempre desea tener. Por ejemplo, que siempre cree pistas de entrada para todas sus entradas físicas en su tarjeta de sonido, o tal vez cree algunas instancias de sus sintetizadores de software favoritos que usa a menudo. Esto se puede lograr en MusE creando plantillas.
 
@@ -376,7 +377,7 @@ El siguiente es el área de trabajo que muestra una conexión desde cada tecla d
 
 *En realidad, las notas también se pueden colocar después de la parte la cual se extenderá automáticamente. Sin embargo, los eventos no se pueden colocar antes del inicio de la parte, en ese caso, la parte debe cambiarse de tamaño en el arreglador antes de la edición.*
 
-### Controladores (controller view)
+### Controladores
 Finalmente, en la parte inferior está la vista predeterminada del controlador,  que muestra en este caso **Velocity**. La vista del controlador permite seleccionar cualquier otro controlador disponible haciendo clic en el botón **Seleccionar controlador**, situado a la izquierda.
 
 Si hay espacio para ello, se pueden agregar vistas de controlador adicionales desde la alternativa de menú **Pantalla ⇢ Agregar vista de controlador** (Display ⇢ Add controller view).
@@ -398,9 +399,9 @@ En el caso de **Velocity**, solo se pueden editar sobre las notas disponibles, p
 
 Si explícitamente no desea agregar nuevos eventos, sino solo cambiar los eventos existentes mientras edita, mantenga presionada la tecla **CTRL** mientras dibuja.
 
-Además, es posible que a veces desee eliminar los controladores; en ese caso, consulte el capítulo [Event editor](#event-editor).
+Además, es posible que a veces desee eliminar los controladores; en ese caso, consulte el capítulo [Editor de eventos](#editor-de-eventos).
 
-### Edición gráfica con pianoroll
+### Barra de herramientas del Pianoroll
 
 En el pianoroll hay una barra de herramientas para manipular notas. También se enumeran en el menú contextual del area de trabajo (clic botón derecho) :
 
@@ -425,7 +426,7 @@ Consulte el capítulo sobre [atajos del teclado](Useful-keyboard-shortcuts.md) p
 
 #### Botón de agregar vista del controlador (controller view button)
 
-Agrega una vista de controlador tal como se describe en el capítulo del [controlador](#controller-view).
+Agrega una vista de controlador tal como se describe en el capítulo sobre [controladores](#controladores).
 
 #### Botón de grabación paso a paso (step recording)
 
@@ -457,8 +458,8 @@ El editor de percusión de MusE sigue el diseño del editor de matrices, que es 
 <img src="man/drumeditor_main.png"></img>
 </div>
 
-## Vista del controlador
-Este funciona exactamente igual que el [controlador de pianoRoll](#Controller-view)
+## Controladores
+Este funciona exactamente igual que los [controladores](#controladores) del pianoRoll.
 
 ## Área de trabajo de percusión (Drum canvas)
 
@@ -470,8 +471,8 @@ El **Área de trabajo de percusión** funciona de manera similar al **Área de t
 ## Modo cursor
 > no text here
 
-## Barra de herramientas de Pianoroll
-Funciona igual que en la [Barra de herramientas del Piano Roll](#Pianoroll-toolbar)
+## Barra de herramientas de Pianoroll 
+Funciona igual que la [Barra de herramientas de Pianoroll](#barra-de-herramientas-del-pianoroll)
 
 ## Snap
 > no text here
@@ -483,9 +484,8 @@ Funciona igual que en la [Barra de herramientas del Piano Roll](#Pianoroll-toolb
 >no text here
 
 # Editor de eventos
->no text here
 
-# Editor de la Pista Maestra (Mastertrack)
+# Editor de la Pista Maestra
 
 La pista maestra (mastertrack) contiene el tempo, el compás y la clave de su canción. Todos estos valores se pueden cambiar a su gusto en cualquier momento durante la canción. Hay dos editores de pistas maestras, el** editor de listas** (List Editor) y el **editor gráfico ** (Graphical Editor).
 
@@ -549,8 +549,6 @@ Las pistas MIDI y de percusión contienen los datos de los eventos MIDI. No difi
 
 Las pistas MIDI y de percusión envían su información MIDI a un dispositivo de salida MIDI, que puede ser un dispositivo externo a MusE o incluso a la computadora, por ejemplo, un Yamaha DX7 para dar un ejemplo *retro*. El dispositivo de salida MIDI también puede ser un sintetizador de software interno, representado por el tipo de pista del sintetizador a continuación.
 
-> may be an image is missing here?
-
 ### Pistas de audio (Wave Tracks)
 
 Contienen datos de audio que se pueden reproducir o canalizar a través de cadenas de complementos de efectos. Ofrecen automatización para estos complementos.
@@ -567,9 +565,9 @@ Estas proporcionan la ruta para los datos de audio de su proyecto hacia el exter
 
 Las pistas de grupo son utilizadas como “buses”, donde puede enrutar otras pistas hacia ellas y luego enrutar los grupos a otras pistas. Dado que las pistas de grupo tienen todas las características de otras pistas de audio, como el volumen y el balance, proporcionan un punto de enrutamiento común conveniente en el que tiene el control del sonido antes de que pase a otras pistas.
 
-### Pistas de Audio Auxiliares (Audio Aux Tracks)
+### Pistas Auxiliares de audio
 
-Proporcionan una forma más conveniente de mezclar varias pistas de audio. Con cada pista auxiliar de audio agregada, otras pistas de audio obtendrán una perilla de envío común para ajustar el nivel enviado a la pista auxiliar. Esto puede resultar más conveniente que utilizar varias pistas de grupo.
+Las pistas auxiliares de audio (Audio Aux Tracks) proporcionan una forma más conveniente de mezclar varias pistas de audio. Con cada pista auxiliar de audio agregada, otras pistas de audio obtendrán una perilla de envío común para ajustar el nivel enviado a la pista auxiliar. Esto puede resultar más conveniente que utilizar varias pistas de grupo.
 
 ### Pistas del sintetizador
 
@@ -579,13 +577,13 @@ Este tipo de pista es para un sintetizador de software al que se pueden asignar 
 
 Puede crear una pista haciendo clic con el botón derecho en la lista de pistas del Arreglador y luego agregando la pista deseada, o mediante el menú de edición.
 
-### Atributos
+### Atributos de pistas
 
 Las pistas tienen varios atributos:
 - **Mute** (Silencio):
 Si hace clic en el campo Silenciar, la pista se silencia y deja de producir sonido.
 - **Solo**:
-El botón de **solo** destaca una pista para escuchar. Silencia algunas otras pistas pero puede hacer un "solo fantasma" en otras. Para obtener más información, consulte la [sección sobre solos](#track-soloing) y [solos fantasmas](#phantom-soloing).
+El botón de **solo** destaca una pista para escuchar. Silencia algunas otras pistas pero puede hacer un "solo fantasma" en otras. Para obtener más información, consulte la sección [pistas solistas](#pistas-solistas) y [solo fantasma](#solo-fantasma).
 - **Record** (Grabación):
 La columna de grabación "arma" su pista para la grabación. "Armar" una pista para grabación significa prepararla para recibir audio. Si falla el armado de la pista, no podrá grabar nada. Consulte también la opción de configuración "mover pistas armadas para grabación".
 - **Nombre de la pista** (track name):
@@ -595,7 +593,7 @@ Para las pistas MIDI, esto le permite seleccionar el puerto MIDI al que se deben
 - **Canal**:
 Para las pistas MIDI, este es el canal MIDI al que se envía la salida. Para cualquier tipo de pistas de audio, este es el número de canales (mono, estéreo).
 - **Automatización**:
-Para las pistas de audio, esto le permite configurar la visualización de automatización en el Arreglador. ([Ver automatización](#audio-automation)). Al hacer clic aquí, aparecerá un menú emergente con submenús. Al hacer clic en un submenú, se seleccionará o anulará la selección, mostrando u ocultando el parámetro de automatización como un gráfico superpuesto en la parte superior de la pista.
+Para las pistas de audio, esto le permite configurar la visualización de automatización en el Arreglador. (Ver [automatización de audio](#automatización-de-audio)). Al hacer clic aquí, aparecerá un menú emergente con submenús. Al hacer clic en un submenú, se seleccionará o anulará la selección, mostrando u ocultando el parámetro de automatización como un gráfico superpuesto en la parte superior de la pista.
 Los submenús le permiten seleccionar el color que desea asociar con el parámetro de automatización. También pueden usarse para asignar controladores midi a los parámetros. Se muestra un cuadro de diálogo donde puede elegir manualmente el controlador midi, con un botón de aprendizaje para 'escuchar' y reconocer automáticamente cualquier controlador midi.
 - **Clave** (Clef):
 Para las pistas MIDI, puede especificar una clave aquí. Este es un elemento que afecta solamente al editor de partituras.
@@ -617,7 +615,7 @@ Se manejan igual que las pistas MIDI simples (siendo compatibles con ellas) y of
 - **Canal de salida** (Output Channel):
 	Este cuadro selecciona el canal midi que se utilizará en el puerto de salida.
 - **Enrutamiento de entrada y salida** (Input and Output Routing):
-	Selecciona puertos y canales midi desde los que recibir midi y rutas en solitario. (Ver  [Rutas](#routes)).
+	Selecciona puertos y canales midi desde los que recibir midi y rutas en solitario. (Ver [Rutas](#rutas)).
 - **Transponer** (Transpose):
 	Esto transpone notas de entrada midi hacia arriba o hacia abajo. Esto es muy útil si su teclado midi no tiene suficientes teclas o el dispositivo de salida seleccionado toca una octava demasiado baja o alta, y le gustaría cambiar la octava de las notas entrantes para compensar.
 - **Retardo** (Delay):
@@ -629,7 +627,7 @@ Se manejan igual que las pistas MIDI simples (siendo compatibles con ellas) y of
 - **Compresión**:
 	Ajusta la compresión de las velocidades de las notas entrantes. Úselo para hacer notas entrantes suaves las notas más fuertes y fuertes no tan fuertes.
 - **Instrumento**:
-	Selecciona el parche de instrumento midi que utilizará el puerto de salida seleccionado. Esto es equivalente a marcar el parche (patch) en los cuadros del banco y del programa, excepto que muestra un nombre de parche más amigable según lo definido por el instrumento midi del puerto de salida seleccionado. Ver instrumentos o [configuración de puertos](#midi-ports).
+	Selecciona el parche de instrumento midi que utilizará el puerto de salida seleccionado. Esto es equivalente a marcar el parche (patch) en los cuadros del banco y del programa, excepto que muestra un nombre de parche más amigable según lo definido por el instrumento midi del puerto de salida seleccionado. Ver instrumentos o [configuración de puertos](#puertos-midi).
 - **H-Bank**:
 	Selecciona el número de banco alto del programa actual.
 - **L-Bank**:
@@ -645,11 +643,11 @@ Se manejan igual que las pistas MIDI simples (siendo compatibles con ellas) y of
 
 ### Barra lateral de audio / MIDI
 
-La barra lateral, también llamada Track-Pane, es una tira mezcladora integrada (mixer strip), exactamente la misma tira que se encuentra en las mezcladoras. (Ver [mixer](#mixer)).
+La barra lateral, también llamada Track-Pane, es una tira mezcladora integrada (mixer strip), exactamente la misma tira que se encuentra en las mezcladoras. (Ver [mezclador](#mezclador)).
 
-#### Rack de efectos:
+#### Rack de efectos
 
-En la parte superior de la barra lateral de audio, hay un estante de efectos que le permite aplicar varios complementos al audio. Para obtener más información sobre esto, consulte el [rack de efectos](#effects-rack").
+En la parte superior de la barra lateral de audio, hay un estante de efectos que le permite aplicar varios complementos al audio. Para obtener más información sobre esto, consulte el [rack de efectos](#rack-de-efectos").
 
 ## Partes
 
@@ -666,7 +664,7 @@ Las partes se crean utilizando la herramienta Lápiz y luego dibujando en el ár
 
 # Rutas
 
-Las rutas son la forma en que las pistas se conectan entre sí y con el mundo exterior. (También son la forma en que los puertos midi Jack se conectan al mundo exterior. Consulte la [configuración del puerto midi](#midi-ports))). 
+Las rutas son la forma en que las pistas se conectan entre sí y con el mundo exterior. (También son la forma en que los puertos midi Jack se conectan al mundo exterior. Consulte la [configuración del puerto midi](#puertos-midi))).
 
 Cada pista tiene dos botones cuyos iconos parecen flechas. Un botón es para el enrutamiento de entrada y el otro es para el enrutamiento de salida. Al hacer clic en estos botones, aparecerá un menú de rutas de entrada o salida disponibles a las que puede conectarse. La mayoría de las pistas de audio enumeran otras pistas a las que conectarse, pero las pistas de entrada y salida de audio son especiales: los menús de enrutamiento de entrada de la pista de entrada de audio enumeran los puertos de entrada de audio Jack disponibles. Por el contrario, los menús de enrutamiento de salida de la pista de salida de audio enumeran los puertos de salida de audio Jack disponibles.
 
@@ -684,31 +682,31 @@ Por su parte, las pistas MIDI y de percusión le permiten enrutar los puertos y 
 
 Cualquier elemento del menú de enrutamiento que pudiese causar una condición de enrutamiento circular está desalentado. Descubra si existe la condición examinando las rutas de enrutamiento involucradas y corrija la situación si es necesario.
 
-Además, no se pueden utilizar los envíos auxiliares de una pista si la pista tiene una ruta de ruta de entrada desde CUALQUIER pista auxiliar. (Ver [pistas auxiliares](#aux-tracks)). En ese caso, las perillas y etiquetas de envío auxiliar estarán deshabilitadas.
+Además, no se pueden utilizar los envíos auxiliares de una pista si la pista tiene una ruta de ruta de entrada desde CUALQUIER pista auxiliar. (Ver [pistas auxiliares de audio](#pistas-auxiliares-de-audio)). En ese caso, las perillas y etiquetas de envío auxiliar estarán deshabilitadas.
 
-## Rutas de cadena de solos (Soloing chain routes)
+## Rutas de cadena de solos
 
-Las cadenas de solos (ver [cadenas de solos](#soloing-chains)) son rutas como cualquier otra. Las rutas de cadenas de solos disponibles se muestran en los menús emergentes de enrutamiento.
+Las cadenas de solos (ver [cadenas de solos](#cadenas-de-solos)) son rutas como cualquier otra. Las rutas de cadenas de solos (Soloing chain routes) disponibles se muestran en los menús emergentes de enrutamiento.
 
-# Pista solistas (Track soloing)
+# Pistas solistas
 
-La funcionalidad "solista" le permite escuchar una pista mientras silencia a las otras, sin tener que silenciarlas una a una (Ver [atributo solista en pistas](#tracks)).
+La funcionalidad "solista" (track soloing) le permite escuchar una pista mientras silencia a las otras, sin tener que silenciarlas una a una (Ver atributo "solo" en [pistas](#atributos-de-pistas)).
 
-## Solo fantasma (Phantom soloing)
+## Solo fantasma
 
-Para hacer solista a una pista y silenciar otras, MusE emplea la función de 'solo fantasma': cuando una pista es solista, MusE hace automáticamente solistas a todas las pistas enrutadas hacia y desde esta pista. (Ver [rutas](#routes)). Una pista fantasma en solo se indica en la columna de solista (solo) del panel de pistas. (Ver [atributos de la pista](#tracks)).
+Para hacer solista a una pista y silenciar otras, MusE emplea la función de 'solo fantasma'  (Phantom soloing): cuando una pista es solista, MusE hace automáticamente solistas a todas las pistas enrutadas hacia y desde esta pista. (Ver [rutas](#rutas)). Una pista fantasma en solo se indica en la columna de solista (solo) del panel de pistas. (Ver [atributos de pistas](#atributos-de-pistas)).
 
 <div align="CENTER">
 <img src="man/phantom_soloing.png"></img>
 </div>
 
-## Cadenas de solos (Soloing chains)
+## Cadenas de solos
 
-Cuando una pista de salida de audio envía audio a alguna entidad externa, como ser una aplicación externa en ejecución, y el audio de esa entidad externa se retroalimenta a una pista de entrada de audio de MusE, las cadenas de solo le permiten poner en solo la entrada o salida, y MusE completará el camino aislando automáticamente al otro y todas las rutas que vinieron antes o después de él.
+Cuando una pista de salida de audio envía audio a alguna entidad externa, como ser una aplicación externa en ejecución, y el audio de esa entidad externa se retroalimenta a una pista de entrada de audio de MusE, las cadenas de solo (Soloing chains) le permiten poner en solo la entrada o salida, y MusE completará el camino aislando automáticamente al otro y todas las rutas que vinieron antes o después de él.
 
 Las cadenas de solo también funcionan con pistas MIDI encadenadas a entradas de audio: cuando una pista MIDI activa algún dispositivo externo MIDI cuyo audio se alimenta a MusE, las cadenas de solo permiten que toda la cadena sea solista.
 
-Acceda a las “cadenas de solo” a través de los menús de enrutamiento. (Ver [solo chain routes](#soloing-chain-routes)).
+Acceda a las “cadenas de solo” a través de los menús de enrutamiento. (Ver [rutas de cadenas de solos](#rutas-de-cadenas-de-solos)).
 
 # Programas (Scripts)
 
@@ -724,7 +722,7 @@ Para hacer un script, lea la [documentación](https://github.com/muse-sequencer/
 
 Los complementos son pequeños programas auxiliares que pueden procesar los datos de una pista.
 
-Los complementos de audio se pueden aplicar a cualquier pista que maneje audio (es decir, entradas, salidas, pistas de ondas, pistas de sintetizador). La sección del rack de efectos describe esto. (Ver [rack de efectos](#the-audio-effects-rack")).
+Los complementos de audio se pueden aplicar a cualquier pista que maneje audio (es decir, entradas, salidas, pistas de ondas, pistas de sintetizador). La sección del rack de efectos describe esto. (Ver [rack de efectos](#rack-de-efectos")).
 
 ## El rack de efectos de audio (The audio effects rack)
 
@@ -734,7 +732,7 @@ MusE actualmente admite complementos de efectos LADSPA y complementos de efectos
 
 Los complementos pueden ser agregados haciendo doble clic en una entrada en el rack de efectos en el panel de información de la pista (que se muestra en el lado izquierdo del Arreglador cuando se selecciona la pista correspondiente). Al hacer clic con el botón derecho en los elementos del bastidor, aparece un menú emergente intuitivo.
 
-Todos los controles de complementos se pueden automatizar (ver [automatización de audio](#audio-automation)).
+Todos los controles de complementos se pueden automatizar (ver [automatización de audio](#automatización-de-audio)).
 
 One must carefully consider how many audio inputs and outputs a plugin
 has, and how may channels the particular audio track has (1 mono or 2
@@ -744,9 +742,9 @@ Uno debe considerar cuidadosamente cuántas entradas y salidas de audio tiene un
 
 Obtenga más información sobre esto en [entendiendo el rack de efectos](https://github.com/muse-sequencer/muse/wiki/understanding-the-effects-rack).
 
-### Interfaces gráficas de usuario para complementos de audio (GUI)
+### GUI de complementos
 
-Una vez que se agrega un complemento, necesita una forma de manipular sus controles, lo que afecta su comportamiento y así operar sobre el sonido. MusE puede mostrar una GUI genérica que contiene todos los controles del complemento organizados de una manera bastante simple. Sin embargo, muchos complementos tienen una GUI propia que generalmente se ve mejor (y que fue diseñada específicamente para el complemento). Ambos tipos de GUI se abren desde el menú emergente del botón derecho del ratón del rack de efectos.
+Una vez que se agrega un complemento, necesita una forma de manipular sus controles, lo que afecta su comportamiento y así operar sobre el sonido. MusE puede mostrar una *GUI* (interfaz gráfica de usuario) genérica que contiene todos los controles del complemento organizados de una manera bastante simple. Sin embargo, muchos complementos tienen una GUI propia que generalmente se ve mejor (y que fue diseñada específicamente para el complemento). Ambos tipos de GUI se abren desde el menú emergente del botón derecho del ratón del rack de efectos.
 
 # Configuración del Metrónomo
 
@@ -772,7 +770,7 @@ Además, de forma predeterminada, el **tempo de la pista maestra** (Mastertrack-
 
 Lo que significa en la práctica es que el cambio de tempo se agrega como un cambio de tempo donde se encuentra actualmente el cursor de reproducción. Por lo tanto, si no está haciendo música con cambios de tempo, asegúrese de desmarcar el botón de tempo de pista maestra mastertrack-tempo o siempre haga el cambio después de haber rebobinado la canción al principio.
 
-*Si ha realizado un cambio de tempo sin querer y es un poco tarde para deshacerlo, el **editor de la lista de pistas maestra** [Mastertrack list](#mastertrack-editor(s) es su amigo.*
+*Si ha realizado un cambio de tempo sin querer y es un poco tarde para deshacerlo, el **editor de la lista de pistas maestra** [Mastertrack list](#editor-de-la-pista-maestra) es su amigo.*
 
 # Automatización
 
@@ -786,14 +784,14 @@ Casi todos los controles gráficos de audio en MusE se pueden automatizar. Esto 
 
 Cada control tiene un valor de ajuste manual. Este valor se muestra cuando no hay ningún dato de automatización o se ha desactivado la automatización.
 
-Para los controles de complementos y sintetizadores, generalmente es más deseable manipular la automatización con las GUI de complementos genéricos, porque MusE tiene control total sobre su comportamiento. (Consulte las [GUI de complementos](#the-audio-effects-rack)).
+Para los controles de complementos y sintetizadores, generalmente es más deseable manipular la automatización con las GUI de complementos genéricos, porque MusE tiene control total sobre su comportamiento. (Consulte las [GUI de complementos](#gui-de-complementos)).
 
 Hay algunas formas de ingresar datos de automatización de audio:
 
 - Ajustando los controles de audio mientras el transporte está rodando. MusE registrará los movimientos exactos.
 - Ajustando los controles de audio mientras el transporte está parado, en diferentes posiciones de transporte. El modo TOUCH permite esto.
 - Haciendo clic con el botón derecho en cualquier control de audio y eligiendo una operación en el menú emergente de automatización. Esto incluye almacenar, borrar y borrar eventos de automatización y buscar el evento anterior o siguiente.
-- Dibujando los datos en los gráficos de automatización de la pista de audio (ver [automatización de pistas](#tracks)).
+- Dibujando los datos en los gráficos de automatización de la pista de audio (ver [pistas](#pistas)).
 
 ### Modos de automatización de audio
 
@@ -810,7 +808,7 @@ Le permite alterar un control en cualquier momento, mientras el transporte está
 - **WRITE** (escritura):
 Permite ajustar un valor inicial antes de enrollar el transporte. Mientras rueda, cuando el control está liberado, no vuelve a leer los datos de automatización.
 
-Aquí hay una captura de pantalla del modo ESCRITURA de automatización y algunos datos de automatización, con el menú emergente de automatización del panel de pistas mostrandose (ver [automatización de pistas](#tracks)):
+Aquí hay una captura de pantalla del modo ESCRITURA de automatización y algunos datos de automatización, con el menú emergente de automatización del panel de pistas a la vista (ver [pistas](#pistas)):
 
 <div align="CENTER">
 <img src="man/main_window_with_automation.png"></img>
@@ -848,7 +846,7 @@ La ventaja de esta capa de abstracción es que si su sistema cambia, por ejemplo
 
 En el cuadro de diálogo de configuración midi/softsynth, debe asignar los números de puerto a los dispositivos reales (seleccionando puertos ALSA o jack midi, o complementos de sintetizador).
 
-Pruebe el menú contextual de la columna "Puerto" de alguna pista MIDI para ver y cambiar la configuración por pista. Si usa un sintetizador por software, al hacer clic con el botón derecho en la columna Tipo de pista del sintetizador o en cualquier pista midi que use el sintetizador, podrá iniciar la GUI del sintetizador (genérico y/o nativo si está disponible).
+Pruebe el menú contextual de la columna "Puerto" de alguna pista MIDI para ver y cambiar la configuración por pista. Si usa un sintetizador por software, al hacer clic con el botón derecho en la columna Tipo de pista del sintetizador o en cualquier pista midi que use el sintetizador, podrá iniciar la *GUI* del sintetizador (genérico y/o nativo si está disponible).
 
 <div align="CENTER">
 <img src="man/midi_config_window.png"></img></p>
