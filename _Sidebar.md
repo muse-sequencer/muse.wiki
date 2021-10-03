@@ -43,6 +43,31 @@
 </details>
 
 <details>
+  <summary><b>Documentation (Español)</b></summary>
+
+<!-- **Documentation** -->
+* [Introducción](Documentation_es#introducción)
+* [Getting up and running](Documentation_es#getting-up-and-running)
+* [Beginners tutorial](Documentation_es#beginners-tutorial)
+* [Basic overview of MusE](Documentation_es#basic-overview-of-muse)
+* [Projects](Documentation_es#projects)
+* [Editing in MusE](Documentation_es#editing-in-muse)
+* [Drum editor](Documentation_es#drum-editor)
+* [Event editor](Documentation_es#event-editor)
+* [Mastertrack editor(s)](Documentation_es#mastertrack-editor(s))
+* [The Panic Toolbar](Documentation_es#the-panic-toolbar)
+* [Tracks and parts](Documentation_es#tracks-and-parts)
+* [Routes](Documentation_es#routes)
+* [Track soloing](Documentation_es#track-soloing)
+* [Scripts](Documentation_es#scripts)
+* [Plugins](Documentation_es#plugins)
+* [Metronome Configuration](Documentation_es#metronome-configuration)
+* [Automation](Documentation_es#automation)
+* [Configuration](Documentation_es#configuration)
+</details>
+
+
+<details>
   <summary><b>Special topics</b></summary>
 
 <!-- **Special topics** -->
