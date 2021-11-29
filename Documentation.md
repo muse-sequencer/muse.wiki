@@ -935,7 +935,7 @@ Configuration of the Metronome can be done with the **Settings->Metronome** dial
 
 It can be configured to output clicks on the audio output and/or emit MIDI to be played back by an external MIDI device. By default audio output is enabled but not MIDI. 
 
-A few sound samples are bundled with MusE to be used as metronome sound. If you have a favourite metronome sound it is also possible to copy this file as a .WAV to the metronome folder under `share/muse-4.0/metronome in the installation.`
+A few sound samples are bundled with MusE to be used as metronome sound. If you have a favourite metronome sound it is also possible to copy this file as a .WAV to the metronome folder in the local configuration directory `$HOME/.config/MusE/MusE/metronome`, the supplied metronome samples are placed under the installation directory in `share/muse-4.0/metronome`. 
 
 ## Tempo and Tempo-map
 The default setting for the metronome is 120 bpm, but it would be a bit sad if this was not configurable. This can be changed on the Tempo toolbar or the Transport panel **View->Transport Panel** or keyboard shortcut **F11**.
