@@ -1,9 +1,5 @@
-Learn how to make a synthpop song with MusE.
+Learn how to make a synthpop song with MusE (by Oscillator).
 
 * [Demo video](https://youtu.be/Xylf7kNYmbg)
 
-* Tutorial: [PDF](https://oscillator.se/sites/default/files/opensource/music/musesynthpop.pdf) / [ODT](https://oscillator.se/sites/default/files/opensource/music/musesynthpop.odt)
-
-* [MusE source files](https://oscillator.se/sites/default/files/opensource/music/musesynthpop.zip)
-
-* [Song MP3](https://oscillator.se/sites/default/files/opensource/music/musesynthpop.mp3)
+* Tutorial: https://www.oscillator.se/opensource/#muse
