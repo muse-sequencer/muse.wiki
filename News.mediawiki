@@ -1,3 +1,41 @@
+== MusE 4.1 April 17, 2022 ==
+
+How quickly a year passes. This release contains mainly a number of bug fixes and
+quality of life improvements.
+
+Condensed list of changes since 4.0:
+* New submenus for Favorites and Recently used synths
+* New: Custom themes (*.qss files) can be added to the HOME themes directory,
+* New #999: Midi editors: Play events when dragged with keyboard.
+* Instrument definition files for Edirol-SD90 and Roland SC55mkII
+* Metronome: Added possibilty to load metronome samples from local path
+* LV2: Support loadDefaultState feature.
+* Fix #1037: Time stretching/shrinking for midi/drum parts.
+* Fix #1050: bug in script execution causing controllers to be reset
+* Fix #1028: Make effects rack 'move up/down' synchronized and real-time friendly.
+* Fix #1002: Remove initial focus from mixer volume boxes. Fixes Smart Focus problems.
+* Fix #1021: Copying synth track does not copy synth controllers.
+* Fix #1021: Copying synth track does not copy volume, pan.
+* Fix #1002 space stops working when opening mixer
+* Fix #1003: Drum editor: Mouse drag event copy not working.
+* Fix #998: Add dedicated keyboard shortcut for deleting tracks in Arranger.
+* Fix #652: MMC fastforward/rewind functionality
+* Fix #779: Missing notes if too close together. Broken 29.06.2019.
+* Fix #986: Crash in lv2 plugins when removed while native GUI is open.
+
+For the complete list of changes see:<br>
+https://github.com/muse-sequencer/muse/blob/4.1.0/src/ChangeLog
+
+The homepage:<br>
+https://muse-sequencer.github.io/<br>
+Download:<br>
+https://github.com/muse-sequencer/muse/releases/download/4.1.0/muse-4.1.tar.gz<br>
+https://github.com/muse-sequencer/muse/releases/download/4.1.0/MusE-4.1.0-x86_64.AppImage<br>
+Demos page:<br>
+https://github.com/muse-sequencer/muse/wiki/Demos<br>
+Forum:<br>
+https://linuxmusicians.com/viewforum.php?f=61
+
 == MusE 4.0 April 24, 2021 ==
 
 It is with great joy we present to you the final release of MusE 4.0. A great many things have been added and improved since the last stable release, nine months ago. To give a rather useless metric about the amount of work that has gone into MusE 4.0, our code repository has had more than 700 commits since the release of MusE 3.1.1!
