@@ -36,7 +36,7 @@
 * [Scripts](Documentation#scripts)
 * [Plugins](Documentation#plugins)
 * [Metronome Configuration](Documentation#metronome-configuration)
-* [Automation](Documentation#Automation)
+* [Automation](Documentation#automation)
 * [Configuration](Documentation#configuration)
 * [Usage of the editors](usage-of-the-editors)
 * [Useful keyboard shortcuts](useful-keyboard-shortcuts)
