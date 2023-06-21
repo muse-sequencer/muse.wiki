@@ -1,3 +1,9 @@
+**NOTICE:**
+
+**This wiki has been replaced with the one [here](https://muse-sequencer.github.io/docs/intro.html).**
+**Please visit the replacement wiki instead.**
+
+
 Welcome to the MusE Wiki!
 
 See the list of contents on the right for available pages.
