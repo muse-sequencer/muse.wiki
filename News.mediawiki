@@ -1,3 +1,23 @@
+== MusE 4.2.1 release September 24, 2023 ==
+
+A quick fix release:
+* Fix issue 1247: Fix compilation without MODULES_BUILD_STATIC=1
+* Fixed issue 1243: Slow startup
+* Fixed missing simpledrums MESS synth
+
+For the complete list of changes see:<br>
+https://github.com/muse-sequencer/muse/blob/4.2.1/src/ChangeLog
+
+The homepage:<br>
+https://muse-sequencer.github.io/<br>
+Download:<br>
+https://github.com/muse-sequencer/muse/releases/download/4.2.1/muse-4.2.1.tar.gz<br>
+https://github.com/muse-sequencer/muse/releases/download/4.2.1/MusE-4.2.1-x86_64.AppImage<br>
+Demos page:<br>
+https://github.com/muse-sequencer/muse/wiki/Demos<br>
+Forum:<br>
+https://linuxmusicians.com/viewforum.php?f=61
+
 == MusE 4.2 release September 11, 2023 ==
 
 Another year, another late release. MusE 4.2, more fixes, more features. More!
