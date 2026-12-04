@@ -1,10 +1,37 @@
+== MusE 4.3.1 release December 4, 2026 ==
+The (first) inevitable fix release for 4.3:
+
+* Fix large popup not splitting correctly
+* Updated translations
+* Fix unmovable transport under Wayland
+* Various Wayland fixes including setting QT_QPA_PLATFORM
+* Set desktop filename
+* Some crash fixes
+* Shift+Alt while dragging parts will now also move contained automation points
+* Fix 1366: cmake configuration error
+* New low jitter timer support
+* Fixed increased CPU usage for VST plugins, especially Wine bridged plugins.
+
+For the complete list of changes see:<br>
+https://github.com/muse-sequencer/muse/blob/4.3.1/src/ChangeLog
+
+The homepage:<br>
+https://muse-sequencer.github.io/<br>
+Download:<br>
+https://github.com/muse-sequencer/muse/releases/download/4.3.1/muse-4.3.1.tar.gz<br>
+https://github.com/muse-sequencer/muse/releases/download/4.3.1/MusE-4.3.1-x86_64.AppImage<br>
+Demos page:<br>
+https://github.com/muse-sequencer/muse/wiki/Demos<br>
+Forum:<br>
+https://linuxmusicians.com/viewforum.php?f=61
+
 == MusE 4.3.0 release October 19, 2026 ==
 
 It's been three years since our last release!
 This release will likely be the last major MusE Qt5 release.
 Development will continue in the MusE Qt6 branch, which hopefully should be ready for release soon.
 
-Thanks for your patience!
+Thanks for your patience!<br>
 A big thank you to everyone who has helped or is helping.
 
 Downloads (tar.gz or AppImage):<br>
